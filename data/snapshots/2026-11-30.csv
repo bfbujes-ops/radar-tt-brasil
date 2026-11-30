@@ -391,3 +391,696 @@ ts,rank,term,tweet_count,source
 2026-11-30T01:00Z,47,#SCCPxGRE,,getdaytrends-catchup
 2026-11-30T01:00Z,48,Mineirão,,getdaytrends-catchup
 2026-11-30T01:00Z,49,Mac Jones,14400,getdaytrends-catchup
+2026-11-30T21:00Z,1,Twitter Wrapped,,getdaytrends
+2026-11-30T21:00Z,2,Ramon Abatti Abel,,getdaytrends
+2026-11-30T21:00Z,3,Star Wars,80300,getdaytrends
+2026-11-30T21:00Z,4,Ryan Gosling,36500,getdaytrends
+2026-11-30T21:00Z,5,Cuiabá,,getdaytrends
+2026-11-30T21:00Z,6,Fallen,63300,getdaytrends
+2026-11-30T21:00Z,7,PRESENTE PROFESSOR,,getdaytrends
+2026-11-30T21:00Z,8,#CapCutGPTPlugin,,getdaytrends
+2026-11-30T21:00Z,9,Gaciba,,getdaytrends
+2026-11-30T21:00Z,10,#UzakŞehir,,getdaytrends
+2026-11-30T21:00Z,11,Voltron,,getdaytrends
+2026-11-30T21:00Z,12,HENRY CAVILL,,getdaytrends
+2026-11-30T21:00Z,13,Gabriel Dantas,,getdaytrends
+2026-11-30T21:00Z,14,#iFoodNaKingsLeague,,getdaytrends
+2026-11-30T21:00Z,15,Guanaes,,getdaytrends
+2026-11-30T21:00Z,16,Starfighter,54200,getdaytrends
+2026-11-30T21:00Z,17,Marcelo Novaes,,getdaytrends
+2026-11-30T21:00Z,18,shawn levy,,getdaytrends
+2026-11-30T21:00Z,19,BTS PAVED THE WAY,,getdaytrends
+2026-11-30T21:00Z,20,#GunshotSeriesEP2,83300,getdaytrends
+2026-11-30T21:00Z,21,Billboard,110600,getdaytrends
+2026-11-30T21:00Z,22,Babu,33400,getdaytrends
+2026-11-30T21:00Z,23,Talibã,21800,getdaytrends
+2026-11-30T21:00Z,24,Apple Music,41400,getdaytrends
+2026-11-30T21:00Z,25,#BBB27,,getdaytrends
+2026-11-30T21:00Z,26,Tyson,13000,getdaytrends
+2026-11-30T21:00Z,27,Damián,38900,getdaytrends
+2026-11-30T21:00Z,28,Hazel,24400,getdaytrends
+2026-11-30T21:00Z,29,Ariela,,getdaytrends
+2026-11-30T21:00Z,30,Alemão,,getdaytrends
+2026-11-30T21:00Z,31,Samu,11400,getdaytrends
+2026-11-30T21:00Z,32,Gregory,30000,getdaytrends
+2026-11-30T21:00Z,33,Deezer,10800,getdaytrends
+2026-11-30T21:00Z,34,Unicamp,,getdaytrends
+2026-11-30T21:00Z,35,Sérgio Conceição,,getdaytrends
+2026-11-30T21:00Z,36,Grêmio x Mirassol,,getdaytrends
+2026-11-30T21:00Z,37,Savassi,,getdaytrends
+2026-11-30T21:00Z,38,blue lock,,getdaytrends
+2026-11-30T21:00Z,39,Afeganistão,79000,getdaytrends
+2026-11-30T21:00Z,40,Montenegro,,getdaytrends
+2026-11-30T21:00Z,41,Marcelo Portugal Gouvêa,,getdaytrends
+2026-11-30T21:00Z,42,Conrad,10600,getdaytrends
+2026-11-30T21:00Z,43,CCXP,,getdaytrends
+2026-11-30T21:00Z,44,Valdemar Costa Neto,,getdaytrends
+2026-11-30T21:00Z,45,Taeyeon,48200,getdaytrends
+2026-11-30T21:00Z,46,Manon,22600,getdaytrends
+2026-11-30T21:00Z,47,Buritis,,getdaytrends
+2026-11-30T21:00Z,48,Paysandú,,getdaytrends
+2026-11-30T21:00Z,49,Rapunzel,19100,getdaytrends
+2026-11-30T21:00Z,50,Matheus Cunha,,getdaytrends
+2026-11-30T20:00Z,1,Star Wars,71900,getdaytrends-catchup
+2026-11-30T20:00Z,2,Twitter Wrapped,,getdaytrends-catchup
+2026-11-30T20:00Z,3,Ryan Gosling,32200,getdaytrends-catchup
+2026-11-30T20:00Z,4,Cuiabá,,getdaytrends-catchup
+2026-11-30T20:00Z,5,PRESENTE PROFESSOR,,getdaytrends-catchup
+2026-11-30T20:00Z,6,Fallen,62500,getdaytrends-catchup
+2026-11-30T20:00Z,7,Ramon Abatti Abel,,getdaytrends-catchup
+2026-11-30T20:00Z,8,#CapCutGPTPlugin,,getdaytrends-catchup
+2026-11-30T20:00Z,9,#TheDayOfHisReturn,,getdaytrends-catchup
+2026-11-30T20:00Z,10,shawn levy,,getdaytrends-catchup
+2026-11-30T20:00Z,11,Marcelo Novaes,,getdaytrends-catchup
+2026-11-30T20:00Z,12,Gabriel Dantas,,getdaytrends-catchup
+2026-11-30T20:00Z,13,Starfighter,47400,getdaytrends-catchup
+2026-11-30T20:00Z,14,Guanaes,,getdaytrends-catchup
+2026-11-30T20:00Z,15,BTS PAVED THE WAY,,getdaytrends-catchup
+2026-11-30T20:00Z,16,Tyson,12900,getdaytrends-catchup
+2026-11-30T20:00Z,17,Talibã,20400,getdaytrends-catchup
+2026-11-30T20:00Z,18,Apple Music,34500,getdaytrends-catchup
+2026-11-30T20:00Z,19,#Marimar,,getdaytrends-catchup
+2026-11-30T20:00Z,20,#GunshotSeriesEP2,81800,getdaytrends-catchup
+2026-11-30T20:00Z,21,#BBB27,,getdaytrends-catchup
+2026-11-30T20:00Z,22,Gregory,29700,getdaytrends-catchup
+2026-11-30T20:00Z,23,Sérgio Conceição,,getdaytrends-catchup
+2026-11-30T20:00Z,24,Samu,11800,getdaytrends-catchup
+2026-11-30T20:00Z,25,Unicamp,,getdaytrends-catchup
+2026-11-30T20:00Z,26,Deezer,,getdaytrends-catchup
+2026-11-30T20:00Z,27,Billboard,101300,getdaytrends-catchup
+2026-11-30T20:00Z,28,Montenegro,,getdaytrends-catchup
+2026-11-30T20:00Z,29,Damián,38600,getdaytrends-catchup
+2026-11-30T20:00Z,30,Savassi,,getdaytrends-catchup
+2026-11-30T20:00Z,31,Hazel,24200,getdaytrends-catchup
+2026-11-30T20:00Z,32,Marcelo Portugal Gouvêa,,getdaytrends-catchup
+2026-11-30T20:00Z,33,Conrad,10200,getdaytrends-catchup
+2026-11-30T20:00Z,34,Manon,21600,getdaytrends-catchup
+2026-11-30T20:00Z,35,Valdemar Costa Neto,,getdaytrends-catchup
+2026-11-30T20:00Z,36,Barbados,10300,getdaytrends-catchup
+2026-11-30T20:00Z,37,Alemão,,getdaytrends-catchup
+2026-11-30T20:00Z,38,gwyn,,getdaytrends-catchup
+2026-11-30T20:00Z,39,Taeyeon,47800,getdaytrends-catchup
+2026-11-30T20:00Z,40,Grêmio x Mirassol,,getdaytrends-catchup
+2026-11-30T20:00Z,41,Rapunzel,18300,getdaytrends-catchup
+2026-11-30T20:00Z,42,Matheus Cunha,,getdaytrends-catchup
+2026-11-30T20:00Z,43,Buritis,,getdaytrends-catchup
+2026-11-30T20:00Z,44,Sandy,41400,getdaytrends-catchup
+2026-11-30T20:00Z,45,CCXP,,getdaytrends-catchup
+2026-11-30T20:00Z,46,Afeganistão,78200,getdaytrends-catchup
+2026-11-30T20:00Z,47,Free Fire,,getdaytrends-catchup
+2026-11-30T20:00Z,48,Nelson,51800,getdaytrends-catchup
+2026-11-30T20:00Z,49,Sharia,27400,getdaytrends-catchup
+2026-11-30T20:00Z,50,Éverson,,getdaytrends-catchup
+2026-11-30T19:00Z,1,Ryan Gosling,25500,getdaytrends-catchup
+2026-11-30T19:00Z,2,Star Wars,60000,getdaytrends-catchup
+2026-11-30T19:00Z,3,PRESENTE PROFESSOR,,getdaytrends-catchup
+2026-11-30T19:00Z,4,Cuiabá,,getdaytrends-catchup
+2026-11-30T19:00Z,5,shawn levy,,getdaytrends-catchup
+2026-11-30T19:00Z,6,Twitter Wrapped,,getdaytrends-catchup
+2026-11-30T19:00Z,7,#TheDayOfHisReturn,,getdaytrends-catchup
+2026-11-30T19:00Z,8,#CapCutGPTPlugin,,getdaytrends-catchup
+2026-11-30T19:00Z,9,Starfighter,37600,getdaytrends-catchup
+2026-11-30T19:00Z,10,Marcelo Novaes,,getdaytrends-catchup
+2026-11-30T19:00Z,11,Gabriel Dantas,,getdaytrends-catchup
+2026-11-30T19:00Z,12,#Marimar,,getdaytrends-catchup
+2026-11-30T19:00Z,13,Tyson,13000,getdaytrends-catchup
+2026-11-30T19:00Z,14,Talibã,19000,getdaytrends-catchup
+2026-11-30T19:00Z,15,Apple Music,27300,getdaytrends-catchup
+2026-11-30T19:00Z,16,#GunshotSeriesEP2,79600,getdaytrends-catchup
+2026-11-30T19:00Z,17,Montenegro,,getdaytrends-catchup
+2026-11-30T19:00Z,18,Sérgio Conceição,,getdaytrends-catchup
+2026-11-30T19:00Z,19,Deezer,,getdaytrends-catchup
+2026-11-30T19:00Z,20,Unicamp,,getdaytrends-catchup
+2026-11-30T19:00Z,21,Cyber Monday,49000,getdaytrends-catchup
+2026-11-30T19:00Z,22,Gregory,29000,getdaytrends-catchup
+2026-11-30T19:00Z,23,Hazel,23800,getdaytrends-catchup
+2026-11-30T19:00Z,24,Guanaes,,getdaytrends-catchup
+2026-11-30T19:00Z,25,Savassi,,getdaytrends-catchup
+2026-11-30T19:00Z,26,Manon,21000,getdaytrends-catchup
+2026-11-30T19:00Z,27,Rapunzel,17500,getdaytrends-catchup
+2026-11-30T19:00Z,28,Conrad,,getdaytrends-catchup
+2026-11-30T19:00Z,29,TV 90,,getdaytrends-catchup
+2026-11-30T19:00Z,30,#BBB27,,getdaytrends-catchup
+2026-11-30T19:00Z,31,Buritis,,getdaytrends-catchup
+2026-11-30T19:00Z,32,Taeyeon,47400,getdaytrends-catchup
+2026-11-30T19:00Z,33,gwyn,,getdaytrends-catchup
+2026-11-30T19:00Z,34,Barbados,10000,getdaytrends-catchup
+2026-11-30T19:00Z,35,Zanin,,getdaytrends-catchup
+2026-11-30T19:00Z,36,Alemão,,getdaytrends-catchup
+2026-11-30T19:00Z,37,Sandy,41400,getdaytrends-catchup
+2026-11-30T19:00Z,38,Bauducco,,getdaytrends-catchup
+2026-11-30T19:00Z,39,CCXP,,getdaytrends-catchup
+2026-11-30T19:00Z,40,Valdemar Costa Neto,,getdaytrends-catchup
+2026-11-30T19:00Z,41,Mineirão,,getdaytrends-catchup
+2026-11-30T19:00Z,42,Drake,81300,getdaytrends-catchup
+2026-11-30T19:00Z,43,Matheus Cunha,,getdaytrends-catchup
+2026-11-30T19:00Z,44,Isla,25100,getdaytrends-catchup
+2026-11-30T19:00Z,45,SEM ANISTIA,,getdaytrends-catchup
+2026-11-30T19:00Z,46,Free Fire,,getdaytrends-catchup
+2026-11-30T19:00Z,47,Franco,106100,getdaytrends-catchup
+2026-11-30T19:00Z,48,Polymarket,43800,getdaytrends-catchup
+2026-11-30T19:00Z,49,O Cruzeiro,13900,getdaytrends-catchup
+2026-11-30T19:00Z,50,Textor,,getdaytrends-catchup
+2026-11-30T18:00Z,1,Ryan Gosling,14200,getdaytrends-catchup
+2026-11-30T18:00Z,2,Cuiabá,,getdaytrends-catchup
+2026-11-30T18:00Z,3,Star Wars,40500,getdaytrends-catchup
+2026-11-30T18:00Z,4,#CapCutGPTPlugin,,getdaytrends-catchup
+2026-11-30T18:00Z,5,Starfighter,21300,getdaytrends-catchup
+2026-11-30T18:00Z,6,Marcelo Novaes,,getdaytrends-catchup
+2026-11-30T18:00Z,7,#TheDayOfHisReturn,,getdaytrends-catchup
+2026-11-30T18:00Z,8,Gabriel Dantas,,getdaytrends-catchup
+2026-11-30T18:00Z,9,Montenegro,,getdaytrends-catchup
+2026-11-30T18:00Z,10,Tyson,13200,getdaytrends-catchup
+2026-11-30T18:00Z,11,Apple Music,20100,getdaytrends-catchup
+2026-11-30T18:00Z,12,Talibã,17700,getdaytrends-catchup
+2026-11-30T18:00Z,13,Twitter Wrapped,,getdaytrends-catchup
+2026-11-30T18:00Z,14,Sérgio Conceição,,getdaytrends-catchup
+2026-11-30T18:00Z,15,Buritis,,getdaytrends-catchup
+2026-11-30T18:00Z,16,Rapunzel,16900,getdaytrends-catchup
+2026-11-30T18:00Z,17,Manon,20200,getdaytrends-catchup
+2026-11-30T18:00Z,18,Cyber Monday,45100,getdaytrends-catchup
+2026-11-30T18:00Z,19,Unicamp,,getdaytrends-catchup
+2026-11-30T18:00Z,20,Deezer,,getdaytrends-catchup
+2026-11-30T18:00Z,21,TV 90,,getdaytrends-catchup
+2026-11-30T18:00Z,22,Conrad,,getdaytrends-catchup
+2026-11-30T18:00Z,23,Hazel,23300,getdaytrends-catchup
+2026-11-30T18:00Z,24,Rafael Guanaes,,getdaytrends-catchup
+2026-11-30T18:00Z,25,gwyn,,getdaytrends-catchup
+2026-11-30T18:00Z,26,#BBB27,,getdaytrends-catchup
+2026-11-30T18:00Z,27,Gregory,29000,getdaytrends-catchup
+2026-11-30T18:00Z,28,Taeyeon,46800,getdaytrends-catchup
+2026-11-30T18:00Z,29,Yuri Alberto,11800,getdaytrends-catchup
+2026-11-30T18:00Z,30,Zanin,,getdaytrends-catchup
+2026-11-30T18:00Z,31,Bauducco,,getdaytrends-catchup
+2026-11-30T18:00Z,32,#bytedanceSeedaudio,,getdaytrends-catchup
+2026-11-30T18:00Z,33,Mineirão,,getdaytrends-catchup
+2026-11-30T18:00Z,34,Free Fire,,getdaytrends-catchup
+2026-11-30T18:00Z,35,Drake,77700,getdaytrends-catchup
+2026-11-30T18:00Z,36,#GoldenDiscAwards,,getdaytrends-catchup
+2026-11-30T18:00Z,37,Alemão,,getdaytrends-catchup
+2026-11-30T18:00Z,38,Isla,25400,getdaytrends-catchup
+2026-11-30T18:00Z,39,SEM ANISTIA,,getdaytrends-catchup
+2026-11-30T18:00Z,40,Éverson,,getdaytrends-catchup
+2026-11-30T18:00Z,41,Franco,106700,getdaytrends-catchup
+2026-11-30T18:00Z,42,Polymarket,41600,getdaytrends-catchup
+2026-11-30T18:00Z,43,Bença,,getdaytrends-catchup
+2026-11-30T18:00Z,44,O Cruzeiro,13500,getdaytrends-catchup
+2026-11-30T18:00Z,45,Mangueira,,getdaytrends-catchup
+2026-11-30T18:00Z,46,Nelson,52200,getdaytrends-catchup
+2026-11-30T18:00Z,47,Textor,,getdaytrends-catchup
+2026-11-30T18:00Z,48,Korra,,getdaytrends-catchup
+2026-11-30T18:00Z,49,Matheus Cunha,,getdaytrends-catchup
+2026-11-30T18:00Z,50,Sandy,41300,getdaytrends-catchup
+2026-11-30T17:00Z,1,Cuiabá,,getdaytrends-catchup
+2026-11-30T17:00Z,2,#TheDayOfHisReturn,,getdaytrends-catchup
+2026-11-30T17:00Z,3,Rapunzel,15900,getdaytrends-catchup
+2026-11-30T17:00Z,4,Montenegro,,getdaytrends-catchup
+2026-11-30T17:00Z,5,Espanha,92000,getdaytrends-catchup
+2026-11-30T17:00Z,6,Buritis,,getdaytrends-catchup
+2026-11-30T17:00Z,7,Sérgio Conceição,,getdaytrends-catchup
+2026-11-30T17:00Z,8,Tyson,13600,getdaytrends-catchup
+2026-11-30T17:00Z,9,Conrad,,getdaytrends-catchup
+2026-11-30T17:00Z,10,Manon,19400,getdaytrends-catchup
+2026-11-30T17:00Z,11,Deezer,,getdaytrends-catchup
+2026-11-30T17:00Z,12,gwyn,,getdaytrends-catchup
+2026-11-30T17:00Z,13,Cyber Monday,40800,getdaytrends-catchup
+2026-11-30T17:00Z,14,TV 90,,getdaytrends-catchup
+2026-11-30T17:00Z,15,Taeyeon,46000,getdaytrends-catchup
+2026-11-30T17:00Z,16,Hazel,23200,getdaytrends-catchup
+2026-11-30T17:00Z,17,Rafael Guanaes,,getdaytrends-catchup
+2026-11-30T17:00Z,18,Chris Martin,,getdaytrends-catchup
+2026-11-30T17:00Z,19,Talibã,16700,getdaytrends-catchup
+2026-11-30T17:00Z,20,Yuri Alberto,11300,getdaytrends-catchup
+2026-11-30T17:00Z,21,#BBB27,,getdaytrends-catchup
+2026-11-30T17:00Z,22,Bauducco,,getdaytrends-catchup
+2026-11-30T17:00Z,23,Barbados,,getdaytrends-catchup
+2026-11-30T17:00Z,24,#bytedanceSeedaudio,,getdaytrends-catchup
+2026-11-30T17:00Z,25,Bença,,getdaytrends-catchup
+2026-11-30T17:00Z,26,Zanin,,getdaytrends-catchup
+2026-11-30T17:00Z,27,Drake,74000,getdaytrends-catchup
+2026-11-30T17:00Z,28,#GoldenDiscAwards,,getdaytrends-catchup
+2026-11-30T17:00Z,29,R$40 OFF,,getdaytrends-catchup
+2026-11-30T17:00Z,30,O Cruzeiro,13300,getdaytrends-catchup
+2026-11-30T17:00Z,31,Nelson,52300,getdaytrends-catchup
+2026-11-30T17:00Z,32,Mineirão,,getdaytrends-catchup
+2026-11-30T17:00Z,33,Free Fire,,getdaytrends-catchup
+2026-11-30T17:00Z,34,Isla,25400,getdaytrends-catchup
+2026-11-30T17:00Z,35,Éverson,,getdaytrends-catchup
+2026-11-30T17:00Z,36,R$159,,getdaytrends-catchup
+2026-11-30T17:00Z,37,Mangueira,,getdaytrends-catchup
+2026-11-30T17:00Z,38,Korra,,getdaytrends-catchup
+2026-11-30T17:00Z,39,Franco,108600,getdaytrends-catchup
+2026-11-30T17:00Z,40,Polymarket,39400,getdaytrends-catchup
+2026-11-30T17:00Z,41,Matheus Cunha,,getdaytrends-catchup
+2026-11-30T17:00Z,42,Sharia,28600,getdaytrends-catchup
+2026-11-30T17:00Z,43,Eunício Oliveira,,getdaytrends-catchup
+2026-11-30T17:00Z,44,Jardine,,getdaytrends-catchup
+2026-11-30T17:00Z,45,Imperatriz,,getdaytrends-catchup
+2026-11-30T17:00Z,46,SEM ANISTIA,,getdaytrends-catchup
+2026-11-30T17:00Z,47,Araki,11800,getdaytrends-catchup
+2026-11-30T17:00Z,48,Braga,11800,getdaytrends-catchup
+2026-11-30T17:00Z,49,Paysandú,,getdaytrends-catchup
+2026-11-30T17:00Z,50,Alemão,,getdaytrends-catchup
+2026-11-30T16:00Z,1,Rapunzel,14400,getdaytrends-catchup
+2026-11-30T16:00Z,2,Cuiabá,,getdaytrends-catchup
+2026-11-30T16:00Z,3,Espanha,87700,getdaytrends-catchup
+2026-11-30T16:00Z,4,Sérgio Conceição,,getdaytrends-catchup
+2026-11-30T16:00Z,5,Montenegro,,getdaytrends-catchup
+2026-11-30T16:00Z,6,gwyn,,getdaytrends-catchup
+2026-11-30T16:00Z,7,Buritis,,getdaytrends-catchup
+2026-11-30T16:00Z,8,Conrad,,getdaytrends-catchup
+2026-11-30T16:00Z,9,#bytedanceSeedaudio,,getdaytrends-catchup
+2026-11-30T16:00Z,10,Cyber Monday,36800,getdaytrends-catchup
+2026-11-30T16:00Z,11,Afeganistão,70100,getdaytrends-catchup
+2026-11-30T16:00Z,12,Chris Martin,,getdaytrends-catchup
+2026-11-30T16:00Z,13,Taeyeon,44500,getdaytrends-catchup
+2026-11-30T16:00Z,14,Yuri Alberto,11000,getdaytrends-catchup
+2026-11-30T16:00Z,15,Talibã,15500,getdaytrends-catchup
+2026-11-30T16:00Z,16,Rafael Guanaes,,getdaytrends-catchup
+2026-11-30T16:00Z,17,Russia,173600,getdaytrends-catchup
+2026-11-30T16:00Z,18,Zanin,,getdaytrends-catchup
+2026-11-30T16:00Z,19,Barbados,,getdaytrends-catchup
+2026-11-30T16:00Z,20,#GoldenDiscAwards,,getdaytrends-catchup
+2026-11-30T16:00Z,21,Tyson,13900,getdaytrends-catchup
+2026-11-30T16:00Z,22,R$40 OFF,,getdaytrends-catchup
+2026-11-30T16:00Z,23,6gb RAM,,getdaytrends-catchup
+2026-11-30T16:00Z,24,22% OFF,,getdaytrends-catchup
+2026-11-30T16:00Z,25,R$159,,getdaytrends-catchup
+2026-11-30T16:00Z,26,Bença,,getdaytrends-catchup
+2026-11-30T16:00Z,27,Eunício Oliveira,,getdaytrends-catchup
+2026-11-30T16:00Z,28,Nelson,52500,getdaytrends-catchup
+2026-11-30T16:00Z,29,Jardine,,getdaytrends-catchup
+2026-11-30T16:00Z,30,Hazel,23100,getdaytrends-catchup
+2026-11-30T16:00Z,31,Drake,71300,getdaytrends-catchup
+2026-11-30T16:00Z,32,#BBB27,,getdaytrends-catchup
+2026-11-30T16:00Z,33,SEM ANISTIA,,getdaytrends-catchup
+2026-11-30T16:00Z,34,Matheus Cunha,,getdaytrends-catchup
+2026-11-30T16:00Z,35,R$15 OFF,,getdaytrends-catchup
+2026-11-30T16:00Z,36,Free Fire,,getdaytrends-catchup
+2026-11-30T16:00Z,37,Mangueira,,getdaytrends-catchup
+2026-11-30T16:00Z,38,Imperatriz,,getdaytrends-catchup
+2026-11-30T16:00Z,39,Isla,25100,getdaytrends-catchup
+2026-11-30T16:00Z,40,Paysandú,,getdaytrends-catchup
+2026-11-30T16:00Z,41,Araki,11400,getdaytrends-catchup
+2026-11-30T16:00Z,42,#protecttaehyung,,getdaytrends-catchup
+2026-11-30T16:00Z,43,Mineirão,,getdaytrends-catchup
+2026-11-30T16:00Z,44,Esqueceram,,getdaytrends-catchup
+2026-11-30T16:00Z,45,Pedro Sánchez,643900,getdaytrends-catchup
+2026-11-30T16:00Z,46,Spain,434200,getdaytrends-catchup
+2026-11-30T16:00Z,47,Lescano,,getdaytrends-catchup
+2026-11-30T16:00Z,48,Franco,108300,getdaytrends-catchup
+2026-11-30T16:00Z,49,PSOE,400100,getdaytrends-catchup
+2026-11-30T16:00Z,50,Sapucaí,,getdaytrends-catchup
+2026-11-30T15:00Z,1,Rapunzel,12900,getdaytrends-catchup
+2026-11-30T15:00Z,2,#bytedanceSeedaudio,,getdaytrends-catchup
+2026-11-30T15:00Z,3,Sérgio Conceição,,getdaytrends-catchup
+2026-11-30T15:00Z,4,Espanha,83000,getdaytrends-catchup
+2026-11-30T15:00Z,5,Buritis,,getdaytrends-catchup
+2026-11-30T15:00Z,6,Cyber Monday,32299,getdaytrends-catchup
+2026-11-30T15:00Z,7,Afeganistão,66600,getdaytrends-catchup
+2026-11-30T15:00Z,8,Taeyeon,42500,getdaytrends-catchup
+2026-11-30T15:00Z,9,Conrad,,getdaytrends-catchup
+2026-11-30T15:00Z,10,Zanin,,getdaytrends-catchup
+2026-11-30T15:00Z,11,Montenegro,,getdaytrends-catchup
+2026-11-30T15:00Z,12,Russia,172700,getdaytrends-catchup
+2026-11-30T15:00Z,13,Eunício Oliveira,,getdaytrends-catchup
+2026-11-30T15:00Z,14,R$159,,getdaytrends-catchup
+2026-11-30T15:00Z,15,Talibã,14200,getdaytrends-catchup
+2026-11-30T15:00Z,16,6gb RAM,,getdaytrends-catchup
+2026-11-30T15:00Z,17,22% OFF,,getdaytrends-catchup
+2026-11-30T15:00Z,18,Bença,,getdaytrends-catchup
+2026-11-30T15:00Z,19,Nelson,52400,getdaytrends-catchup
+2026-11-30T15:00Z,20,R$15 OFF,,getdaytrends-catchup
+2026-11-30T15:00Z,21,SEM ANISTIA,,getdaytrends-catchup
+2026-11-30T15:00Z,22,Mangueira,,getdaytrends-catchup
+2026-11-30T15:00Z,23,#protecttaehyung,,getdaytrends-catchup
+2026-11-30T15:00Z,24,Mineirão,,getdaytrends-catchup
+2026-11-30T15:00Z,25,Santo André,,getdaytrends-catchup
+2026-11-30T15:00Z,26,Pedro Sánchez,625800,getdaytrends-catchup
+2026-11-30T15:00Z,27,Araki,10900,getdaytrends-catchup
+2026-11-30T15:00Z,28,Spain,419800,getdaytrends-catchup
+2026-11-30T15:00Z,29,Sapucaí,,getdaytrends-catchup
+2026-11-30T15:00Z,30,Lescano,,getdaytrends-catchup
+2026-11-30T15:00Z,31,PSOE,394300,getdaytrends-catchup
+2026-11-30T15:00Z,32,Isla,24800,getdaytrends-catchup
+2026-11-30T15:00Z,33,Tarcísio,56500,getdaytrends-catchup
+2026-11-30T15:00Z,34,Polymarket,36100,getdaytrends-catchup
+2026-11-30T15:00Z,35,Franco,106700,getdaytrends-catchup
+2026-11-30T15:00Z,36,Drake,69700,getdaytrends-catchup
+2026-11-30T15:00Z,37,#RegulaBigTechsJa,,getdaytrends-catchup
+2026-11-30T15:00Z,38,Imperatriz,,getdaytrends-catchup
+2026-11-30T15:00Z,39,Gui Santos,,getdaytrends-catchup
+2026-11-30T15:00Z,40,Sandy,40700,getdaytrends-catchup
+2026-11-30T15:00Z,41,Esqueceram,,getdaytrends-catchup
+2026-11-30T15:00Z,42,Egito,,getdaytrends-catchup
+2026-11-30T15:00Z,43,#Jungkook_LoveIsBlind,,getdaytrends-catchup
+2026-11-30T14:00Z,1,Corinthians,129500,getdaytrends-catchup
+2026-11-30T14:00Z,2,Botafogo,38000,getdaytrends-catchup
+2026-11-30T14:00Z,3,Espanha,79200,getdaytrends-catchup
+2026-11-30T14:00Z,4,Afeganistão,64900,getdaytrends-catchup
+2026-11-30T14:00Z,5,Mirassol,18600,getdaytrends-catchup
+2026-11-30T14:00Z,6,Rapunzel,10800,getdaytrends-catchup
+2026-11-30T14:00Z,7,Balbuena,,getdaytrends-catchup
+2026-11-30T14:00Z,8,bragantino,13600,getdaytrends-catchup
+2026-11-30T14:00Z,9,Mark,576200,getdaytrends-catchup
+2026-11-30T14:00Z,10,#bytedanceSeedaudio,,getdaytrends-catchup
+2026-11-30T14:00Z,11,#ProvaDeFogo,,getdaytrends-catchup
+2026-11-30T14:00Z,12,got7,361600,getdaytrends-catchup
+2026-11-30T14:00Z,13,Valdemar,23000,getdaytrends-catchup
+2026-11-30T14:00Z,14,Cruzeiro,19100,getdaytrends-catchup
+2026-11-30T14:00Z,15,Yuri Alberto,10100,getdaytrends-catchup
+2026-11-30T14:00Z,16,Sérgio Conceição,,getdaytrends-catchup
+2026-11-30T14:00Z,17,Grande Rio,14600,getdaytrends-catchup
+2026-11-30T14:00Z,18,#DançaDosFamosos,,getdaytrends-catchup
+2026-11-30T14:00Z,19,Talibã,13500,getdaytrends-catchup
+2026-11-30T14:00Z,20,Luiz Araújo,,getdaytrends-catchup
+2026-11-30T14:00Z,21,Kaio César,21400,getdaytrends-catchup
+2026-11-30T14:00Z,22,#PremierLeagueNaESPN,,getdaytrends-catchup
+2026-11-30T14:00Z,23,Carrillo,18400,getdaytrends-catchup
+2026-11-30T14:00Z,24,#FoolInLoveEP16,254400,getdaytrends-catchup
+2026-11-30T14:00Z,25,loide,,getdaytrends-catchup
+2026-11-30T14:00Z,26,Zanin,,getdaytrends-catchup
+2026-11-30T14:00Z,27,5 de ARIRANG,,getdaytrends-catchup
+2026-11-30T14:00Z,28,Eunício Oliveira,,getdaytrends-catchup
+2026-11-30T14:00Z,29,Best Album,,getdaytrends-catchup
+2026-11-30T14:00Z,30,Russia,170900,getdaytrends-catchup
+2026-11-30T14:00Z,31,Brenner,,getdaytrends-catchup
+2026-11-30T14:00Z,32,Arsenal,476800,getdaytrends-catchup
+2026-11-30T14:00Z,33,Pedro Sánchez,603900,getdaytrends-catchup
+2026-11-30T14:00Z,34,Instituto Butantã,41400,getdaytrends-catchup
+2026-11-30T14:00Z,35,UM ANO LOQUINHA,16900,getdaytrends-catchup
+2026-11-30T14:00Z,36,Sosa,29600,getdaytrends-catchup
+2026-11-30T14:00Z,37,Estudiantes,28600,getdaytrends-catchup
+2026-11-30T14:00Z,38,B-ARMY MASS REPORT,,getdaytrends-catchup
+2026-11-30T14:00Z,39,Danielle,45700,getdaytrends-catchup
+2026-11-30T14:00Z,40,ENADE,,getdaytrends-catchup
+2026-11-30T14:00Z,41,Freitas,25700,getdaytrends-catchup
+2026-11-30T14:00Z,42,Breno,10700,getdaytrends-catchup
+2026-11-30T14:00Z,43,Viradouro,,getdaytrends-catchup
+2026-11-30T14:00Z,44,Jinyoung,36800,getdaytrends-catchup
+2026-11-30T14:00Z,45,Seedorf,,getdaytrends-catchup
+2026-11-30T14:00Z,46,PSOE,387800,getdaytrends-catchup
+2026-11-30T14:00Z,47,Josue,23400,getdaytrends-catchup
+2026-11-30T14:00Z,48,exclusivo meli,,getdaytrends-catchup
+2026-11-30T14:00Z,49,Taeyeon,40400,getdaytrends-catchup
+2026-11-30T14:00Z,50,Mangueira,,getdaytrends-catchup
+2026-11-30T13:00Z,1,Corinthians,128600,getdaytrends-catchup
+2026-11-30T13:00Z,2,Botafogo,37700,getdaytrends-catchup
+2026-11-30T13:00Z,3,Espanha,74900,getdaytrends-catchup
+2026-11-30T13:00Z,4,Afeganistão,62700,getdaytrends-catchup
+2026-11-30T13:00Z,5,Mirassol,18400,getdaytrends-catchup
+2026-11-30T13:00Z,6,Rapunzel,,getdaytrends-catchup
+2026-11-30T13:00Z,7,Balbuena,,getdaytrends-catchup
+2026-11-30T13:00Z,8,bragantino,13400,getdaytrends-catchup
+2026-11-30T13:00Z,9,Mark,568300,getdaytrends-catchup
+2026-11-30T13:00Z,10,#ProvaDeFogo,,getdaytrends-catchup
+2026-11-30T13:00Z,11,Yuri Alberto,,getdaytrends-catchup
+2026-11-30T13:00Z,12,got7,353900,getdaytrends-catchup
+2026-11-30T13:00Z,13,Valdemar,23100,getdaytrends-catchup
+2026-11-30T13:00Z,14,Carrillo,18200,getdaytrends-catchup
+2026-11-30T13:00Z,15,Cruzeiro,18400,getdaytrends-catchup
+2026-11-30T13:00Z,16,#DançaDosFamosos,,getdaytrends-catchup
+2026-11-30T13:00Z,17,Grande Rio,14300,getdaytrends-catchup
+2026-11-30T13:00Z,18,Kaio César,20900,getdaytrends-catchup
+2026-11-30T13:00Z,19,Luiz Araújo,,getdaytrends-catchup
+2026-11-30T13:00Z,20,#FoolInLoveEP16,277700,getdaytrends-catchup
+2026-11-30T13:00Z,21,#PremierLeagueNaESPN,,getdaytrends-catchup
+2026-11-30T13:00Z,22,Talibã,12900,getdaytrends-catchup
+2026-11-30T13:00Z,23,loide,,getdaytrends-catchup
+2026-11-30T13:00Z,24,5 de ARIRANG,,getdaytrends-catchup
+2026-11-30T13:00Z,25,#PALxEST,,getdaytrends-catchup
+2026-11-30T13:00Z,26,Sérgio Conceição,,getdaytrends-catchup
+2026-11-30T13:00Z,27,Arsenal,475100,getdaytrends-catchup
+2026-11-30T13:00Z,28,Brenner,,getdaytrends-catchup
+2026-11-30T13:00Z,29,Best Album,,getdaytrends-catchup
+2026-11-30T13:00Z,30,Instituto Butantã,41600,getdaytrends-catchup
+2026-11-30T13:00Z,31,Zanin,,getdaytrends-catchup
+2026-11-30T13:00Z,32,Estudiantes,29600,getdaytrends-catchup
+2026-11-30T13:00Z,33,Eunício Oliveira,,getdaytrends-catchup
+2026-11-30T13:00Z,34,B-ARMY MASS REPORT,,getdaytrends-catchup
+2026-11-30T13:00Z,35,Pedro Sánchez,579200,getdaytrends-catchup
+2026-11-30T13:00Z,36,UM ANO LOQUINHA,16900,getdaytrends-catchup
+2026-11-30T13:00Z,37,Sosa,29900,getdaytrends-catchup
+2026-11-30T13:00Z,38,Russia,169500,getdaytrends-catchup
+2026-11-30T13:00Z,39,ENADE,,getdaytrends-catchup
+2026-11-30T13:00Z,40,Freitas,25400,getdaytrends-catchup
+2026-11-30T13:00Z,41,Taeyeon,38100,getdaytrends-catchup
+2026-11-30T13:00Z,42,exclusivo meli,,getdaytrends-catchup
+2026-11-30T13:00Z,43,Jinyoung,38000,getdaytrends-catchup
+2026-11-30T13:00Z,44,Breno,10600,getdaytrends-catchup
+2026-11-30T13:00Z,45,Seedorf,,getdaytrends-catchup
+2026-11-30T13:00Z,46,Danielle,44600,getdaytrends-catchup
+2026-11-30T13:00Z,47,Viradouro,,getdaytrends-catchup
+2026-11-30T13:00Z,48,Josue,22800,getdaytrends-catchup
+2026-11-30T13:00Z,49,REBECCA RUNAWAY CONCERT 2026,300600,getdaytrends-catchup
+2026-11-30T13:00Z,50,PSOE,377900,getdaytrends-catchup
+2026-11-30T12:00Z,1,Corinthians,127600,getdaytrends-catchup
+2026-11-30T12:00Z,2,Botafogo,37100,getdaytrends-catchup
+2026-11-30T12:00Z,3,Espanha,70600,getdaytrends-catchup
+2026-11-30T12:00Z,4,Afeganistão,60500,getdaytrends-catchup
+2026-11-30T12:00Z,5,Mirassol,18200,getdaytrends-catchup
+2026-11-30T12:00Z,6,Balbuena,,getdaytrends-catchup
+2026-11-30T12:00Z,7,bragantino,13200,getdaytrends-catchup
+2026-11-30T12:00Z,8,Mark,559900,getdaytrends-catchup
+2026-11-30T12:00Z,9,#ProvaDeFogo,,getdaytrends-catchup
+2026-11-30T12:00Z,10,Yuri Alberto,,getdaytrends-catchup
+2026-11-30T12:00Z,11,got7,346600,getdaytrends-catchup
+2026-11-30T12:00Z,12,Valdemar,22900,getdaytrends-catchup
+2026-11-30T12:00Z,13,Carrillo,18000,getdaytrends-catchup
+2026-11-30T12:00Z,14,Cruzeiro,18000,getdaytrends-catchup
+2026-11-30T12:00Z,15,Kaio César,20400,getdaytrends-catchup
+2026-11-30T12:00Z,16,#DançaDosFamosos,,getdaytrends-catchup
+2026-11-30T12:00Z,17,#FoolInLoveEP16,278200,getdaytrends-catchup
+2026-11-30T12:00Z,18,Grande Rio,13800,getdaytrends-catchup
+2026-11-30T12:00Z,19,Luiz Araújo,,getdaytrends-catchup
+2026-11-30T12:00Z,20,#PremierLeagueNaESPN,,getdaytrends-catchup
+2026-11-30T12:00Z,21,5 de ARIRANG,,getdaytrends-catchup
+2026-11-30T12:00Z,22,Arsenal,473300,getdaytrends-catchup
+2026-11-30T12:00Z,23,Talibã,12200,getdaytrends-catchup
+2026-11-30T12:00Z,24,#PALxEST,,getdaytrends-catchup
+2026-11-30T12:00Z,25,loide,,getdaytrends-catchup
+2026-11-30T12:00Z,26,Estudiantes,30600,getdaytrends-catchup
+2026-11-30T12:00Z,27,Brenner,,getdaytrends-catchup
+2026-11-30T12:00Z,28,Best Album,,getdaytrends-catchup
+2026-11-30T12:00Z,29,B-ARMY MASS REPORT,,getdaytrends-catchup
+2026-11-30T12:00Z,30,Sérgio Conceição,,getdaytrends-catchup
+2026-11-30T12:00Z,31,UM ANO LOQUINHA,16800,getdaytrends-catchup
+2026-11-30T12:00Z,32,Sosa,30200,getdaytrends-catchup
+2026-11-30T12:00Z,33,ENADE,,getdaytrends-catchup
+2026-11-30T12:00Z,34,Jinyoung,38100,getdaytrends-catchup
+2026-11-30T12:00Z,35,Frimpong,47600,getdaytrends-catchup
+2026-11-30T12:00Z,36,Pedro Sánchez,550000,getdaytrends-catchup
+2026-11-30T12:00Z,37,Freitas,24900,getdaytrends-catchup
+2026-11-30T12:00Z,38,Seedorf,,getdaytrends-catchup
+2026-11-30T12:00Z,39,Zanin,,getdaytrends-catchup
+2026-11-30T12:00Z,40,André Ramalho,,getdaytrends-catchup
+2026-11-30T12:00Z,41,Eunício Oliveira,,getdaytrends-catchup
+2026-11-30T12:00Z,42,Russia,168400,getdaytrends-catchup
+2026-11-30T12:00Z,43,Viradouro,,getdaytrends-catchup
+2026-11-30T12:00Z,44,Danielle,43800,getdaytrends-catchup
+2026-11-30T12:00Z,45,Josue,22400,getdaytrends-catchup
+2026-11-30T12:00Z,46,Breno,10300,getdaytrends-catchup
+2026-11-30T12:00Z,47,PUPPY BITES HUH,255500,getdaytrends-catchup
+2026-11-30T12:00Z,48,Taeyeon,34900,getdaytrends-catchup
+2026-11-30T12:00Z,49,REBECCA RUNAWAY CONCERT 2026,384600,getdaytrends-catchup
+2026-11-30T12:00Z,50,Abel,47100,getdaytrends-catchup
+2026-11-30T11:00Z,1,Corinthians,126200,getdaytrends-catchup
+2026-11-30T11:00Z,2,Botafogo,36800,getdaytrends-catchup
+2026-11-30T11:00Z,3,Espanha,66500,getdaytrends-catchup
+2026-11-30T11:00Z,4,Afeganistão,58600,getdaytrends-catchup
+2026-11-30T11:00Z,5,Mirassol,17900,getdaytrends-catchup
+2026-11-30T11:00Z,6,Balbuena,,getdaytrends-catchup
+2026-11-30T11:00Z,7,bragantino,13100,getdaytrends-catchup
+2026-11-30T11:00Z,8,Mark,551500,getdaytrends-catchup
+2026-11-30T11:00Z,9,#ProvaDeFogo,,getdaytrends-catchup
+2026-11-30T11:00Z,10,Yuri Alberto,,getdaytrends-catchup
+2026-11-30T11:00Z,11,got7,338200,getdaytrends-catchup
+2026-11-30T11:00Z,12,#DançaDosFamosos,,getdaytrends-catchup
+2026-11-30T11:00Z,13,Valdemar,22500,getdaytrends-catchup
+2026-11-30T11:00Z,14,Carrillo,17700,getdaytrends-catchup
+2026-11-30T11:00Z,15,Kaio César,20000,getdaytrends-catchup
+2026-11-30T11:00Z,16,Cruzeiro,17500,getdaytrends-catchup
+2026-11-30T11:00Z,17,Luiz Araújo,,getdaytrends-catchup
+2026-11-30T11:00Z,18,#FoolInLoveEP16,274000,getdaytrends-catchup
+2026-11-30T11:00Z,19,UM ANO LOQUINHA,16800,getdaytrends-catchup
+2026-11-30T11:00Z,20,Grande Rio,13500,getdaytrends-catchup
+2026-11-30T11:00Z,21,5 de ARIRANG,,getdaytrends-catchup
+2026-11-30T11:00Z,22,Arsenal,470500,getdaytrends-catchup
+2026-11-30T11:00Z,23,#PremierLeagueNaESPN,,getdaytrends-catchup
+2026-11-30T11:00Z,24,Estudiantes,31400,getdaytrends-catchup
+2026-11-30T11:00Z,25,#PALxEST,,getdaytrends-catchup
+2026-11-30T11:00Z,26,loide,,getdaytrends-catchup
+2026-11-30T11:00Z,27,Talibã,11700,getdaytrends-catchup
+2026-11-30T11:00Z,28,Best Album,,getdaytrends-catchup
+2026-11-30T11:00Z,29,Brenner,,getdaytrends-catchup
+2026-11-30T11:00Z,30,B-ARMY MASS REPORT,,getdaytrends-catchup
+2026-11-30T11:00Z,31,Sosa,30100,getdaytrends-catchup
+2026-11-30T11:00Z,32,Taeyeon,30700,getdaytrends-catchup
+2026-11-30T11:00Z,33,Seedorf,,getdaytrends-catchup
+2026-11-30T11:00Z,34,ENADE,,getdaytrends-catchup
+2026-11-30T11:00Z,35,Freitas,24200,getdaytrends-catchup
+2026-11-30T11:00Z,36,Jinyoung,37300,getdaytrends-catchup
+2026-11-30T11:00Z,37,Frimpong,49500,getdaytrends-catchup
+2026-11-30T11:00Z,38,Josue,22400,getdaytrends-catchup
+2026-11-30T11:00Z,39,André Ramalho,,getdaytrends-catchup
+2026-11-30T11:00Z,40,Danielle,43200,getdaytrends-catchup
+2026-11-30T11:00Z,41,REBECCA RUNAWAY CONCERT 2026,447600,getdaytrends-catchup
+2026-11-30T11:00Z,42,Viradouro,,getdaytrends-catchup
+2026-11-30T11:00Z,43,Breno,10200,getdaytrends-catchup
+2026-11-30T11:00Z,44,Pedro Sánchez,519299,getdaytrends-catchup
+2026-11-30T11:00Z,45,PUPPY BITES HUH,253400,getdaytrends-catchup
+2026-11-30T11:00Z,46,Abel,47100,getdaytrends-catchup
+2026-11-30T11:00Z,47,Pedro Sampaio,,getdaytrends-catchup
+2026-11-30T11:00Z,48,Royal,62000,getdaytrends-catchup
+2026-11-30T11:00Z,49,Leila Pereira,16000,getdaytrends-catchup
+2026-11-30T11:00Z,50,Memphis,16900,getdaytrends-catchup
+2026-11-30T10:00Z,1,Corinthians,124900,getdaytrends-catchup
+2026-11-30T10:00Z,2,Botafogo,36500,getdaytrends-catchup
+2026-11-30T10:00Z,3,Espanha,62700,getdaytrends-catchup
+2026-11-30T10:00Z,4,Afeganistão,57000,getdaytrends-catchup
+2026-11-30T10:00Z,5,Balbuena,,getdaytrends-catchup
+2026-11-30T10:00Z,6,Mirassol,17700,getdaytrends-catchup
+2026-11-30T10:00Z,7,bragantino,12900,getdaytrends-catchup
+2026-11-30T10:00Z,8,Mark,541000,getdaytrends-catchup
+2026-11-30T10:00Z,9,#ProvaDeFogo,,getdaytrends-catchup
+2026-11-30T10:00Z,10,Yuri Alberto,,getdaytrends-catchup
+2026-11-30T10:00Z,11,got7,329600,getdaytrends-catchup
+2026-11-30T10:00Z,12,#DançaDosFamosos,,getdaytrends-catchup
+2026-11-30T10:00Z,13,Valdemar,22100,getdaytrends-catchup
+2026-11-30T10:00Z,14,Carrillo,17600,getdaytrends-catchup
+2026-11-30T10:00Z,15,Kaio César,19600,getdaytrends-catchup
+2026-11-30T10:00Z,16,Luiz Araújo,,getdaytrends-catchup
+2026-11-30T10:00Z,17,Cruzeiro,17300,getdaytrends-catchup
+2026-11-30T10:00Z,18,#FoolInLoveEP16,269200,getdaytrends-catchup
+2026-11-30T10:00Z,19,UM ANO LOQUINHA,16700,getdaytrends-catchup
+2026-11-30T10:00Z,20,Grande Rio,13200,getdaytrends-catchup
+2026-11-30T10:00Z,21,Estudiantes,31900,getdaytrends-catchup
+2026-11-30T10:00Z,22,Arsenal,467700,getdaytrends-catchup
+2026-11-30T10:00Z,23,5 de ARIRANG,,getdaytrends-catchup
+2026-11-30T10:00Z,24,Loide Augusto,,getdaytrends-catchup
+2026-11-30T10:00Z,25,#PremierLeagueNaESPN,,getdaytrends-catchup
+2026-11-30T10:00Z,26,#PALxEST,,getdaytrends-catchup
+2026-11-30T10:00Z,27,Brenner,,getdaytrends-catchup
+2026-11-30T10:00Z,28,Best Album,,getdaytrends-catchup
+2026-11-30T10:00Z,29,B-ARMY MASS REPORT,,getdaytrends-catchup
+2026-11-30T10:00Z,30,Talibã,11200,getdaytrends-catchup
+2026-11-30T10:00Z,31,Sosa,30200,getdaytrends-catchup
+2026-11-30T10:00Z,32,Seedorf,,getdaytrends-catchup
+2026-11-30T10:00Z,33,Instituto Butantã,40600,getdaytrends-catchup
+2026-11-30T10:00Z,34,Freitas,23400,getdaytrends-catchup
+2026-11-30T10:00Z,35,ENADE,,getdaytrends-catchup
+2026-11-30T10:00Z,36,Jinyoung,36400,getdaytrends-catchup
+2026-11-30T10:00Z,37,Frimpong,50600,getdaytrends-catchup
+2026-11-30T10:00Z,38,Josue,22400,getdaytrends-catchup
+2026-11-30T10:00Z,39,PUPPY BITES HUH,251400,getdaytrends-catchup
+2026-11-30T10:00Z,40,André Ramalho,,getdaytrends-catchup
+2026-11-30T10:00Z,41,Viradouro,,getdaytrends-catchup
+2026-11-30T10:00Z,42,Danielle,42400,getdaytrends-catchup
+2026-11-30T10:00Z,43,REBECCA RUNAWAY CONCERT 2026,497200,getdaytrends-catchup
+2026-11-30T10:00Z,44,Abel,47200,getdaytrends-catchup
+2026-11-30T10:00Z,45,Breno,,getdaytrends-catchup
+2026-11-30T10:00Z,46,Pedro Sampaio,,getdaytrends-catchup
+2026-11-30T10:00Z,47,Pedro Sánchez,496900,getdaytrends-catchup
+2026-11-30T10:00Z,48,Royal,61700,getdaytrends-catchup
+2026-11-30T10:00Z,49,Memphis,16600,getdaytrends-catchup
+2026-11-30T10:00Z,50,Leila Pereira,16300,getdaytrends-catchup
+2026-11-30T09:00Z,1,Corinthians,123700,getdaytrends-catchup
+2026-11-30T09:00Z,2,Botafogo,36300,getdaytrends-catchup
+2026-11-30T09:00Z,3,Espanha,59900,getdaytrends-catchup
+2026-11-30T09:00Z,4,Afeganistão,55700,getdaytrends-catchup
+2026-11-30T09:00Z,5,Balbuena,,getdaytrends-catchup
+2026-11-30T09:00Z,6,Mirassol,17500,getdaytrends-catchup
+2026-11-30T09:00Z,7,bragantino,12700,getdaytrends-catchup
+2026-11-30T09:00Z,8,Mark,532400,getdaytrends-catchup
+2026-11-30T09:00Z,9,#ProvaDeFogo,,getdaytrends-catchup
+2026-11-30T09:00Z,10,Yuri Alberto,,getdaytrends-catchup
+2026-11-30T09:00Z,11,got7,321400,getdaytrends-catchup
+2026-11-30T09:00Z,12,#DançaDosFamosos,,getdaytrends-catchup
+2026-11-30T09:00Z,13,Valdemar,21700,getdaytrends-catchup
+2026-11-30T09:00Z,14,Carrillo,17600,getdaytrends-catchup
+2026-11-30T09:00Z,15,Kaio César,19400,getdaytrends-catchup
+2026-11-30T09:00Z,16,Luiz Araújo,,getdaytrends-catchup
+2026-11-30T09:00Z,17,#FoolInLoveEP16,265200,getdaytrends-catchup
+2026-11-30T09:00Z,18,Cruzeiro,17100,getdaytrends-catchup
+2026-11-30T09:00Z,19,Estudiantes,32500,getdaytrends-catchup
+2026-11-30T09:00Z,20,Grande Rio,12800,getdaytrends-catchup
+2026-11-30T09:00Z,21,5 de ARIRANG,,getdaytrends-catchup
+2026-11-30T09:00Z,22,Arsenal,464400,getdaytrends-catchup
+2026-11-30T09:00Z,23,UM ANO LOQUINHA,16700,getdaytrends-catchup
+2026-11-30T09:00Z,24,Loide Augusto,,getdaytrends-catchup
+2026-11-30T09:00Z,25,Brenner,,getdaytrends-catchup
+2026-11-30T09:00Z,26,#PremierLeagueNaESPN,,getdaytrends-catchup
+2026-11-30T09:00Z,27,Best Album,,getdaytrends-catchup
+2026-11-30T09:00Z,28,#BTSPROTECT,,getdaytrends-catchup
+2026-11-30T09:00Z,29,B-ARMY MASS REPORT,,getdaytrends-catchup
+2026-11-30T09:00Z,30,Sosa,30000,getdaytrends-catchup
+2026-11-30T09:00Z,31,Mangueira,,getdaytrends-catchup
+2026-11-30T09:00Z,32,Talibã,10800,getdaytrends-catchup
+2026-11-30T09:00Z,33,Seedorf,,getdaytrends-catchup
+2026-11-30T09:00Z,34,Fran,70000,getdaytrends-catchup
+2026-11-30T09:00Z,35,Freitas,22800,getdaytrends-catchup
+2026-11-30T09:00Z,36,Pedro Sampaio,,getdaytrends-catchup
+2026-11-30T09:00Z,37,Instituto Butantã,40200,getdaytrends-catchup
+2026-11-30T09:00Z,38,Jinyoung,35500,getdaytrends-catchup
+2026-11-30T09:00Z,39,ENADE,,getdaytrends-catchup
+2026-11-30T09:00Z,40,Josue,22400,getdaytrends-catchup
+2026-11-30T09:00Z,41,Memphis,16400,getdaytrends-catchup
+2026-11-30T09:00Z,42,Royal,61500,getdaytrends-catchup
+2026-11-30T09:00Z,43,Frimpong,50300,getdaytrends-catchup
+2026-11-30T09:00Z,44,Abel,47700,getdaytrends-catchup
+2026-11-30T09:00Z,45,Ariela,,getdaytrends-catchup
+2026-11-30T09:00Z,46,Viradouro,,getdaytrends-catchup
+2026-11-30T09:00Z,47,PUPPY BITES HUH,248600,getdaytrends-catchup
+2026-11-30T09:00Z,48,REBECCA RUNAWAY CONCERT 2026,527500,getdaytrends-catchup
+2026-11-30T09:00Z,49,André Ramalho,,getdaytrends-catchup
+2026-11-30T09:00Z,50,Danielle,42000,getdaytrends-catchup
+2026-11-30T08:00Z,1,Corinthians,123400,getdaytrends-catchup
+2026-11-30T08:00Z,2,Botafogo,36200,getdaytrends-catchup
+2026-11-30T08:00Z,3,Espanha,58000,getdaytrends-catchup
+2026-11-30T08:00Z,4,Afeganistão,55300,getdaytrends-catchup
+2026-11-30T08:00Z,5,Balbuena,,getdaytrends-catchup
+2026-11-30T08:00Z,6,Mirassol,17500,getdaytrends-catchup
+2026-11-30T08:00Z,7,bragantino,12600,getdaytrends-catchup
+2026-11-30T08:00Z,8,Mark,524200,getdaytrends-catchup
+2026-11-30T08:00Z,9,#ProvaDeFogo,,getdaytrends-catchup
+2026-11-30T08:00Z,10,Yuri Alberto,,getdaytrends-catchup
+2026-11-30T08:00Z,11,got7,310800,getdaytrends-catchup
+2026-11-30T08:00Z,12,#DançaDosFamosos,,getdaytrends-catchup
+2026-11-30T08:00Z,13,Valdemar,21500,getdaytrends-catchup
+2026-11-30T08:00Z,14,Kaio César,19300,getdaytrends-catchup
+2026-11-30T08:00Z,15,Carrillo,17400,getdaytrends-catchup
+2026-11-30T08:00Z,16,Luiz Araújo,,getdaytrends-catchup
+2026-11-30T08:00Z,17,#FoolInLoveEP16,260600,getdaytrends-catchup
+2026-11-30T08:00Z,18,Cruzeiro,17100,getdaytrends-catchup
+2026-11-30T08:00Z,19,Fran,69400,getdaytrends-catchup
+2026-11-30T08:00Z,20,Arsenal,458700,getdaytrends-catchup
+2026-11-30T08:00Z,21,Grande Rio,12600,getdaytrends-catchup
+2026-11-30T08:00Z,22,Estudiantes,33000,getdaytrends-catchup
+2026-11-30T08:00Z,23,5 de ARIRANG,,getdaytrends-catchup
+2026-11-30T08:00Z,24,UM ANO LOQUINHA,16700,getdaytrends-catchup
+2026-11-30T08:00Z,25,Loide Augusto,,getdaytrends-catchup
+2026-11-30T08:00Z,26,Brenner,,getdaytrends-catchup
+2026-11-30T08:00Z,27,#PremierLeagueNaESPN,,getdaytrends-catchup
+2026-11-30T08:00Z,28,Mangueira,,getdaytrends-catchup
+2026-11-30T08:00Z,29,Best Album,,getdaytrends-catchup
+2026-11-30T08:00Z,30,#BTSPROTECT,,getdaytrends-catchup
+2026-11-30T08:00Z,31,B-ARMY MASS REPORT,,getdaytrends-catchup
+2026-11-30T08:00Z,32,Sosa,30300,getdaytrends-catchup
+2026-11-30T08:00Z,33,Talibã,10700,getdaytrends-catchup
+2026-11-30T08:00Z,34,Seedorf,,getdaytrends-catchup
+2026-11-30T08:00Z,35,Ariela,,getdaytrends-catchup
+2026-11-30T08:00Z,36,Freitas,22600,getdaytrends-catchup
+2026-11-30T08:00Z,37,ENADE,,getdaytrends-catchup
+2026-11-30T08:00Z,38,Instituto Butantã,40100,getdaytrends-catchup
+2026-11-30T08:00Z,39,Josue,22400,getdaytrends-catchup
+2026-11-30T08:00Z,40,Jinyoung,34800,getdaytrends-catchup
+2026-11-30T08:00Z,41,Pedro Sampaio,,getdaytrends-catchup
+2026-11-30T08:00Z,42,PUPPY BITES HUH,246200,getdaytrends-catchup
+2026-11-30T08:00Z,43,Maira,,getdaytrends-catchup
+2026-11-30T08:00Z,44,Abel,48000,getdaytrends-catchup
+2026-11-30T08:00Z,45,REBECCA RUNAWAY CONCERT 2026,540700,getdaytrends-catchup
+2026-11-30T08:00Z,46,Memphis,16200,getdaytrends-catchup
+2026-11-30T08:00Z,47,Leila Pereira,16600,getdaytrends-catchup
+2026-11-30T08:00Z,48,Royal,61200,getdaytrends-catchup
+2026-11-30T08:00Z,49,Frimpong,49900,getdaytrends-catchup
+2026-11-30T08:00Z,50,Viradouro,,getdaytrends-catchup
