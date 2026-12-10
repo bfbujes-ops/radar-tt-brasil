@@ -1,0 +1,492 @@
+ts,rank,term,tweet_count,source
+2026-12-10T09:00Z,1,#PremioMultishow,30400,getdaytrends
+2026-12-10T09:00Z,2,Camilo Santana,11600,getdaytrends
+2026-12-10T09:00Z,3,Anitta,69800,getdaytrends
+2026-12-10T09:00Z,4,Arsenal,632300,getdaytrends
+2026-12-10T09:00Z,5,Listing ID,,getdaytrends
+2026-12-10T09:00Z,6,Toluca,45500,getdaytrends
+2026-12-10T09:00Z,7,#ProvaDofazendeiro,,getdaytrends
+2026-12-10T09:00Z,8,#JYPERespectLeeKnow,,getdaytrends
+2026-12-10T09:00Z,9,#JYPTreatLeeKnowBetter,,getdaytrends
+2026-12-10T09:00Z,10,JYPE PROTECT LEE KNOW,,getdaytrends
+2026-12-10T09:00Z,11,Fiuk,38200,getdaytrends
+2026-12-10T09:00Z,12,Nikolas,52100,getdaytrends
+2026-12-10T09:00Z,13,Helinho,,getdaytrends
+2026-12-10T09:00Z,14,Sosa,37000,getdaytrends
+2026-12-10T09:00Z,15,Isabel Teixeira,,getdaytrends
+2026-12-10T09:00Z,16,#NEWJEANSDISBAND,14400,getdaytrends
+2026-12-10T09:00Z,17,Sonic,499800,getdaytrends
+2026-12-10T09:00Z,18,Under 100,10700,getdaytrends
+2026-12-10T09:00Z,19,Américas,32000,getdaytrends
+2026-12-10T09:00Z,20,Stabile,,getdaytrends
+2026-12-10T09:00Z,21,Eduardo,145800,getdaytrends
+2026-12-10T09:00Z,22,Daniel Alves,,getdaytrends
+2026-12-10T09:00Z,23,Melody,38300,getdaytrends
+2026-12-10T09:00Z,24,Pedro Sampaio,,getdaytrends
+2026-12-10T09:00Z,25,Derby,27600,getdaytrends
+2026-12-10T09:00Z,26,Tove,,getdaytrends
+2026-12-10T09:00Z,27,peter poc,,getdaytrends
+2026-12-10T09:00Z,28,Konsa,147800,getdaytrends
+2026-12-10T09:00Z,29,Rhany,,getdaytrends
+2026-12-10T09:00Z,30,Orlando City,,getdaytrends
+2026-12-10T09:00Z,31,André,97400,getdaytrends
+2026-12-10T09:00Z,32,Silver,124100,getdaytrends
+2026-12-10T09:00Z,33,Flavio,43300,getdaytrends
+2026-12-10T09:00Z,34,Rui Borges,,getdaytrends
+2026-12-10T09:00Z,35,Rio Bonito,,getdaytrends
+2026-12-10T09:00Z,36,Injustice,22600,getdaytrends
+2026-12-10T09:00Z,37,Snape,19700,getdaytrends
+2026-12-10T09:00Z,38,Breia,11800,getdaytrends
+2026-12-10T09:00Z,39,Mamelodi,,getdaytrends
+2026-12-10T09:00Z,40,Mbappe,427900,getdaytrends
+2026-12-10T09:00Z,41,Shadow,178800,getdaytrends
+2026-12-10T09:00Z,42,Claude,190700,getdaytrends
+2026-12-10T09:00Z,43,Champions,213900,getdaytrends
+2026-12-10T09:00Z,44,$UBF,,getdaytrends
+2026-12-10T09:00Z,45,two strangers,,getdaytrends
+2026-12-10T09:00Z,46,Frank Miller,31000,getdaytrends
+2026-12-10T09:00Z,47,Alceu Valença,,getdaytrends
+2026-12-10T09:00Z,48,Gustavo Gómez,,getdaytrends
+2026-12-10T09:00Z,49,Tadeu,,getdaytrends
+2026-12-10T09:00Z,50,Cartola FC,,getdaytrends
+2026-12-10T08:00Z,1,#PremioMultishow,29900,getdaytrends-catchup
+2026-12-10T08:00Z,2,Camilo Santana,10800,getdaytrends-catchup
+2026-12-10T08:00Z,3,Anitta,68900,getdaytrends-catchup
+2026-12-10T08:00Z,4,Arsenal,617600,getdaytrends-catchup
+2026-12-10T08:00Z,5,Listing ID,,getdaytrends-catchup
+2026-12-10T08:00Z,6,Toluca,45400,getdaytrends-catchup
+2026-12-10T08:00Z,7,#ProvaDofazendeiro,,getdaytrends-catchup
+2026-12-10T08:00Z,8,#JYPERespectLeeKnow,,getdaytrends-catchup
+2026-12-10T08:00Z,9,#JYPTreatLeeKnowBetter,,getdaytrends-catchup
+2026-12-10T08:00Z,10,Fiuk,38000,getdaytrends-catchup
+2026-12-10T08:00Z,11,JYPE PROTECT LEE KNOW,,getdaytrends-catchup
+2026-12-10T08:00Z,12,Nikolas,52400,getdaytrends-catchup
+2026-12-10T08:00Z,13,Helinho,,getdaytrends-catchup
+2026-12-10T08:00Z,14,Sosa,36700,getdaytrends-catchup
+2026-12-10T08:00Z,15,Isabel Teixeira,,getdaytrends-catchup
+2026-12-10T08:00Z,16,#NEWJEANSDISBAND,14800,getdaytrends-catchup
+2026-12-10T08:00Z,17,Sonic,494000,getdaytrends-catchup
+2026-12-10T08:00Z,18,Under 100,10500,getdaytrends-catchup
+2026-12-10T08:00Z,19,Stabile,,getdaytrends-catchup
+2026-12-10T08:00Z,20,Américas,31900,getdaytrends-catchup
+2026-12-10T08:00Z,21,Pedro Sampaio,,getdaytrends-catchup
+2026-12-10T08:00Z,22,Eduardo,145300,getdaytrends-catchup
+2026-12-10T08:00Z,23,Daniel Alves,,getdaytrends-catchup
+2026-12-10T08:00Z,24,Melody,37900,getdaytrends-catchup
+2026-12-10T08:00Z,25,Derby,27700,getdaytrends-catchup
+2026-12-10T08:00Z,26,Rhany,,getdaytrends-catchup
+2026-12-10T08:00Z,27,Tove,,getdaytrends-catchup
+2026-12-10T08:00Z,28,peter poc,,getdaytrends-catchup
+2026-12-10T08:00Z,29,two strangers,,getdaytrends-catchup
+2026-12-10T08:00Z,30,André,97400,getdaytrends-catchup
+2026-12-10T08:00Z,31,Konsa,142400,getdaytrends-catchup
+2026-12-10T08:00Z,32,Orlando City,,getdaytrends-catchup
+2026-12-10T08:00Z,33,Silver,123000,getdaytrends-catchup
+2026-12-10T08:00Z,34,Flavio,43200,getdaytrends-catchup
+2026-12-10T08:00Z,35,Snape,20000,getdaytrends-catchup
+2026-12-10T08:00Z,36,Rui Borges,,getdaytrends-catchup
+2026-12-10T08:00Z,37,Rio Bonito,,getdaytrends-catchup
+2026-12-10T08:00Z,38,Injustice,22800,getdaytrends-catchup
+2026-12-10T08:00Z,39,Mbappe,412200,getdaytrends-catchup
+2026-12-10T08:00Z,40,Breia,12000,getdaytrends-catchup
+2026-12-10T08:00Z,41,Champions,213300,getdaytrends-catchup
+2026-12-10T08:00Z,42,Mamelodi,,getdaytrends-catchup
+2026-12-10T08:00Z,43,Frank Miller,32200,getdaytrends-catchup
+2026-12-10T08:00Z,44,Shadow,177100,getdaytrends-catchup
+2026-12-10T08:00Z,45,Claude,190600,getdaytrends-catchup
+2026-12-10T08:00Z,46,Slowdive,,getdaytrends-catchup
+2026-12-10T08:00Z,47,$UBF,,getdaytrends-catchup
+2026-12-10T08:00Z,48,Alceu Valença,,getdaytrends-catchup
+2026-12-10T08:00Z,49,Gustavo Gómez,,getdaytrends-catchup
+2026-12-10T08:00Z,50,Rosa de Saron,,getdaytrends-catchup
+2026-12-10T07:00Z,1,#PremioMultishow,29600,getdaytrends-catchup
+2026-12-10T07:00Z,2,Camilo Santana,10300,getdaytrends-catchup
+2026-12-10T07:00Z,3,Anitta,68300,getdaytrends-catchup
+2026-12-10T07:00Z,4,#JYPTreatLeeKnowBetter,,getdaytrends-catchup
+2026-12-10T07:00Z,5,#JYPERespectLeeKnow,,getdaytrends-catchup
+2026-12-10T07:00Z,6,JYPE PROTECT LEE KNOW,,getdaytrends-catchup
+2026-12-10T07:00Z,7,Listing ID,,getdaytrends-catchup
+2026-12-10T07:00Z,8,Isabel Teixeira,,getdaytrends-catchup
+2026-12-10T07:00Z,9,#ProvaDofazendeiro,,getdaytrends-catchup
+2026-12-10T07:00Z,10,Pedro Sampaio,,getdaytrends-catchup
+2026-12-10T07:00Z,11,Under 100,10200,getdaytrends-catchup
+2026-12-10T07:00Z,12,Melody,38200,getdaytrends-catchup
+2026-12-10T07:00Z,13,two strangers,,getdaytrends-catchup
+2026-12-10T07:00Z,14,Casa Civil,,getdaytrends-catchup
+2026-12-10T07:00Z,15,Rosa de Saron,,getdaytrends-catchup
+2026-12-10T07:00Z,16,PEÃO TODO TATUADO,,getdaytrends-catchup
+2026-12-10T07:00Z,17,Mack,21700,getdaytrends-catchup
+2026-12-10T07:00Z,18,#FicaAriela,,getdaytrends-catchup
+2026-12-10T07:00Z,19,Tadeu,,getdaytrends-catchup
+2026-12-10T07:00Z,20,ISMA,,getdaytrends-catchup
+2026-12-10T07:00Z,21,ESTELIONATO ELEITORAL,,getdaytrends-catchup
+2026-12-10T07:00Z,22,$UBF,,getdaytrends-catchup
+2026-12-10T07:00Z,23,Bidon,,getdaytrends-catchup
+2026-12-10T07:00Z,24,Aurora,46300,getdaytrends-catchup
+2026-12-10T07:00Z,25,Under 50,,getdaytrends-catchup
+2026-12-10T07:00Z,26,Jetski,,getdaytrends-catchup
+2026-12-10T07:00Z,27,Duquesa,,getdaytrends-catchup
+2026-12-10T07:00Z,28,Daniela Mercury,,getdaytrends-catchup
+2026-12-10T07:00Z,29,EQUILIBRIVM,,getdaytrends-catchup
+2026-12-10T07:00Z,30,Trabalhadores,10600,getdaytrends-catchup
+2026-12-10T07:00Z,31,Marisa Monte,,getdaytrends-catchup
+2026-12-10T07:00Z,32,Rauls,,getdaytrends-catchup
+2026-12-10T07:00Z,33,Venus,43000,getdaytrends-catchup
+2026-12-10T07:00Z,34,TRAIDOR,,getdaytrends-catchup
+2026-12-10T07:00Z,35,Aries,17200,getdaytrends-catchup
+2026-12-10T07:00Z,36,Papa,154900,getdaytrends-catchup
+2026-12-10T07:00Z,37,Churrasco,,getdaytrends-catchup
+2026-12-10T07:00Z,38,#ForaAnaBruna,,getdaytrends-catchup
+2026-12-10T07:00Z,39,#TeamFriends,,getdaytrends-catchup
+2026-12-10T07:00Z,40,#TaxaOAgro,,getdaytrends-catchup
+2026-12-10T07:00Z,41,#zeenunewdisband,,getdaytrends-catchup
+2026-12-10T07:00Z,42,#MisoginiaECrime,,getdaytrends-catchup
+2026-12-10T06:00Z,1,#PremioMultishow,29200,getdaytrends-catchup
+2026-12-10T06:00Z,2,Anitta,67700,getdaytrends-catchup
+2026-12-10T06:00Z,3,Camilo Santana,,getdaytrends-catchup
+2026-12-10T06:00Z,4,#JYPERespectLeeKnow,,getdaytrends-catchup
+2026-12-10T06:00Z,5,#JYPTreatLeeKnowBetter,,getdaytrends-catchup
+2026-12-10T06:00Z,6,#ProvaDofazendeiro,,getdaytrends-catchup
+2026-12-10T06:00Z,7,JYPE PROTECT LEE KNOW,,getdaytrends-catchup
+2026-12-10T06:00Z,8,Isabel Teixeira,,getdaytrends-catchup
+2026-12-10T06:00Z,9,Pedro Sampaio,,getdaytrends-catchup
+2026-12-10T06:00Z,10,Listing ID,,getdaytrends-catchup
+2026-12-10T06:00Z,11,Melody,38100,getdaytrends-catchup
+2026-12-10T06:00Z,12,Alceu Valença,,getdaytrends-catchup
+2026-12-10T06:00Z,13,Rosa de Saron,,getdaytrends-catchup
+2026-12-10T06:00Z,14,Under 100,,getdaytrends-catchup
+2026-12-10T06:00Z,15,PEÃO TODO TATUADO,,getdaytrends-catchup
+2026-12-10T06:00Z,16,Tadeu,,getdaytrends-catchup
+2026-12-10T06:00Z,17,ISMA,,getdaytrends-catchup
+2026-12-10T06:00Z,18,#FicaAriela,,getdaytrends-catchup
+2026-12-10T06:00Z,19,ESTELIONATO ELEITORAL,,getdaytrends-catchup
+2026-12-10T06:00Z,20,Casa Civil,,getdaytrends-catchup
+2026-12-10T06:00Z,21,Daniela Mercury,,getdaytrends-catchup
+2026-12-10T06:00Z,22,two strangers,,getdaytrends-catchup
+2026-12-10T06:00Z,23,Chico Chico,50800,getdaytrends-catchup
+2026-12-10T06:00Z,24,Aurora,45900,getdaytrends-catchup
+2026-12-10T06:00Z,25,Under 50,,getdaytrends-catchup
+2026-12-10T06:00Z,26,Jetski,,getdaytrends-catchup
+2026-12-10T06:00Z,27,Bidon,,getdaytrends-catchup
+2026-12-10T06:00Z,28,O Jão,42900,getdaytrends-catchup
+2026-12-10T06:00Z,29,Viviane Batidão,,getdaytrends-catchup
+2026-12-10T06:00Z,30,Só Pra Tu,,getdaytrends-catchup
+2026-12-10T06:00Z,31,Chitãozinho,,getdaytrends-catchup
+2026-12-10T06:00Z,32,$UBF,,getdaytrends-catchup
+2026-12-10T06:00Z,33,Duquesa,,getdaytrends-catchup
+2026-12-10T06:00Z,34,Gospel,18000,getdaytrends-catchup
+2026-12-10T06:00Z,35,Xororó,,getdaytrends-catchup
+2026-12-10T06:00Z,36,EQUILIBRIVM,,getdaytrends-catchup
+2026-12-10T06:00Z,37,Venus,42900,getdaytrends-catchup
+2026-12-10T06:00Z,38,Rauls,,getdaytrends-catchup
+2026-12-10T06:00Z,39,Trabalhadores,10400,getdaytrends-catchup
+2026-12-10T06:00Z,40,Liniker,,getdaytrends-catchup
+2026-12-10T06:00Z,41,Osasco,,getdaytrends-catchup
+2026-12-10T06:00Z,42,Funk,15300,getdaytrends-catchup
+2026-12-10T06:00Z,43,Aries,17100,getdaytrends-catchup
+2026-12-10T06:00Z,44,Papa,155200,getdaytrends-catchup
+2026-12-10T06:00Z,45,Nunes Marques,,getdaytrends-catchup
+2026-12-10T06:00Z,46,Churrasco,,getdaytrends-catchup
+2026-12-10T06:00Z,47,TRAIDOR,,getdaytrends-catchup
+2026-12-10T06:00Z,48,Samira,,getdaytrends-catchup
+2026-12-10T06:00Z,49,Tábata,,getdaytrends-catchup
+2026-12-10T06:00Z,50,Sherex,14000,getdaytrends-catchup
+2026-12-10T05:00Z,1,#PremioMultishow,28200,getdaytrends-catchup
+2026-12-10T05:00Z,2,Anitta,66000,getdaytrends-catchup
+2026-12-10T05:00Z,3,Camilo Santana,,getdaytrends-catchup
+2026-12-10T05:00Z,4,#ProvaDofazendeiro,,getdaytrends-catchup
+2026-12-10T05:00Z,5,#JYPERespectLeeKnow,,getdaytrends-catchup
+2026-12-10T05:00Z,6,#JYPTreatLeeKnowBetter,,getdaytrends-catchup
+2026-12-10T05:00Z,7,Isabel Teixeira,,getdaytrends-catchup
+2026-12-10T05:00Z,8,JYPE PROTECT LEE KNOW,,getdaytrends-catchup
+2026-12-10T05:00Z,9,Melody,38000,getdaytrends-catchup
+2026-12-10T05:00Z,10,Alceu Valença,,getdaytrends-catchup
+2026-12-10T05:00Z,11,Rosa de Saron,,getdaytrends-catchup
+2026-12-10T05:00Z,12,PEÃO TODO TATUADO,,getdaytrends-catchup
+2026-12-10T05:00Z,13,Listing ID,,getdaytrends-catchup
+2026-12-10T05:00Z,14,Tadeu,,getdaytrends-catchup
+2026-12-10T05:00Z,15,ISMA,,getdaytrends-catchup
+2026-12-10T05:00Z,16,#FicaAriela,,getdaytrends-catchup
+2026-12-10T05:00Z,17,Daniela Mercury,,getdaytrends-catchup
+2026-12-10T05:00Z,18,Duquesa,,getdaytrends-catchup
+2026-12-10T05:00Z,19,Aurora,45700,getdaytrends-catchup
+2026-12-10T05:00Z,20,Chico Chico,50400,getdaytrends-catchup
+2026-12-10T05:00Z,21,Jetski,,getdaytrends-catchup
+2026-12-10T05:00Z,22,Viviane Batidão,,getdaytrends-catchup
+2026-12-10T05:00Z,23,ESTELIONATO ELEITORAL,,getdaytrends-catchup
+2026-12-10T05:00Z,24,O Jão,42200,getdaytrends-catchup
+2026-12-10T05:00Z,25,Só Pra Tu,,getdaytrends-catchup
+2026-12-10T05:00Z,26,Chitãozinho,,getdaytrends-catchup
+2026-12-10T05:00Z,27,Under 100,,getdaytrends-catchup
+2026-12-10T05:00Z,28,two strangers,,getdaytrends-catchup
+2026-12-10T05:00Z,29,Gospel,18100,getdaytrends-catchup
+2026-12-10T05:00Z,30,EQUILIBRIVM TOUR,,getdaytrends-catchup
+2026-12-10T05:00Z,31,Bidon,,getdaytrends-catchup
+2026-12-10T05:00Z,32,Venus,42800,getdaytrends-catchup
+2026-12-10T05:00Z,33,Rachel Reis,,getdaytrends-catchup
+2026-12-10T05:00Z,34,Intak,,getdaytrends-catchup
+2026-12-10T05:00Z,35,Liniker,,getdaytrends-catchup
+2026-12-10T05:00Z,36,SIMONE MENDES,,getdaytrends-catchup
+2026-12-10T05:00Z,37,Armando Mendonça,,getdaytrends-catchup
+2026-12-10T05:00Z,38,Marcelle,,getdaytrends-catchup
+2026-12-10T05:00Z,39,Panda,41800,getdaytrends-catchup
+2026-12-10T05:00Z,40,Osasco,,getdaytrends-catchup
+2026-12-10T05:00Z,41,André,97500,getdaytrends-catchup
+2026-12-10T05:00Z,42,Rauls,,getdaytrends-catchup
+2026-12-10T05:00Z,43,Clipe TVZ,,getdaytrends-catchup
+2026-12-10T05:00Z,44,$UBF,,getdaytrends-catchup
+2026-12-10T05:00Z,45,Funk,15200,getdaytrends-catchup
+2026-12-10T05:00Z,46,Trabalhadores,10100,getdaytrends-catchup
+2026-12-10T05:00Z,47,Papa,155500,getdaytrends-catchup
+2026-12-10T05:00Z,48,Teresa Cristina,,getdaytrends-catchup
+2026-12-10T05:00Z,49,gaby amarantos,,getdaytrends-catchup
+2026-12-10T05:00Z,50,indicios,24600,getdaytrends-catchup
+2026-12-10T04:00Z,1,#PremioMultishow,26200,getdaytrends-catchup
+2026-12-10T04:00Z,2,Anitta,61600,getdaytrends-catchup
+2026-12-10T04:00Z,3,#ProvaDofazendeiro,,getdaytrends-catchup
+2026-12-10T04:00Z,4,Camilo Santana,,getdaytrends-catchup
+2026-12-10T04:00Z,5,Isabel Teixeira,,getdaytrends-catchup
+2026-12-10T04:00Z,6,#JYPERespectLeeKnow,,getdaytrends-catchup
+2026-12-10T04:00Z,7,#JYPTreatLeeKnowBetter,,getdaytrends-catchup
+2026-12-10T04:00Z,8,Melody,37900,getdaytrends-catchup
+2026-12-10T04:00Z,9,JYPE PROTECT LEE KNOW,,getdaytrends-catchup
+2026-12-10T04:00Z,10,Alceu Valença,,getdaytrends-catchup
+2026-12-10T04:00Z,11,Rosa de Saron,,getdaytrends-catchup
+2026-12-10T04:00Z,12,PEÃO TODO TATUADO,,getdaytrends-catchup
+2026-12-10T04:00Z,13,Tadeu,,getdaytrends-catchup
+2026-12-10T04:00Z,14,ISMA,,getdaytrends-catchup
+2026-12-10T04:00Z,15,Daniela Mercury,,getdaytrends-catchup
+2026-12-10T04:00Z,16,#FicaAriela,,getdaytrends-catchup
+2026-12-10T04:00Z,17,Jetski,,getdaytrends-catchup
+2026-12-10T04:00Z,18,Duquesa,,getdaytrends-catchup
+2026-12-10T04:00Z,19,Aurora,45500,getdaytrends-catchup
+2026-12-10T04:00Z,20,Chico Chico,50000,getdaytrends-catchup
+2026-12-10T04:00Z,21,Listing ID,,getdaytrends-catchup
+2026-12-10T04:00Z,22,Viviane Batidão,,getdaytrends-catchup
+2026-12-10T04:00Z,23,Só Pra Tu,,getdaytrends-catchup
+2026-12-10T04:00Z,24,O Jão,40600,getdaytrends-catchup
+2026-12-10T04:00Z,25,Xororó,,getdaytrends-catchup
+2026-12-10T04:00Z,26,EQUILIBRIVM,,getdaytrends-catchup
+2026-12-10T04:00Z,27,Gospel,18100,getdaytrends-catchup
+2026-12-10T04:00Z,28,Osasco,,getdaytrends-catchup
+2026-12-10T04:00Z,29,Under 100,,getdaytrends-catchup
+2026-12-10T04:00Z,30,Venus,42700,getdaytrends-catchup
+2026-12-10T04:00Z,31,Rachel Reis,,getdaytrends-catchup
+2026-12-10T04:00Z,32,Intak,,getdaytrends-catchup
+2026-12-10T04:00Z,33,SIMONE MENDES,,getdaytrends-catchup
+2026-12-10T04:00Z,34,Armando Mendonça,,getdaytrends-catchup
+2026-12-10T04:00Z,35,Liniker,,getdaytrends-catchup
+2026-12-10T04:00Z,36,Marcelle,,getdaytrends-catchup
+2026-12-10T04:00Z,37,two strangers,,getdaytrends-catchup
+2026-12-10T04:00Z,38,Panda,42000,getdaytrends-catchup
+2026-12-10T04:00Z,39,Nanda Tsunami,,getdaytrends-catchup
+2026-12-10T04:00Z,40,André,97400,getdaytrends-catchup
+2026-12-10T04:00Z,41,Clipe TVZ,,getdaytrends-catchup
+2026-12-10T04:00Z,42,$UBF,,getdaytrends-catchup
+2026-12-10T04:00Z,43,Rauls,,getdaytrends-catchup
+2026-12-10T04:00Z,44,Churrasco,,getdaytrends-catchup
+2026-12-10T04:00Z,45,$ACR,,getdaytrends-catchup
+2026-12-10T04:00Z,46,Stabile,,getdaytrends-catchup
+2026-12-10T04:00Z,47,Arsenal,563300,getdaytrends-catchup
+2026-12-10T04:00Z,48,Rebeca,10800,getdaytrends-catchup
+2026-12-10T04:00Z,49,Joaquín Papa,,getdaytrends-catchup
+2026-12-10T04:00Z,50,Funk,15100,getdaytrends-catchup
+2026-12-10T03:00Z,1,#PremioMultishow,16100,getdaytrends-catchup
+2026-12-10T03:00Z,2,Anitta,48700,getdaytrends-catchup
+2026-12-10T03:00Z,3,#ProvaDofazendeiro,,getdaytrends-catchup
+2026-12-10T03:00Z,4,Isabel Teixeira,,getdaytrends-catchup
+2026-12-10T03:00Z,5,#JYPERespectLeeKnow,,getdaytrends-catchup
+2026-12-10T03:00Z,6,#JYPTreatLeeKnowBetter,,getdaytrends-catchup
+2026-12-10T03:00Z,7,JYPE PROTECT LEE KNOW,,getdaytrends-catchup
+2026-12-10T03:00Z,8,Melody,37100,getdaytrends-catchup
+2026-12-10T03:00Z,9,Tadeu,,getdaytrends-catchup
+2026-12-10T03:00Z,10,Daniela Mercury,,getdaytrends-catchup
+2026-12-10T03:00Z,11,Duquesa,,getdaytrends-catchup
+2026-12-10T03:00Z,12,#VoleiNaGETV,,getdaytrends-catchup
+2026-12-10T03:00Z,13,Listing ID,,getdaytrends-catchup
+2026-12-10T03:00Z,14,Viviane Batidão,,getdaytrends-catchup
+2026-12-10T03:00Z,15,Camilo Santana,,getdaytrends-catchup
+2026-12-10T03:00Z,16,Chitãozinho,,getdaytrends-catchup
+2026-12-10T03:00Z,17,Só Pra Tu,,getdaytrends-catchup
+2026-12-10T03:00Z,18,Aurora,44400,getdaytrends-catchup
+2026-12-10T03:00Z,19,Osasco,,getdaytrends-catchup
+2026-12-10T03:00Z,20,EQUILIBRIVM TOUR,,getdaytrends-catchup
+2026-12-10T03:00Z,21,Under 100,,getdaytrends-catchup
+2026-12-10T03:00Z,22,O Jão,36100,getdaytrends-catchup
+2026-12-10T03:00Z,23,Armando Mendonça,,getdaytrends-catchup
+2026-12-10T03:00Z,24,Venus,42100,getdaytrends-catchup
+2026-12-10T03:00Z,25,Arsenal,554400,getdaytrends-catchup
+2026-12-10T03:00Z,26,André,97800,getdaytrends-catchup
+2026-12-10T03:00Z,27,Marcelle,,getdaytrends-catchup
+2026-12-10T03:00Z,28,SIMONE MENDES,,getdaytrends-catchup
+2026-12-10T03:00Z,29,Liniker,,getdaytrends-catchup
+2026-12-10T03:00Z,30,Nanda Tsunami,,getdaytrends-catchup
+2026-12-10T03:00Z,31,Rachel Reis,,getdaytrends-catchup
+2026-12-10T03:00Z,32,Panda,41900,getdaytrends-catchup
+2026-12-10T03:00Z,33,Jetski,,getdaytrends-catchup
+2026-12-10T03:00Z,34,Rauls,,getdaytrends-catchup
+2026-12-10T03:00Z,35,Stysiak,,getdaytrends-catchup
+2026-12-10T03:00Z,36,$UBF,,getdaytrends-catchup
+2026-12-10T03:00Z,37,two strangers,,getdaytrends-catchup
+2026-12-10T03:00Z,38,Churrasco,,getdaytrends-catchup
+2026-12-10T03:00Z,39,$ACR,,getdaytrends-catchup
+2026-12-10T03:00Z,40,Luizomar,,getdaytrends-catchup
+2026-12-10T03:00Z,41,Stabile,,getdaytrends-catchup
+2026-12-10T03:00Z,42,Clipe TVZ,,getdaytrends-catchup
+2026-12-10T03:00Z,43,Real Madrid,337900,getdaytrends-catchup
+2026-12-10T03:00Z,44,Rebeca,10700,getdaytrends-catchup
+2026-12-10T03:00Z,45,Joaquín Papa,,getdaytrends-catchup
+2026-12-10T03:00Z,46,ecza,,getdaytrends-catchup
+2026-12-10T03:00Z,47,Funk,14900,getdaytrends-catchup
+2026-12-10T03:00Z,48,Teresa Cristina,,getdaytrends-catchup
+2026-12-10T03:00Z,49,Samira,,getdaytrends-catchup
+2026-12-10T03:00Z,50,BREGA,,getdaytrends-catchup
+2026-12-10T02:00Z,1,#PremioMultishow,,getdaytrends-catchup
+2026-12-10T02:00Z,2,#VoleiNaGETV,,getdaytrends-catchup
+2026-12-10T02:00Z,3,#ProvaDofazendeiro,,getdaytrends-catchup
+2026-12-10T02:00Z,4,Listing ID,,getdaytrends-catchup
+2026-12-10T02:00Z,5,#JYPTreatLeeKnowBetter,,getdaytrends-catchup
+2026-12-10T02:00Z,6,#JYPERespectLeeKnow,,getdaytrends-catchup
+2026-12-10T02:00Z,7,Osasco,,getdaytrends-catchup
+2026-12-10T02:00Z,8,JYPE PROTECT LEE KNOW,,getdaytrends-catchup
+2026-12-10T02:00Z,9,Tadeu,,getdaytrends-catchup
+2026-12-10T02:00Z,10,Daniela Mercury,,getdaytrends-catchup
+2026-12-10T02:00Z,11,Marcelle,,getdaytrends-catchup
+2026-12-10T02:00Z,12,Under 100,,getdaytrends-catchup
+2026-12-10T02:00Z,13,Isabel Teixeira,,getdaytrends-catchup
+2026-12-10T02:00Z,14,Arsenal,545300,getdaytrends-catchup
+2026-12-10T02:00Z,15,$UBF,,getdaytrends-catchup
+2026-12-10T02:00Z,16,André,98700,getdaytrends-catchup
+2026-12-10T02:00Z,17,Armando Mendonça,,getdaytrends-catchup
+2026-12-10T02:00Z,18,EQUILIBRIVM,,getdaytrends-catchup
+2026-12-10T02:00Z,19,Clipe TVZ,,getdaytrends-catchup
+2026-12-10T02:00Z,20,Stysiak,,getdaytrends-catchup
+2026-12-10T02:00Z,21,Churrasco,,getdaytrends-catchup
+2026-12-10T02:00Z,22,Rebeca,10800,getdaytrends-catchup
+2026-12-10T02:00Z,23,Luizomar,,getdaytrends-catchup
+2026-12-10T02:00Z,24,ecza,,getdaytrends-catchup
+2026-12-10T02:00Z,25,Real Madrid,332800,getdaytrends-catchup
+2026-12-10T02:00Z,26,Stabile,,getdaytrends-catchup
+2026-12-10T02:00Z,27,Venus,41900,getdaytrends-catchup
+2026-12-10T02:00Z,28,Samira,,getdaytrends-catchup
+2026-12-10T02:00Z,29,Joaquín Papa,,getdaytrends-catchup
+2026-12-10T02:00Z,30,Milho,,getdaytrends-catchup
+2026-12-10T02:00Z,31,Toffoli,10900,getdaytrends-catchup
+2026-12-10T02:00Z,32,indicios,22400,getdaytrends-catchup
+2026-12-10T02:00Z,33,Galípolo,,getdaytrends-catchup
+2026-12-10T02:00Z,34,Antropova,,getdaytrends-catchup
+2026-12-10T02:00Z,35,pizza,46000,getdaytrends-catchup
+2026-12-10T02:00Z,36,Karakurt,,getdaytrends-catchup
+2026-12-10T02:00Z,37,Rauls,,getdaytrends-catchup
+2026-12-10T02:00Z,38,Nunes Marques,,getdaytrends-catchup
+2026-12-10T02:00Z,39,Sosa,34500,getdaytrends-catchup
+2026-12-10T02:00Z,40,LUDMILLA QUARENTA GRAUS,,getdaytrends-catchup
+2026-12-10T02:00Z,41,Américas,30800,getdaytrends-catchup
+2026-12-10T02:00Z,42,Camilo Santana,,getdaytrends-catchup
+2026-12-10T02:00Z,43,Randy Newman,,getdaytrends-catchup
+2026-12-10T02:00Z,44,Cebola,,getdaytrends-catchup
+2026-12-10T02:00Z,45,Mbappe,349000,getdaytrends-catchup
+2026-12-10T02:00Z,46,Konsa,118400,getdaytrends-catchup
+2026-12-10T02:00Z,47,Copom,,getdaytrends-catchup
+2026-12-10T02:00Z,48,Brigitte,,getdaytrends-catchup
+2026-12-10T02:00Z,49,Bela,116200,getdaytrends-catchup
+2026-12-10T02:00Z,50,Cachorro,50400,getdaytrends-catchup
+2026-12-10T01:00Z,1,#PremioMultishow,,getdaytrends-catchup
+2026-12-10T01:00Z,2,#VoleiNaGETV,,getdaytrends-catchup
+2026-12-10T01:00Z,3,Osasco,,getdaytrends-catchup
+2026-12-10T01:00Z,4,Listing ID,,getdaytrends-catchup
+2026-12-10T01:00Z,5,Arsenal,535600,getdaytrends-catchup
+2026-12-10T01:00Z,6,Marcelle,,getdaytrends-catchup
+2026-12-10T01:00Z,7,#TeamFriends,,getdaytrends-catchup
+2026-12-10T01:00Z,8,#YEOSANGxMAISONMARGIELA,,getdaytrends-catchup
+2026-12-10T01:00Z,9,#JulietteBrasilidades,,getdaytrends-catchup
+2026-12-10T01:00Z,10,Real Madrid,325700,getdaytrends-catchup
+2026-12-10T01:00Z,11,JYPE PROTECT LEE KNOW,,getdaytrends-catchup
+2026-12-10T01:00Z,12,Clipe TVZ,,getdaytrends-catchup
+2026-12-10T01:00Z,13,Under 100,,getdaytrends-catchup
+2026-12-10T01:00Z,14,Stysiak,,getdaytrends-catchup
+2026-12-10T01:00Z,15,Churrasco,,getdaytrends-catchup
+2026-12-10T01:00Z,16,indicios,20300,getdaytrends-catchup
+2026-12-10T01:00Z,17,ecza,,getdaytrends-catchup
+2026-12-10T01:00Z,18,Toffoli,,getdaytrends-catchup
+2026-12-10T01:00Z,19,Milho,,getdaytrends-catchup
+2026-12-10T01:00Z,20,Samira,,getdaytrends-catchup
+2026-12-10T01:00Z,21,Américas,30200,getdaytrends-catchup
+2026-12-10T01:00Z,22,Mbappe,337900,getdaytrends-catchup
+2026-12-10T01:00Z,23,Bela,118000,getdaytrends-catchup
+2026-12-10T01:00Z,24,Original,199000,getdaytrends-catchup
+2026-12-10T01:00Z,25,Rebeca,10800,getdaytrends-catchup
+2026-12-10T01:00Z,26,Liverpool,82100,getdaytrends-catchup
+2026-12-10T01:00Z,27,Konsa,114800,getdaytrends-catchup
+2026-12-10T01:00Z,28,Karakurt,,getdaytrends-catchup
+2026-12-10T01:00Z,29,Sosa,34000,getdaytrends-catchup
+2026-12-10T01:00Z,30,Toluca,42600,getdaytrends-catchup
+2026-12-10T01:00Z,31,LUDMILLA QUARENTA GRAUS,,getdaytrends-catchup
+2026-12-10T01:00Z,32,Mourinho,102600,getdaytrends-catchup
+2026-12-10T01:00Z,33,Randy Newman,,getdaytrends-catchup
+2026-12-10T01:00Z,34,André,98100,getdaytrends-catchup
+2026-12-10T01:00Z,35,Joaquín Papa,,getdaytrends-catchup
+2026-12-10T01:00Z,36,Selic,,getdaytrends-catchup
+2026-12-10T01:00Z,37,Antropova,,getdaytrends-catchup
+2026-12-10T01:00Z,38,Nunes Marques,,getdaytrends-catchup
+2026-12-10T01:00Z,39,QUEIJO,,getdaytrends-catchup
+2026-12-10T01:00Z,40,Iraola,11100,getdaytrends-catchup
+2026-12-10T01:00Z,41,Diomande,55300,getdaytrends-catchup
+2026-12-10T01:00Z,42,Rotten Tomatoes,,getdaytrends-catchup
+2026-12-10T01:00Z,43,Madueke,28000,getdaytrends-catchup
+2026-12-10T01:00Z,44,Osmar Stabile,,getdaytrends-catchup
+2026-12-10T01:00Z,45,Derby,26500,getdaytrends-catchup
+2026-12-10T01:00Z,46,Copom,,getdaytrends-catchup
+2026-12-10T01:00Z,47,ADOR RESPECT HUMAN RIGHTS,,getdaytrends-catchup
+2026-12-10T01:00Z,48,Twin Peaks,18700,getdaytrends-catchup
+2026-12-10T01:00Z,49,Tzolis,30700,getdaytrends-catchup
+2026-12-10T01:00Z,50,Champions,209200,getdaytrends-catchup
+2026-12-10T00:00Z,1,Arsenal,517100,getdaytrends-catchup
+2026-12-10T00:00Z,2,#VoleiNaGETV,,getdaytrends-catchup
+2026-12-10T00:00Z,3,Listing ID,,getdaytrends-catchup
+2026-12-10T00:00Z,4,#JulietteBrasilidades,,getdaytrends-catchup
+2026-12-10T00:00Z,5,#JãoNoPrêmioMultishow,,getdaytrends-catchup
+2026-12-10T00:00Z,6,Liverpool,80400,getdaytrends-catchup
+2026-12-10T00:00Z,7,#MisoginiaECrime,,getdaytrends-catchup
+2026-12-10T00:00Z,8,Mbappe,320500,getdaytrends-catchup
+2026-12-10T00:00Z,9,#TeamFriends,,getdaytrends-catchup
+2026-12-10T00:00Z,10,Churrasco,,getdaytrends-catchup
+2026-12-10T00:00Z,11,Américas,29200,getdaytrends-catchup
+2026-12-10T00:00Z,12,Konsa,110200,getdaytrends-catchup
+2026-12-10T00:00Z,13,Milho,,getdaytrends-catchup
+2026-12-10T00:00Z,14,Randy Newman,,getdaytrends-catchup
+2026-12-10T00:00Z,15,indicios,17600,getdaytrends-catchup
+2026-12-10T00:00Z,16,Bela,119300,getdaytrends-catchup
+2026-12-10T00:00Z,17,Diomande,52600,getdaytrends-catchup
+2026-12-10T00:00Z,18,Toffoli,,getdaytrends-catchup
+2026-12-10T00:00Z,19,Sosa,33200,getdaytrends-catchup
+2026-12-10T00:00Z,20,Tzolis,29600,getdaytrends-catchup
+2026-12-10T00:00Z,21,Derby,26000,getdaytrends-catchup
+2026-12-10T00:00Z,22,Marcelle,,getdaytrends-catchup
+2026-12-10T00:00Z,23,Porto,59900,getdaytrends-catchup
+2026-12-10T00:00Z,24,Mourinho,95400,getdaytrends-catchup
+2026-12-10T00:00Z,25,Osasco,,getdaytrends-catchup
+2026-12-10T00:00Z,26,Toluca,41400,getdaytrends-catchup
+2026-12-10T00:00Z,27,Selic,,getdaytrends-catchup
+2026-12-10T00:00Z,28,Samira,,getdaytrends-catchup
+2026-12-10T00:00Z,29,Original,198500,getdaytrends-catchup
+2026-12-10T00:00Z,30,Stysiak,,getdaytrends-catchup
+2026-12-10T00:00Z,31,JYPE PROTECT LEE KNOW,,getdaytrends-catchup
+2026-12-10T00:00Z,32,LUDMILLA QUARENTA GRAUS,,getdaytrends-catchup
+2026-12-10T00:00Z,33,Arteta,63500,getdaytrends-catchup
+2026-12-10T00:00Z,34,Bruno Guimarães,,getdaytrends-catchup
+2026-12-10T00:00Z,35,Helinho,,getdaytrends-catchup
+2026-12-10T00:00Z,36,Iraola,10800,getdaytrends-catchup
+2026-12-10T00:00Z,37,Saliba,37200,getdaytrends-catchup
+2026-12-10T00:00Z,38,QUEIJO,,getdaytrends-catchup
+2026-12-10T00:00Z,39,Florian Wirtz,,getdaytrends-catchup
+2026-12-10T00:00Z,40,Venus,41400,getdaytrends-catchup
+2026-12-10T00:00Z,41,Vini,62400,getdaytrends-catchup
+2026-12-10T00:00Z,42,Madueke,26600,getdaytrends-catchup
+2026-12-10T00:00Z,43,Champions,207900,getdaytrends-catchup
+2026-12-10T00:00Z,44,Copom,,getdaytrends-catchup
+2026-12-10T00:00Z,45,ADOR RESPECT HUMAN RIGHTS,,getdaytrends-catchup
+2026-12-10T00:00Z,46,Nunes Marques,,getdaytrends-catchup
+2026-12-10T00:00Z,47,Margo,,getdaytrends-catchup
+2026-12-10T00:00Z,48,Kassio,,getdaytrends-catchup
+2026-12-10T00:00Z,49,Mamelodi,,getdaytrends-catchup
