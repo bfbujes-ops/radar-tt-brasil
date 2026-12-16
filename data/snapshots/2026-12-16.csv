@@ -99,3 +99,546 @@ ts,rank,term,tweet_count,source
 2026-12-16T00:00Z,48,Farmácia Popular,18900,getdaytrends-catchup
 2026-12-16T00:00Z,49,Casa Branca,,getdaytrends-catchup
 2026-12-16T00:00Z,50,Copinha,,getdaytrends-catchup
+2026-12-16T12:00Z,1,Vingadores,46400,getdaytrends
+2026-12-16T12:00Z,2,Marvel,221100,getdaytrends
+2026-12-16T12:00Z,3,#RespectNamjoon,121600,getdaytrends
+2026-12-16T12:00Z,4,Trump,1400000,getdaytrends
+2026-12-16T12:00Z,5,Aslan,87300,getdaytrends
+2026-12-16T12:00Z,6,#CorridaDasBlogueiras8,45800,getdaytrends
+2026-12-16T12:00Z,7,Mpox,51100,getdaytrends
+2026-12-16T12:00Z,8,#LavaçãoNaFazenda,,getdaytrends
+2026-12-16T12:00Z,9,Wanda,61100,getdaytrends
+2026-12-16T12:00Z,10,Narnia,64200,getdaytrends
+2026-12-16T12:00Z,11,Thor,69600,getdaytrends
+2026-12-16T12:00Z,12,Gabriel,198100,getdaytrends
+2026-12-16T12:00Z,13,Loki,71900,getdaytrends
+2026-12-16T12:00Z,14,Dánica,39800,getdaytrends
+2026-12-16T12:00Z,15,#MasterChefBR,,getdaytrends
+2026-12-16T12:00Z,16,Tony Stark,20400,getdaytrends
+2026-12-16T12:00Z,17,Duna 3,13000,getdaytrends
+2026-12-16T12:00Z,18,Canoas,,getdaytrends
+2026-12-16T12:00Z,19,Fran,66100,getdaytrends
+2026-12-16T12:00Z,20,#ThinkOfEternity,,getdaytrends
+2026-12-16T12:00Z,21,Airton Souza,,getdaytrends
+2026-12-16T12:00Z,22,Linha 15-Prata,,getdaytrends
+2026-12-16T12:00Z,23,Ibaneis,23800,getdaytrends
+2026-12-16T12:00Z,24,Adilsinho,,getdaytrends
+2026-12-16T12:00Z,25,Steve Rogers,15800,getdaytrends
+2026-12-16T12:00Z,26,ANITTA X TETO,,getdaytrends
+2026-12-16T12:00Z,27,Greta,39400,getdaytrends
+2026-12-16T12:00Z,28,Farmácia Popular,25400,getdaytrends
+2026-12-16T12:00Z,29,Raoni,21800,getdaytrends
+2026-12-16T12:00Z,30,Lula,422500,getdaytrends
+2026-12-16T12:00Z,31,Canada,208200,getdaytrends
+2026-12-16T12:00Z,32,Renata,21300,getdaytrends
+2026-12-16T12:00Z,33,Tobey,24900,getdaytrends
+2026-12-16T12:00Z,34,Guerras Secretas,,getdaytrends
+2026-12-16T12:00Z,35,Río de Janeiro,38800,getdaytrends
+2026-12-16T12:00Z,36,JASPER FLAREY LIVE,87200,getdaytrends
+2026-12-16T12:00Z,37,Ricardo Nunes,13600,getdaytrends
+2026-12-16T12:00Z,38,miami,228300,getdaytrends
+2026-12-16T12:00Z,39,Steffone,,getdaytrends
+2026-12-16T12:00Z,40,Rotten Tomatoes,54100,getdaytrends
+2026-12-16T12:00Z,41,Código de Convite,,getdaytrends
+2026-12-16T12:00Z,42,Supergirl,34100,getdaytrends
+2026-12-16T12:00Z,43,Alia,17100,getdaytrends
+2026-12-16T12:00Z,44,Cancelo,54600,getdaytrends
+2026-12-16T12:00Z,45,Serginho,15500,getdaytrends
+2026-12-16T12:00Z,46,Tarcísio,65900,getdaytrends
+2026-12-16T12:00Z,47,WhatsApp,99600,getdaytrends
+2026-12-16T12:00Z,48,Paulo Vieira,,getdaytrends
+2026-12-16T12:00Z,49,ANAO,,getdaytrends
+2026-12-16T12:00Z,50,Escala 5x2,19700,getdaytrends
+2026-12-16T11:00Z,1,Vingadores,43400,getdaytrends-catchup
+2026-12-16T11:00Z,2,Marvel,219900,getdaytrends-catchup
+2026-12-16T11:00Z,3,#RespectNamjoon,120200,getdaytrends-catchup
+2026-12-16T11:00Z,4,Trump,1400000,getdaytrends-catchup
+2026-12-16T11:00Z,5,Aslan,84800,getdaytrends-catchup
+2026-12-16T11:00Z,6,#CorridaDasBlogueiras8,44200,getdaytrends-catchup
+2026-12-16T11:00Z,7,#LavaçãoNaFazenda,,getdaytrends-catchup
+2026-12-16T11:00Z,8,Mpox,50100,getdaytrends-catchup
+2026-12-16T11:00Z,9,Wanda,59400,getdaytrends-catchup
+2026-12-16T11:00Z,10,Narnia,62300,getdaytrends-catchup
+2026-12-16T11:00Z,11,Thor,67600,getdaytrends-catchup
+2026-12-16T11:00Z,12,Gabriel,197700,getdaytrends-catchup
+2026-12-16T11:00Z,13,Dánica,40100,getdaytrends-catchup
+2026-12-16T11:00Z,14,Loki,71000,getdaytrends-catchup
+2026-12-16T11:00Z,15,#MasterChefBR,,getdaytrends-catchup
+2026-12-16T11:00Z,16,Tony Stark,19600,getdaytrends-catchup
+2026-12-16T11:00Z,17,Duna 3,12400,getdaytrends-catchup
+2026-12-16T11:00Z,18,Fran,66000,getdaytrends-catchup
+2026-12-16T11:00Z,19,#ThinkOfEternity,,getdaytrends-catchup
+2026-12-16T11:00Z,20,Ibaneis,23700,getdaytrends-catchup
+2026-12-16T11:00Z,21,Farmácia Popular,24900,getdaytrends-catchup
+2026-12-16T11:00Z,22,Greta,38900,getdaytrends-catchup
+2026-12-16T11:00Z,23,ANITTA X TETO,,getdaytrends-catchup
+2026-12-16T11:00Z,24,Steve Rogers,14900,getdaytrends-catchup
+2026-12-16T11:00Z,25,Raoni,22800,getdaytrends-catchup
+2026-12-16T11:00Z,26,Linha 15-Prata,,getdaytrends-catchup
+2026-12-16T11:00Z,27,Renata,21200,getdaytrends-catchup
+2026-12-16T11:00Z,28,JASPER FLAREY LIVE,81100,getdaytrends-catchup
+2026-12-16T11:00Z,29,Canoas,,getdaytrends-catchup
+2026-12-16T11:00Z,30,Río de Janeiro,38900,getdaytrends-catchup
+2026-12-16T11:00Z,31,TETO É ORIGINAL,,getdaytrends-catchup
+2026-12-16T11:00Z,32,Canada,207800,getdaytrends-catchup
+2026-12-16T11:00Z,33,Tobey,24100,getdaytrends-catchup
+2026-12-16T11:00Z,34,Guerras Secretas,,getdaytrends-catchup
+2026-12-16T11:00Z,35,Steffone,,getdaytrends-catchup
+2026-12-16T11:00Z,36,miami,230100,getdaytrends-catchup
+2026-12-16T11:00Z,37,Ricardo Nunes,13300,getdaytrends-catchup
+2026-12-16T11:00Z,38,Rotten Tomatoes,52300,getdaytrends-catchup
+2026-12-16T11:00Z,39,Serginho,15500,getdaytrends-catchup
+2026-12-16T11:00Z,40,Cancelo,53500,getdaytrends-catchup
+2026-12-16T11:00Z,41,Supergirl,32800,getdaytrends-catchup
+2026-12-16T11:00Z,42,Alia,16900,getdaytrends-catchup
+2026-12-16T11:00Z,43,ANAO,,getdaytrends-catchup
+2026-12-16T11:00Z,44,WhatsApp,100300,getdaytrends-catchup
+2026-12-16T11:00Z,45,Paulo Vieira,,getdaytrends-catchup
+2026-12-16T11:00Z,46,Sttefone,,getdaytrends-catchup
+2026-12-16T11:00Z,47,Escala 5x2,18800,getdaytrends-catchup
+2026-12-16T11:00Z,48,Brigitte,,getdaytrends-catchup
+2026-12-16T11:00Z,49,Roda Viva,,getdaytrends-catchup
+2026-12-16T11:00Z,50,Tarcísio,66100,getdaytrends-catchup
+2026-12-16T10:00Z,1,Vingadores,41300,getdaytrends-catchup
+2026-12-16T10:00Z,2,Marvel,217600,getdaytrends-catchup
+2026-12-16T10:00Z,3,Thor,66100,getdaytrends-catchup
+2026-12-16T10:00Z,4,Loki,69600,getdaytrends-catchup
+2026-12-16T10:00Z,5,Tony Stark,19000,getdaytrends-catchup
+2026-12-16T10:00Z,6,Wanda,57800,getdaytrends-catchup
+2026-12-16T10:00Z,7,Steve Rogers,13800,getdaytrends-catchup
+2026-12-16T10:00Z,8,#JASPERCONCERTLIVE,78200,getdaytrends-catchup
+2026-12-16T10:00Z,9,Tobey,23100,getdaytrends-catchup
+2026-12-16T10:00Z,10,#BDSP,,getdaytrends-catchup
+2026-12-16T10:00Z,11,Guerras Secretas,,getdaytrends-catchup
+2026-12-16T10:00Z,12,#FestaAFazenda,,getdaytrends-catchup
+2026-12-16T10:00Z,13,Dánica,40200,getdaytrends-catchup
+2026-12-16T10:00Z,14,#CorridaDasBlogueiras8,43200,getdaytrends-catchup
+2026-12-16T10:00Z,15,Jokic,13900,getdaytrends-catchup
+2026-12-16T10:00Z,16,#MasterChefBR,,getdaytrends-catchup
+2026-12-16T10:00Z,17,Secret Wars,27900,getdaytrends-catchup
+2026-12-16T10:00Z,18,Magneto,11500,getdaytrends-catchup
+2026-12-16T10:00Z,19,Infinity Vision,10600,getdaytrends-catchup
+2026-12-16T10:00Z,20,Deadpool,14700,getdaytrends-catchup
+2026-12-16T10:00Z,21,Ultimato,,getdaytrends-catchup
+2026-12-16T10:00Z,22,Thanos,13500,getdaytrends-catchup
+2026-12-16T10:00Z,23,Guerra Infinita,,getdaytrends-catchup
+2026-12-16T10:00Z,24,Reed,34000,getdaytrends-catchup
+2026-12-16T10:00Z,25,Peggy,12700,getdaytrends-catchup
+2026-12-16T10:00Z,26,Odin,,getdaytrends-catchup
+2026-12-16T10:00Z,27,Homem Formiga,,getdaytrends-catchup
+2026-12-16T10:00Z,28,Bucky,38400,getdaytrends-catchup
+2026-12-16T10:00Z,29,Kang,53200,getdaytrends-catchup
+2026-12-16T10:00Z,30,Charli,17100,getdaytrends-catchup
+2026-12-16T10:00Z,31,Duna 3,12000,getdaytrends-catchup
+2026-12-16T10:00Z,32,Jean Grey,,getdaytrends-catchup
+2026-12-16T10:00Z,33,Alia,16700,getdaytrends-catchup
+2026-12-16T10:00Z,34,Natasha,30600,getdaytrends-catchup
+2026-12-16T10:00Z,35,Chani,,getdaytrends-catchup
+2026-12-16T10:00Z,36,Kevin Feige,12500,getdaytrends-catchup
+2026-12-16T10:00Z,37,Barbara,51700,getdaytrends-catchup
+2026-12-16T10:00Z,38,Supergirl,31400,getdaytrends-catchup
+2026-12-16T10:00Z,39,Ruby,84700,getdaytrends-catchup
+2026-12-16T10:00Z,40,#LavaçãoNaFazenda,,getdaytrends-catchup
+2026-12-16T10:00Z,41,#TestePontuaçãoTDoPênis,,getdaytrends-catchup
+2026-12-16T10:00Z,42,#TsaritsasCallToArms,12100,getdaytrends-catchup
+2026-12-16T10:00Z,43,#SerginhoCampeão,,getdaytrends-catchup
+2026-12-16T09:00Z,1,Vingadores,39900,getdaytrends-catchup
+2026-12-16T09:00Z,2,Marvel,216500,getdaytrends-catchup
+2026-12-16T09:00Z,3,Thor,64800,getdaytrends-catchup
+2026-12-16T09:00Z,4,Tony Stark,18300,getdaytrends-catchup
+2026-12-16T09:00Z,5,Wanda,56200,getdaytrends-catchup
+2026-12-16T09:00Z,6,Loki,68300,getdaytrends-catchup
+2026-12-16T09:00Z,7,Steve Rogers,13000,getdaytrends-catchup
+2026-12-16T09:00Z,8,Tobey,22200,getdaytrends-catchup
+2026-12-16T09:00Z,9,Dánica,40400,getdaytrends-catchup
+2026-12-16T09:00Z,10,#FestaAFazenda,,getdaytrends-catchup
+2026-12-16T09:00Z,11,Guerras Secretas,,getdaytrends-catchup
+2026-12-16T09:00Z,12,#LavaçãoNaFazenda,,getdaytrends-catchup
+2026-12-16T09:00Z,13,#CorridaDasBlogueiras8,42500,getdaytrends-catchup
+2026-12-16T09:00Z,14,Jokic,12800,getdaytrends-catchup
+2026-12-16T09:00Z,15,Infinity Vision,10200,getdaytrends-catchup
+2026-12-16T09:00Z,16,Ultimato,,getdaytrends-catchup
+2026-12-16T09:00Z,17,Secret Wars,27100,getdaytrends-catchup
+2026-12-16T09:00Z,18,Deadpool,14500,getdaytrends-catchup
+2026-12-16T09:00Z,19,Magneto,11400,getdaytrends-catchup
+2026-12-16T09:00Z,20,Gabriel,196500,getdaytrends-catchup
+2026-12-16T09:00Z,21,Thanos,13400,getdaytrends-catchup
+2026-12-16T09:00Z,22,#TestePontuaçãoTDoPênis,,getdaytrends-catchup
+2026-12-16T09:00Z,23,Guerra Infinita,,getdaytrends-catchup
+2026-12-16T09:00Z,24,Cigarette Smoke,11600,getdaytrends-catchup
+2026-12-16T09:00Z,25,Reed,33800,getdaytrends-catchup
+2026-12-16T09:00Z,26,Miguel,168000,getdaytrends-catchup
+2026-12-16T09:00Z,27,#TsaritsasCallToArms,11400,getdaytrends-catchup
+2026-12-16T09:00Z,28,Raça Negra,,getdaytrends-catchup
+2026-12-16T09:00Z,29,Peggy,12800,getdaytrends-catchup
+2026-12-16T09:00Z,30,Odin,,getdaytrends-catchup
+2026-12-16T09:00Z,31,Homem Formiga,,getdaytrends-catchup
+2026-12-16T09:00Z,32,Bucky,38300,getdaytrends-catchup
+2026-12-16T09:00Z,33,Fran,66200,getdaytrends-catchup
+2026-12-16T09:00Z,34,Robert Downey Jr,44300,getdaytrends-catchup
+2026-12-16T09:00Z,35,Kate Bishop,,getdaytrends-catchup
+2026-12-16T09:00Z,36,Kang,51800,getdaytrends-catchup
+2026-12-16T09:00Z,37,Barbara,51700,getdaytrends-catchup
+2026-12-16T09:00Z,38,Duna,29200,getdaytrends-catchup
+2026-12-16T09:00Z,39,Kevin Feige,12100,getdaytrends-catchup
+2026-12-16T09:00Z,40,Eternos,,getdaytrends-catchup
+2026-12-16T09:00Z,41,Charli,17100,getdaytrends-catchup
+2026-12-16T09:00Z,42,Alia,16700,getdaytrends-catchup
+2026-12-16T09:00Z,43,Jean Grey,,getdaytrends-catchup
+2026-12-16T09:00Z,44,Natasha,30700,getdaytrends-catchup
+2026-12-16T09:00Z,45,Chani,,getdaytrends-catchup
+2026-12-16T09:00Z,46,Narnia,59500,getdaytrends-catchup
+2026-12-16T09:00Z,47,Monica,58500,getdaytrends-catchup
+2026-12-16T09:00Z,48,Ruby,85300,getdaytrends-catchup
+2026-12-16T09:00Z,49,Supergirl,30200,getdaytrends-catchup
+2026-12-16T09:00Z,50,Anastasya,45900,getdaytrends-catchup
+2026-12-16T08:00Z,1,Vingadores,38600,getdaytrends-catchup
+2026-12-16T08:00Z,2,Marvel,215900,getdaytrends-catchup
+2026-12-16T08:00Z,3,Thor,63800,getdaytrends-catchup
+2026-12-16T08:00Z,4,Tony Stark,17700,getdaytrends-catchup
+2026-12-16T08:00Z,5,Steve Rogers,12400,getdaytrends-catchup
+2026-12-16T08:00Z,6,Wanda,54600,getdaytrends-catchup
+2026-12-16T08:00Z,7,Loki,66900,getdaytrends-catchup
+2026-12-16T08:00Z,8,#MasterChefBR,,getdaytrends-catchup
+2026-12-16T08:00Z,9,#LavaçãoNaFazenda,,getdaytrends-catchup
+2026-12-16T08:00Z,10,Dánica,40800,getdaytrends-catchup
+2026-12-16T08:00Z,11,#FestaAFazenda,,getdaytrends-catchup
+2026-12-16T08:00Z,12,Guerras Secretas,,getdaytrends-catchup
+2026-12-16T08:00Z,13,Tobey,21500,getdaytrends-catchup
+2026-12-16T08:00Z,14,#CorridaDasBlogueiras8,42100,getdaytrends-catchup
+2026-12-16T08:00Z,15,Infinity Vision,,getdaytrends-catchup
+2026-12-16T08:00Z,16,Jokic,11400,getdaytrends-catchup
+2026-12-16T08:00Z,17,Gabriel,196000,getdaytrends-catchup
+2026-12-16T08:00Z,18,Magneto,11300,getdaytrends-catchup
+2026-12-16T08:00Z,19,Ultimato,,getdaytrends-catchup
+2026-12-16T08:00Z,20,#TsaritsasCallToArms,10600,getdaytrends-catchup
+2026-12-16T08:00Z,21,Guerra Infinita,,getdaytrends-catchup
+2026-12-16T08:00Z,22,Cigarette Smoke,10300,getdaytrends-catchup
+2026-12-16T08:00Z,23,Secret Wars,26600,getdaytrends-catchup
+2026-12-16T08:00Z,24,Miguel,167700,getdaytrends-catchup
+2026-12-16T08:00Z,25,Raça Negra,,getdaytrends-catchup
+2026-12-16T08:00Z,26,Luiz Carlos,,getdaytrends-catchup
+2026-12-16T08:00Z,27,Peggy,12700,getdaytrends-catchup
+2026-12-16T08:00Z,28,Deadpool,14400,getdaytrends-catchup
+2026-12-16T08:00Z,29,Thanos,13400,getdaytrends-catchup
+2026-12-16T08:00Z,30,Reed,34000,getdaytrends-catchup
+2026-12-16T08:00Z,31,Bucky,38100,getdaytrends-catchup
+2026-12-16T08:00Z,32,Fran,66100,getdaytrends-catchup
+2026-12-16T08:00Z,33,Homem Formiga,,getdaytrends-catchup
+2026-12-16T08:00Z,34,Talitah,12300,getdaytrends-catchup
+2026-12-16T08:00Z,35,Robert Downey Jr,44100,getdaytrends-catchup
+2026-12-16T08:00Z,36,Kate Bishop,,getdaytrends-catchup
+2026-12-16T08:00Z,37,Alia,16600,getdaytrends-catchup
+2026-12-16T08:00Z,38,Duna 3,11500,getdaytrends-catchup
+2026-12-16T08:00Z,39,Kang,49900,getdaytrends-catchup
+2026-12-16T08:00Z,40,Barbara,51900,getdaytrends-catchup
+2026-12-16T08:00Z,41,Kevin Feige,11500,getdaytrends-catchup
+2026-12-16T08:00Z,42,Eternos,,getdaytrends-catchup
+2026-12-16T08:00Z,43,Charli,17200,getdaytrends-catchup
+2026-12-16T08:00Z,44,Chani,,getdaytrends-catchup
+2026-12-16T08:00Z,45,Aslan,79300,getdaytrends-catchup
+2026-12-16T08:00Z,46,Narnia,58000,getdaytrends-catchup
+2026-12-16T08:00Z,47,Natasha,30800,getdaytrends-catchup
+2026-12-16T08:00Z,48,Monica,58300,getdaytrends-catchup
+2026-12-16T08:00Z,49,Jean Grey,,getdaytrends-catchup
+2026-12-16T08:00Z,50,Ruby,86100,getdaytrends-catchup
+2026-12-16T07:00Z,1,Vingadores,35200,getdaytrends-catchup
+2026-12-16T07:00Z,2,Marvel,214000,getdaytrends-catchup
+2026-12-16T07:00Z,3,Thor,62400,getdaytrends-catchup
+2026-12-16T07:00Z,4,Wanda,52300,getdaytrends-catchup
+2026-12-16T07:00Z,5,#MasterChefBR,,getdaytrends-catchup
+2026-12-16T07:00Z,6,Tony Stark,16800,getdaytrends-catchup
+2026-12-16T07:00Z,7,#LavaçãoNaFazenda,,getdaytrends-catchup
+2026-12-16T07:00Z,8,Steve Rogers,11300,getdaytrends-catchup
+2026-12-16T07:00Z,9,#FestaAFazenda,,getdaytrends-catchup
+2026-12-16T07:00Z,10,#CorridaDasBlogueiras8,41800,getdaytrends-catchup
+2026-12-16T07:00Z,11,Dánica,41500,getdaytrends-catchup
+2026-12-16T07:00Z,12,Loki,65099,getdaytrends-catchup
+2026-12-16T07:00Z,13,Gabriel,195300,getdaytrends-catchup
+2026-12-16T07:00Z,14,Jokic,,getdaytrends-catchup
+2026-12-16T07:00Z,15,Raça Negra,,getdaytrends-catchup
+2026-12-16T07:00Z,16,#TsaritsasCallToArms,,getdaytrends-catchup
+2026-12-16T07:00Z,17,Guerras Secretas,,getdaytrends-catchup
+2026-12-16T07:00Z,18,Miguel,167200,getdaytrends-catchup
+2026-12-16T07:00Z,19,Cigarette Smoke,,getdaytrends-catchup
+2026-12-16T07:00Z,20,Infinity Vision,,getdaytrends-catchup
+2026-12-16T07:00Z,21,Luiz Carlos,,getdaytrends-catchup
+2026-12-16T07:00Z,22,Tobey,20300,getdaytrends-catchup
+2026-12-16T07:00Z,23,Ultimato,,getdaytrends-catchup
+2026-12-16T07:00Z,24,Fran,65900,getdaytrends-catchup
+2026-12-16T07:00Z,25,Talitah,12200,getdaytrends-catchup
+2026-12-16T07:00Z,26,Barbara,52100,getdaytrends-catchup
+2026-12-16T07:00Z,27,Alia,16700,getdaytrends-catchup
+2026-12-16T07:00Z,28,Duna 3,11300,getdaytrends-catchup
+2026-12-16T07:00Z,29,Charli,17200,getdaytrends-catchup
+2026-12-16T07:00Z,30,Thanos,13400,getdaytrends-catchup
+2026-12-16T07:00Z,31,Chani,,getdaytrends-catchup
+2026-12-16T07:00Z,32,Narnia,57000,getdaytrends-catchup
+2026-12-16T07:00Z,33,Eternos,,getdaytrends-catchup
+2026-12-16T07:00Z,34,Aslan,77200,getdaytrends-catchup
+2026-12-16T07:00Z,35,Bucky,37900,getdaytrends-catchup
+2026-12-16T07:00Z,36,Guerra Infinita,,getdaytrends-catchup
+2026-12-16T07:00Z,37,Robert Downey Jr,43700,getdaytrends-catchup
+2026-12-16T07:00Z,38,Renata,21000,getdaytrends-catchup
+2026-12-16T07:00Z,39,Ruby,86500,getdaytrends-catchup
+2026-12-16T07:00Z,40,Secret Wars,25700,getdaytrends-catchup
+2026-12-16T07:00Z,41,Deadpool,14100,getdaytrends-catchup
+2026-12-16T07:00Z,42,Reed,33800,getdaytrends-catchup
+2026-12-16T07:00Z,43,Alcateia,,getdaytrends-catchup
+2026-12-16T07:00Z,44,Adriana,44000,getdaytrends-catchup
+2026-12-16T07:00Z,45,Cavs,11800,getdaytrends-catchup
+2026-12-16T07:00Z,46,Monica,57900,getdaytrends-catchup
+2026-12-16T07:00Z,47,Jheny,,getdaytrends-catchup
+2026-12-16T07:00Z,48,Jean Grey,,getdaytrends-catchup
+2026-12-16T07:00Z,49,Peggy,12600,getdaytrends-catchup
+2026-12-16T07:00Z,50,Natasha,30600,getdaytrends-catchup
+2026-12-16T06:00Z,1,Vingadores,31700,getdaytrends-catchup
+2026-12-16T06:00Z,2,#MasterChefBR,,getdaytrends-catchup
+2026-12-16T06:00Z,3,Marvel,211500,getdaytrends-catchup
+2026-12-16T06:00Z,4,#LavaçãoNaFazenda,,getdaytrends-catchup
+2026-12-16T06:00Z,5,#CorridaDasBlogueiras8,40900,getdaytrends-catchup
+2026-12-16T06:00Z,6,Dánica,42300,getdaytrends-catchup
+2026-12-16T06:00Z,7,#FestaAFazenda,,getdaytrends-catchup
+2026-12-16T06:00Z,8,Gabriel,194300,getdaytrends-catchup
+2026-12-16T06:00Z,9,#TsaritsasCallToArms,,getdaytrends-catchup
+2026-12-16T06:00Z,10,Miguel,166300,getdaytrends-catchup
+2026-12-16T06:00Z,11,Wanda,50400,getdaytrends-catchup
+2026-12-16T06:00Z,12,Raça Negra,,getdaytrends-catchup
+2026-12-16T06:00Z,13,Thor,61100,getdaytrends-catchup
+2026-12-16T06:00Z,14,Fran,66100,getdaytrends-catchup
+2026-12-16T06:00Z,15,Tony Stark,16300,getdaytrends-catchup
+2026-12-16T06:00Z,16,Talitah,12000,getdaytrends-catchup
+2026-12-16T06:00Z,17,Barbara,52300,getdaytrends-catchup
+2026-12-16T06:00Z,18,Alia,16600,getdaytrends-catchup
+2026-12-16T06:00Z,19,Duna 3,11100,getdaytrends-catchup
+2026-12-16T06:00Z,20,Chani,,getdaytrends-catchup
+2026-12-16T06:00Z,21,Narnia,55300,getdaytrends-catchup
+2026-12-16T06:00Z,22,Charli,17200,getdaytrends-catchup
+2026-12-16T06:00Z,23,Loki,64200,getdaytrends-catchup
+2026-12-16T06:00Z,24,Aslan,75200,getdaytrends-catchup
+2026-12-16T06:00Z,25,Renata,21100,getdaytrends-catchup
+2026-12-16T06:00Z,26,Ruby,86600,getdaytrends-catchup
+2026-12-16T06:00Z,27,Steve Rogers,10400,getdaytrends-catchup
+2026-12-16T06:00Z,28,Kenzo,,getdaytrends-catchup
+2026-12-16T06:00Z,29,Pascal,34800,getdaytrends-catchup
+2026-12-16T06:00Z,30,Alcateia,,getdaytrends-catchup
+2026-12-16T06:00Z,31,Adriana,44000,getdaytrends-catchup
+2026-12-16T06:00Z,32,Cavs,11500,getdaytrends-catchup
+2026-12-16T06:00Z,33,Jheny,,getdaytrends-catchup
+2026-12-16T06:00Z,34,Steffone,,getdaytrends-catchup
+2026-12-16T06:00Z,35,Leto,,getdaytrends-catchup
+2026-12-16T06:00Z,36,Villeneuve,10400,getdaytrends-catchup
+2026-12-16T06:00Z,37,Sttefone,,getdaytrends-catchup
+2026-12-16T06:00Z,38,Supergirl,26100,getdaytrends-catchup
+2026-12-16T06:00Z,39,Tobey,19000,getdaytrends-catchup
+2026-12-16T06:00Z,40,Lewis,80700,getdaytrends-catchup
+2026-12-16T06:00Z,41,Paul Atreides,,getdaytrends-catchup
+2026-12-16T06:00Z,42,Rotten Tomatoes,42800,getdaytrends-catchup
+2026-12-16T06:00Z,43,Thanos,13400,getdaytrends-catchup
+2026-12-16T06:00Z,44,Flop,39500,getdaytrends-catchup
+2026-12-16T06:00Z,45,Guerras Secretas,,getdaytrends-catchup
+2026-12-16T06:00Z,46,Kang,47400,getdaytrends-catchup
+2026-12-16T06:00Z,47,Ultimato,,getdaytrends-catchup
+2026-12-16T06:00Z,48,Gugu,,getdaytrends-catchup
+2026-12-16T06:00Z,49,Jenny,46600,getdaytrends-catchup
+2026-12-16T06:00Z,50,feyre,,getdaytrends-catchup
+2026-12-16T05:00Z,1,#MasterChefBR,,getdaytrends-catchup
+2026-12-16T05:00Z,2,#LavaçãoNaFazenda,,getdaytrends-catchup
+2026-12-16T05:00Z,3,#CorridaDasBlogueiras8,39400,getdaytrends-catchup
+2026-12-16T05:00Z,4,Vingadores,31000,getdaytrends-catchup
+2026-12-16T05:00Z,5,Dánica,44000,getdaytrends-catchup
+2026-12-16T05:00Z,6,Gabriel,193800,getdaytrends-catchup
+2026-12-16T05:00Z,7,Marvel,210800,getdaytrends-catchup
+2026-12-16T05:00Z,8,Miguel,165400,getdaytrends-catchup
+2026-12-16T05:00Z,9,#TsaritsasCallToArms,,getdaytrends-catchup
+2026-12-16T05:00Z,10,Fran,66100,getdaytrends-catchup
+2026-12-16T05:00Z,11,#quemamacuida,11000,getdaytrends-catchup
+2026-12-16T05:00Z,12,Talitah,11500,getdaytrends-catchup
+2026-12-16T05:00Z,13,Alia,16300,getdaytrends-catchup
+2026-12-16T05:00Z,14,Barbara,52400,getdaytrends-catchup
+2026-12-16T05:00Z,15,Duna 3,10700,getdaytrends-catchup
+2026-12-16T05:00Z,16,Wanda,49400,getdaytrends-catchup
+2026-12-16T05:00Z,17,Chani,,getdaytrends-catchup
+2026-12-16T05:00Z,18,Narnia,53100,getdaytrends-catchup
+2026-12-16T05:00Z,19,Charli,17400,getdaytrends-catchup
+2026-12-16T05:00Z,20,Kenzo,,getdaytrends-catchup
+2026-12-16T05:00Z,21,Aslan,72600,getdaytrends-catchup
+2026-12-16T05:00Z,22,Adriana,43900,getdaytrends-catchup
+2026-12-16T05:00Z,23,Pascal,36000,getdaytrends-catchup
+2026-12-16T05:00Z,24,Alcateia,,getdaytrends-catchup
+2026-12-16T05:00Z,25,Ruby,86800,getdaytrends-catchup
+2026-12-16T05:00Z,26,Cavs,11000,getdaytrends-catchup
+2026-12-16T05:00Z,27,Jheny,,getdaytrends-catchup
+2026-12-16T05:00Z,28,Steffone,,getdaytrends-catchup
+2026-12-16T05:00Z,29,Rotten Tomatoes,40000,getdaytrends-catchup
+2026-12-16T05:00Z,30,Thor,60600,getdaytrends-catchup
+2026-12-16T05:00Z,31,Villeneuve,10000,getdaytrends-catchup
+2026-12-16T05:00Z,32,Paul Atreides,,getdaytrends-catchup
+2026-12-16T05:00Z,33,Leto,,getdaytrends-catchup
+2026-12-16T05:00Z,34,Loki,64300,getdaytrends-catchup
+2026-12-16T05:00Z,35,Supergirl,24300,getdaytrends-catchup
+2026-12-16T05:00Z,36,camila loures,,getdaytrends-catchup
+2026-12-16T05:00Z,37,Tobey,17800,getdaytrends-catchup
+2026-12-16T05:00Z,38,Steve Rogers,10300,getdaytrends-catchup
+2026-12-16T05:00Z,39,Gugu,,getdaytrends-catchup
+2026-12-16T05:00Z,40,Flop,38700,getdaytrends-catchup
+2026-12-16T05:00Z,41,feyre,,getdaytrends-catchup
+2026-12-16T05:00Z,42,Guerras Secretas,,getdaytrends-catchup
+2026-12-16T05:00Z,43,Kang,46100,getdaytrends-catchup
+2026-12-16T05:00Z,44,Tony Stark,15900,getdaytrends-catchup
+2026-12-16T05:00Z,45,Abstinência,,getdaytrends-catchup
+2026-12-16T05:00Z,46,Gui Negão,,getdaytrends-catchup
+2026-12-16T05:00Z,47,Parkinson,,getdaytrends-catchup
+2026-12-16T05:00Z,48,Kevin Feige,10400,getdaytrends-catchup
+2026-12-16T05:00Z,49,Cordeiro,,getdaytrends-catchup
+2026-12-16T05:00Z,50,Lewis,80600,getdaytrends-catchup
+2026-12-16T04:00Z,1,#MasterChefBR,,getdaytrends-catchup
+2026-12-16T04:00Z,2,#LavaçãoNaFazenda,,getdaytrends-catchup
+2026-12-16T04:00Z,3,#CorridaDasBlogueiras8,36200,getdaytrends-catchup
+2026-12-16T04:00Z,4,Vingadores,30200,getdaytrends-catchup
+2026-12-16T04:00Z,5,Gabriel,193000,getdaytrends-catchup
+2026-12-16T04:00Z,6,Dánica,47300,getdaytrends-catchup
+2026-12-16T04:00Z,7,Marvel,214400,getdaytrends-catchup
+2026-12-16T04:00Z,8,Fran,66000,getdaytrends-catchup
+2026-12-16T04:00Z,9,#quemamacuida,11000,getdaytrends-catchup
+2026-12-16T04:00Z,10,#TsaritsasCallToArms,,getdaytrends-catchup
+2026-12-16T04:00Z,11,Talitah,10700,getdaytrends-catchup
+2026-12-16T04:00Z,12,Barbara,52300,getdaytrends-catchup
+2026-12-16T04:00Z,13,Duna 3,10100,getdaytrends-catchup
+2026-12-16T04:00Z,14,Alia,16000,getdaytrends-catchup
+2026-12-16T04:00Z,15,Wanda,48100,getdaytrends-catchup
+2026-12-16T04:00Z,16,Chani,,getdaytrends-catchup
+2026-12-16T04:00Z,17,Adriana,43800,getdaytrends-catchup
+2026-12-16T04:00Z,18,Kenzo,,getdaytrends-catchup
+2026-12-16T04:00Z,19,Narnia,51000,getdaytrends-catchup
+2026-12-16T04:00Z,20,Pascal,37100,getdaytrends-catchup
+2026-12-16T04:00Z,21,Thalita,,getdaytrends-catchup
+2026-12-16T04:00Z,22,Aslan,69500,getdaytrends-catchup
+2026-12-16T04:00Z,23,Jheny,,getdaytrends-catchup
+2026-12-16T04:00Z,24,Alcateia,,getdaytrends-catchup
+2026-12-16T04:00Z,25,Miguelito,,getdaytrends-catchup
+2026-12-16T04:00Z,26,Steffone,,getdaytrends-catchup
+2026-12-16T04:00Z,27,Rotten Tomatoes,36700,getdaytrends-catchup
+2026-12-16T04:00Z,28,Supergirl,22000,getdaytrends-catchup
+2026-12-16T04:00Z,29,Ruby,86800,getdaytrends-catchup
+2026-12-16T04:00Z,30,ANITTA X TETO,,getdaytrends-catchup
+2026-12-16T04:00Z,31,Cavs,,getdaytrends-catchup
+2026-12-16T04:00Z,32,Charli,17300,getdaytrends-catchup
+2026-12-16T04:00Z,33,Kevin Feige,10200,getdaytrends-catchup
+2026-12-16T04:00Z,34,Villeneuve,,getdaytrends-catchup
+2026-12-16T04:00Z,35,camila loures,,getdaytrends-catchup
+2026-12-16T04:00Z,36,Gui Negão,,getdaytrends-catchup
+2026-12-16T04:00Z,37,Flop,37500,getdaytrends-catchup
+2026-12-16T04:00Z,38,Paul Atreides,,getdaytrends-catchup
+2026-12-16T04:00Z,39,Gugu,,getdaytrends-catchup
+2026-12-16T04:00Z,40,Léo Pereira,,getdaytrends-catchup
+2026-12-16T04:00Z,41,Latyffa,,getdaytrends-catchup
+2026-12-16T04:00Z,42,Loki,65200,getdaytrends-catchup
+2026-12-16T04:00Z,43,Thanos,13200,getdaytrends-catchup
+2026-12-16T04:00Z,44,Cordeiro,,getdaytrends-catchup
+2026-12-16T04:00Z,45,Leto,,getdaytrends-catchup
+2026-12-16T04:00Z,46,Dune,126000,getdaytrends-catchup
+2026-12-16T04:00Z,47,Kang,43300,getdaytrends-catchup
+2026-12-16T04:00Z,48,Abstinência,,getdaytrends-catchup
+2026-12-16T04:00Z,49,Chay Suede,,getdaytrends-catchup
+2026-12-16T04:00Z,50,Paloma,12700,getdaytrends-catchup
+2026-12-16T03:00Z,1,#LavaçãoNaFazenda,,getdaytrends-catchup
+2026-12-16T03:00Z,2,#CorridaDasBlogueiras8,32200,getdaytrends-catchup
+2026-12-16T03:00Z,3,#MasterChefBR,,getdaytrends-catchup
+2026-12-16T03:00Z,4,Gabriel,192600,getdaytrends-catchup
+2026-12-16T03:00Z,5,Vingadores,28900,getdaytrends-catchup
+2026-12-16T03:00Z,6,#quemamacuida,10800,getdaytrends-catchup
+2026-12-16T03:00Z,7,Marvel,214800,getdaytrends-catchup
+2026-12-16T03:00Z,8,Talitah,,getdaytrends-catchup
+2026-12-16T03:00Z,9,Fran,66400,getdaytrends-catchup
+2026-12-16T03:00Z,10,#ThinkOfEternity,,getdaytrends-catchup
+2026-12-16T03:00Z,11,Barbara,52000,getdaytrends-catchup
+2026-12-16T03:00Z,12,Dánica,45400,getdaytrends-catchup
+2026-12-16T03:00Z,13,Adriana,43400,getdaytrends-catchup
+2026-12-16T03:00Z,14,Duna 3,,getdaytrends-catchup
+2026-12-16T03:00Z,15,Alia,15500,getdaytrends-catchup
+2026-12-16T03:00Z,16,Wanda,47100,getdaytrends-catchup
+2026-12-16T03:00Z,17,Steffone,,getdaytrends-catchup
+2026-12-16T03:00Z,18,Kenzo,,getdaytrends-catchup
+2026-12-16T03:00Z,19,Thalita,,getdaytrends-catchup
+2026-12-16T03:00Z,20,Jheny,,getdaytrends-catchup
+2026-12-16T03:00Z,21,Pascal,39200,getdaytrends-catchup
+2026-12-16T03:00Z,22,Narnia,48200,getdaytrends-catchup
+2026-12-16T03:00Z,23,Rotten Tomatoes,32900,getdaytrends-catchup
+2026-12-16T03:00Z,24,Aslan,66300,getdaytrends-catchup
+2026-12-16T03:00Z,25,Chani,,getdaytrends-catchup
+2026-12-16T03:00Z,26,ANITTA X TETO,,getdaytrends-catchup
+2026-12-16T03:00Z,27,Supergirl,19800,getdaytrends-catchup
+2026-12-16T03:00Z,28,Kevin Feige,,getdaytrends-catchup
+2026-12-16T03:00Z,29,Gui Negão,,getdaytrends-catchup
+2026-12-16T03:00Z,30,Alcateia,,getdaytrends-catchup
+2026-12-16T03:00Z,31,Léo Pereira,,getdaytrends-catchup
+2026-12-16T03:00Z,32,Flop,36000,getdaytrends-catchup
+2026-12-16T03:00Z,33,Denis Villeneuve,,getdaytrends-catchup
+2026-12-16T03:00Z,34,Gugu,,getdaytrends-catchup
+2026-12-16T03:00Z,35,Abstinência,,getdaytrends-catchup
+2026-12-16T03:00Z,36,Latyffa,,getdaytrends-catchup
+2026-12-16T03:00Z,37,Cordeiro,,getdaytrends-catchup
+2026-12-16T03:00Z,38,40 GRAUS,,getdaytrends-catchup
+2026-12-16T03:00Z,39,Chay Suede,,getdaytrends-catchup
+2026-12-16T03:00Z,40,Dune,122300,getdaytrends-catchup
+2026-12-16T03:00Z,41,Paul Atreides,,getdaytrends-catchup
+2026-12-16T03:00Z,42,André Campos,,getdaytrends-catchup
+2026-12-16T03:00Z,43,Reino de Deus,,getdaytrends-catchup
+2026-12-16T03:00Z,44,Greta,34900,getdaytrends-catchup
+2026-12-16T03:00Z,45,Sthe,,getdaytrends-catchup
+2026-12-16T03:00Z,46,Thanos,13100,getdaytrends-catchup
+2026-12-16T03:00Z,47,Pedriana,,getdaytrends-catchup
+2026-12-16T03:00Z,48,Mpox,44700,getdaytrends-catchup
+2026-12-16T03:00Z,49,Tony Stark,15300,getdaytrends-catchup
+2026-12-16T03:00Z,50,Daenerys,,getdaytrends-catchup
+2026-12-16T02:00Z,1,#CorridaDasBlogueiras8,25600,getdaytrends-catchup
+2026-12-16T02:00Z,2,Gabriel,191000,getdaytrends-catchup
+2026-12-16T02:00Z,3,#quemamacuida,10100,getdaytrends-catchup
+2026-12-16T02:00Z,4,Talitah,,getdaytrends-catchup
+2026-12-16T02:00Z,5,Vingadores,27000,getdaytrends-catchup
+2026-12-16T02:00Z,6,Marvel,211700,getdaytrends-catchup
+2026-12-16T02:00Z,7,#ThinkOfEternity,,getdaytrends-catchup
+2026-12-16T02:00Z,8,Adriana,42800,getdaytrends-catchup
+2026-12-16T02:00Z,9,Barbara,51400,getdaytrends-catchup
+2026-12-16T02:00Z,10,#ReageDiaTV,,getdaytrends-catchup
+2026-12-16T02:00Z,11,#LavaçãoNaFazenda,,getdaytrends-catchup
+2026-12-16T02:00Z,12,Jheny,,getdaytrends-catchup
+2026-12-16T02:00Z,13,Rotten Tomatoes,27400,getdaytrends-catchup
+2026-12-16T02:00Z,14,Steffone,,getdaytrends-catchup
+2026-12-16T02:00Z,15,Thalita,,getdaytrends-catchup
+2026-12-16T02:00Z,16,Supergirl,16900,getdaytrends-catchup
+2026-12-16T02:00Z,17,ANITTA X TETO,,getdaytrends-catchup
+2026-12-16T02:00Z,18,Aslan,62700,getdaytrends-catchup
+2026-12-16T02:00Z,19,Narnia,45400,getdaytrends-catchup
+2026-12-16T02:00Z,20,Alia,14900,getdaytrends-catchup
+2026-12-16T02:00Z,21,Gui Negão,,getdaytrends-catchup
+2026-12-16T02:00Z,22,Duna 3,,getdaytrends-catchup
+2026-12-16T02:00Z,23,Wanda,45500,getdaytrends-catchup
+2026-12-16T02:00Z,24,Léo Pereira,,getdaytrends-catchup
+2026-12-16T02:00Z,25,Chani,,getdaytrends-catchup
+2026-12-16T02:00Z,26,Flop,34200,getdaytrends-catchup
+2026-12-16T02:00Z,27,Kevin Feige,,getdaytrends-catchup
+2026-12-16T02:00Z,28,Greta,33700,getdaytrends-catchup
+2026-12-16T02:00Z,29,40 GRAUS,,getdaytrends-catchup
+2026-12-16T02:00Z,30,Gugu,,getdaytrends-catchup
+2026-12-16T02:00Z,31,Abstinência,,getdaytrends-catchup
+2026-12-16T02:00Z,32,Denis Villeneuve,,getdaytrends-catchup
+2026-12-16T02:00Z,33,Cordeiro,,getdaytrends-catchup
+2026-12-16T02:00Z,34,André Campos,,getdaytrends-catchup
+2026-12-16T02:00Z,35,Cancelo,43000,getdaytrends-catchup
+2026-12-16T02:00Z,36,Brigitte,10900,getdaytrends-catchup
+2026-12-16T02:00Z,37,Natasha Romanoff,,getdaytrends-catchup
+2026-12-16T02:00Z,38,Sthe,,getdaytrends-catchup
+2026-12-16T02:00Z,39,Daenerys,,getdaytrends-catchup
+2026-12-16T02:00Z,40,Mpox,42800,getdaytrends-catchup
+2026-12-16T02:00Z,41,Steve Rogers,10000,getdaytrends-catchup
+2026-12-16T02:00Z,42,Se Jesus,32500,getdaytrends-catchup
+2026-12-16T02:00Z,43,Modelo,20900,getdaytrends-catchup
+2026-12-16T02:00Z,44,Pedriana,,getdaytrends-catchup
+2026-12-16T02:00Z,45,Metacritic,,getdaytrends-catchup
+2026-12-16T02:00Z,46,Tobey,14500,getdaytrends-catchup
+2026-12-16T02:00Z,47,Tony Stark,14700,getdaytrends-catchup
+2026-12-16T02:00Z,48,Parkinson,,getdaytrends-catchup
+2026-12-16T02:00Z,49,Bianca,42400,getdaytrends-catchup
+2026-12-16T02:00Z,50,Paul Atreides,,getdaytrends-catchup
