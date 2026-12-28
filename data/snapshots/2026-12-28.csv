@@ -1,0 +1,351 @@
+ts,rank,term,tweet_count,source
+2026-12-28T06:00Z,1,Frank Ocean,187500,getdaytrends
+2026-12-28T06:00Z,2,Cuba,1400000,getdaytrends
+2026-12-28T06:00Z,3,Harry Potter,326900,getdaytrends
+2026-12-28T06:00Z,4,EU AMO MAIS,,getdaytrends
+2026-12-28T06:00Z,5,Feliz Natal,15900,getdaytrends
+2026-12-28T06:00Z,6,Saiko,77200,getdaytrends
+2026-12-28T06:00Z,7,Adson,,getdaytrends
+2026-12-28T06:00Z,8,Snape,73200,getdaytrends
+2026-12-28T06:00Z,9,#criancanaoemae,,getdaytrends
+2026-12-28T06:00Z,10,JULIETTE NO SHOW DA VIDA,,getdaytrends
+2026-12-28T06:00Z,11,#XuxaNaGlobo,,getdaytrends
+2026-12-28T06:00Z,12,#NFLnoSportv,,getdaytrends
+2026-12-28T06:00Z,13,Curry,21500,getdaytrends
+2026-12-28T06:00Z,14,#MOVIMENTOMARVELWOMEN,,getdaytrends
+2026-12-28T06:00Z,15,#tapurutwt,20800,getdaytrends
+2026-12-28T06:00Z,16,Carla Madeira,,getdaytrends
+2026-12-28T06:00Z,17,christmas,2200000,getdaytrends
+2026-12-28T06:00Z,18,Yaxel,,getdaytrends
+2026-12-28T06:00Z,19,Austin Reaves,,getdaytrends
+2026-12-28T06:00Z,20,Atleta,,getdaytrends
+2026-12-28T06:00Z,21,Turquía,15400,getdaytrends
+2026-12-28T06:00Z,22,Kassab,,getdaytrends
+2026-12-28T06:00Z,23,49ers,62200,getdaytrends
+2026-12-28T06:00Z,24,Joao Pedro,132700,getdaytrends
+2026-12-28T06:00Z,25,Warriors,30100,getdaytrends
+2026-12-28T06:00Z,26,TOP GATOS DO ANO,36400,getdaytrends
+2026-12-28T06:00Z,27,JK Rowling,79700,getdaytrends
+2026-12-28T06:00Z,28,Chiefs,109300,getdaytrends
+2026-12-28T06:00Z,29,KNOW MINIHOMPY ZIP 3,,getdaytrends
+2026-12-28T06:00Z,30,Ethel,10300,getdaytrends
+2026-12-28T06:00Z,31,Francis Lawrence,,getdaytrends
+2026-12-28T06:00Z,32,Zico,,getdaytrends
+2026-12-28T06:00Z,33,Lana,70900,getdaytrends
+2026-12-28T06:00Z,34,THE GRIM LOVER CHAPTER 5,84100,getdaytrends
+2026-12-28T06:00Z,35,Jets,90800,getdaytrends
+2026-12-28T06:00Z,36,Mulheres,105400,getdaytrends
+2026-12-28T06:00Z,37,Odette,17200,getdaytrends
+2026-12-28T06:00Z,38,Jair Renan,,getdaytrends
+2026-12-28T06:00Z,39,Taylor Russell,14800,getdaytrends
+2026-12-28T06:00Z,40,Parabéns Bob,,getdaytrends
+2026-12-28T06:00Z,41,Maconheira,,getdaytrends
+2026-12-28T06:00Z,42,DQ FAN SCREENING,30800,getdaytrends
+2026-12-28T06:00Z,43,Russia,184000,getdaytrends
+2026-12-28T06:00Z,44,Trocaram,,getdaytrends
+2026-12-28T06:00Z,45,Haymitch,12400,getdaytrends
+2026-12-28T06:00Z,46,Top 1,28600,getdaytrends
+2026-12-28T06:00Z,47,Zendaya,29100,getdaytrends
+2026-12-28T06:00Z,48,Merino,31700,getdaytrends
+2026-12-28T06:00Z,49,TRAFICANTE,,getdaytrends
+2026-12-28T06:00Z,50,Hermione,30600,getdaytrends
+2026-12-28T05:00Z,1,Yaxel,,getdaytrends-catchup
+2026-12-28T05:00Z,2,Curry,21100,getdaytrends-catchup
+2026-12-28T05:00Z,3,Reaves,,getdaytrends-catchup
+2026-12-28T05:00Z,4,#NFLnoSportv,,getdaytrends-catchup
+2026-12-28T05:00Z,5,Saiko,75000,getdaytrends-catchup
+2026-12-28T05:00Z,6,#GloboNewsDocumentário,,getdaytrends-catchup
+2026-12-28T05:00Z,7,JULIETTE NO SHOW DA VIDA,,getdaytrends-catchup
+2026-12-28T05:00Z,8,#Fantastico,,getdaytrends-catchup
+2026-12-28T05:00Z,9,Warriors,29300,getdaytrends-catchup
+2026-12-28T05:00Z,10,Francis Lawrence,,getdaytrends-catchup
+2026-12-28T05:00Z,11,Ethel,,getdaytrends-catchup
+2026-12-28T05:00Z,12,TOP GATOS DO ANO,34300,getdaytrends-catchup
+2026-12-28T05:00Z,13,"""Finalistas""",,getdaytrends-catchup
+2026-12-28T05:00Z,14,Gobert,,getdaytrends-catchup
+2026-12-28T05:00Z,15,Stranger Things,,getdaytrends-catchup
+2026-12-28T05:00Z,16,Cowboys,42000,getdaytrends-catchup
+2026-12-28T05:00Z,17,Gui Santos,,getdaytrends-catchup
+2026-12-28T05:00Z,18,Maysilee,15200,getdaytrends-catchup
+2026-12-28T05:00Z,19,49ers,61000,getdaytrends-catchup
+2026-12-28T05:00Z,20,Chiefs,106700,getdaytrends-catchup
+2026-12-28T05:00Z,21,Paula Fernandes,,getdaytrends-catchup
+2026-12-28T05:00Z,22,Hudson,27800,getdaytrends-catchup
+2026-12-28T05:00Z,23,Top 1,28400,getdaytrends-catchup
+2026-12-28T05:00Z,24,Dallas,47900,getdaytrends-catchup
+2026-12-28T05:00Z,25,Potterish,,getdaytrends-catchup
+2026-12-28T05:00Z,26,Shanahan,18300,getdaytrends-catchup
+2026-12-28T05:00Z,27,Zico,,getdaytrends-catchup
+2026-12-28T05:00Z,28,No Japão,,getdaytrends-catchup
+2026-12-28T05:00Z,29,Castlevania,,getdaytrends-catchup
+2026-12-28T05:00Z,30,Gratuito,12800,getdaytrends-catchup
+2026-12-28T05:00Z,31,Jensen Ackles,,getdaytrends-catchup
+2026-12-28T05:00Z,32,#cartinhatwt,,getdaytrends-catchup
+2026-12-28T05:00Z,33,Sulli,,getdaytrends-catchup
+2026-12-28T05:00Z,34,Parabéns Bob,,getdaytrends-catchup
+2026-12-28T05:00Z,35,Purdy,43200,getdaytrends-catchup
+2026-12-28T05:00Z,36,TRAFICANTE,,getdaytrends-catchup
+2026-12-28T05:00Z,37,Atleta,,getdaytrends-catchup
+2026-12-28T05:00Z,38,Mickey,30000,getdaytrends-catchup
+2026-12-28T05:00Z,39,Maconheira,,getdaytrends-catchup
+2026-12-28T05:00Z,40,Icon,42100,getdaytrends-catchup
+2026-12-28T05:00Z,41,#EstrupadorNãoÉPai,,getdaytrends-catchup
+2026-12-28T05:00Z,42,Mahomes,28100,getdaytrends-catchup
+2026-12-28T05:00Z,43,Eliana,,getdaytrends-catchup
+2026-12-28T05:00Z,44,aelin,,getdaytrends-catchup
+2026-12-28T05:00Z,45,Carla Madeira,,getdaytrends-catchup
+2026-12-28T05:00Z,46,Lucien,,getdaytrends-catchup
+2026-12-28T05:00Z,47,Club Kid,,getdaytrends-catchup
+2026-12-28T05:00Z,48,Hua Cheng,,getdaytrends-catchup
+2026-12-28T05:00Z,49,Pacaembu,,getdaytrends-catchup
+2026-12-28T05:00Z,50,kyungsoo,,getdaytrends-catchup
+2026-12-28T04:00Z,1,Curry,20000,getdaytrends-catchup
+2026-12-28T04:00Z,2,#NFLnoSportv,,getdaytrends-catchup
+2026-12-28T04:00Z,3,Yaxel,,getdaytrends-catchup
+2026-12-28T04:00Z,4,#Fantastico,,getdaytrends-catchup
+2026-12-28T04:00Z,5,Saiko,71200,getdaytrends-catchup
+2026-12-28T04:00Z,6,#GloboNewsDocumentário,,getdaytrends-catchup
+2026-12-28T04:00Z,7,JULIETTE NO SHOW DA VIDA,,getdaytrends-catchup
+2026-12-28T04:00Z,8,TOP GATOS DO ANO,31600,getdaytrends-catchup
+2026-12-28T04:00Z,9,Reaves,,getdaytrends-catchup
+2026-12-28T04:00Z,10,Warriors,25600,getdaytrends-catchup
+2026-12-28T04:00Z,11,Francis Lawrence,,getdaytrends-catchup
+2026-12-28T04:00Z,12,"""Finalistas""",,getdaytrends-catchup
+2026-12-28T04:00Z,13,#NHLnaESPN,,getdaytrends-catchup
+2026-12-28T04:00Z,14,Gobert,,getdaytrends-catchup
+2026-12-28T04:00Z,15,Ethel,,getdaytrends-catchup
+2026-12-28T04:00Z,16,49ers,59500,getdaytrends-catchup
+2026-12-28T04:00Z,17,Chiefs,104200,getdaytrends-catchup
+2026-12-28T04:00Z,18,Stranger Things,,getdaytrends-catchup
+2026-12-28T04:00Z,19,Maysilee,12900,getdaytrends-catchup
+2026-12-28T04:00Z,20,Hudson,27700,getdaytrends-catchup
+2026-12-28T04:00Z,21,Top 1,28200,getdaytrends-catchup
+2026-12-28T04:00Z,22,Cowboys,35800,getdaytrends-catchup
+2026-12-28T04:00Z,23,Zico,,getdaytrends-catchup
+2026-12-28T04:00Z,24,Gratuito,13000,getdaytrends-catchup
+2026-12-28T04:00Z,25,Potterish,,getdaytrends-catchup
+2026-12-28T04:00Z,26,Shanahan,17900,getdaytrends-catchup
+2026-12-28T04:00Z,27,Paula Fernandes,,getdaytrends-catchup
+2026-12-28T04:00Z,28,Jensen Ackles,,getdaytrends-catchup
+2026-12-28T04:00Z,29,Purdy,41400,getdaytrends-catchup
+2026-12-28T04:00Z,30,Valle,19600,getdaytrends-catchup
+2026-12-28T04:00Z,31,Jeff Satur,,getdaytrends-catchup
+2026-12-28T04:00Z,32,No Japão,,getdaytrends-catchup
+2026-12-28T04:00Z,33,Sulli,,getdaytrends-catchup
+2026-12-28T04:00Z,34,Castlevania,,getdaytrends-catchup
+2026-12-28T04:00Z,35,Bete,,getdaytrends-catchup
+2026-12-28T04:00Z,36,TRAFICANTE,,getdaytrends-catchup
+2026-12-28T04:00Z,37,Atleta,,getdaytrends-catchup
+2026-12-28T04:00Z,38,Maconheira,,getdaytrends-catchup
+2026-12-28T04:00Z,39,Icon,42300,getdaytrends-catchup
+2026-12-28T04:00Z,40,Mahomes,27600,getdaytrends-catchup
+2026-12-28T04:00Z,41,Dallas,45800,getdaytrends-catchup
+2026-12-28T04:00Z,42,Mickey,29500,getdaytrends-catchup
+2026-12-28T04:00Z,43,aelin,,getdaytrends-catchup
+2026-12-28T04:00Z,44,Carla Madeira,,getdaytrends-catchup
+2026-12-28T04:00Z,45,Parabéns Bob,,getdaytrends-catchup
+2026-12-28T04:00Z,46,Lucien,,getdaytrends-catchup
+2026-12-28T04:00Z,47,#Domingão,,getdaytrends-catchup
+2026-12-28T04:00Z,48,Hua Cheng,,getdaytrends-catchup
+2026-12-28T04:00Z,49,Eliana,,getdaytrends-catchup
+2026-12-28T04:00Z,50,Pacaembu,,getdaytrends-catchup
+2026-12-28T03:00Z,1,#NFLnoSportv,,getdaytrends-catchup
+2026-12-28T03:00Z,2,#Fantastico,,getdaytrends-catchup
+2026-12-28T03:00Z,3,JULIETTE NO SHOW DA VIDA,,getdaytrends-catchup
+2026-12-28T03:00Z,4,Saiko,66100,getdaytrends-catchup
+2026-12-28T03:00Z,5,TOP GATOS DO ANO,27600,getdaytrends-catchup
+2026-12-28T03:00Z,6,49ers,56000,getdaytrends-catchup
+2026-12-28T03:00Z,7,#NHLnaESPN,,getdaytrends-catchup
+2026-12-28T03:00Z,8,Chiefs,99000,getdaytrends-catchup
+2026-12-28T03:00Z,9,"""Finalistas""",,getdaytrends-catchup
+2026-12-28T03:00Z,10,Zico,,getdaytrends-catchup
+2026-12-28T03:00Z,11,Top 1,27900,getdaytrends-catchup
+2026-12-28T03:00Z,12,Shanahan,16900,getdaytrends-catchup
+2026-12-28T03:00Z,13,Gratuito,13200,getdaytrends-catchup
+2026-12-28T03:00Z,14,Purdy,38800,getdaytrends-catchup
+2026-12-28T03:00Z,15,Maysilee,10200,getdaytrends-catchup
+2026-12-28T03:00Z,16,Stranger Things,,getdaytrends-catchup
+2026-12-28T03:00Z,17,Gobert,,getdaytrends-catchup
+2026-12-28T03:00Z,18,Cowboys,31100,getdaytrends-catchup
+2026-12-28T03:00Z,19,Jensen Ackles,,getdaytrends-catchup
+2026-12-28T03:00Z,20,Valle,19400,getdaytrends-catchup
+2026-12-28T03:00Z,21,Jeff Satur,,getdaytrends-catchup
+2026-12-28T03:00Z,22,Mahomes,26900,getdaytrends-catchup
+2026-12-28T03:00Z,23,Paula Fernandes,,getdaytrends-catchup
+2026-12-28T03:00Z,24,Atleta,,getdaytrends-catchup
+2026-12-28T03:00Z,25,Maconheira,,getdaytrends-catchup
+2026-12-28T03:00Z,26,Ethel,,getdaytrends-catchup
+2026-12-28T03:00Z,27,hudson williams,,getdaytrends-catchup
+2026-12-28T03:00Z,28,TRAFICANTE,,getdaytrends-catchup
+2026-12-28T03:00Z,29,aelin,,getdaytrends-catchup
+2026-12-28T03:00Z,30,Bete,,getdaytrends-catchup
+2026-12-28T03:00Z,31,Estrelas,,getdaytrends-catchup
+2026-12-28T03:00Z,32,Lucien,,getdaytrends-catchup
+2026-12-28T03:00Z,33,Russo,62200,getdaytrends-catchup
+2026-12-28T03:00Z,34,Icon,42600,getdaytrends-catchup
+2026-12-28T03:00Z,35,Parabéns Bob,,getdaytrends-catchup
+2026-12-28T03:00Z,36,Castlevania,,getdaytrends-catchup
+2026-12-28T03:00Z,37,Espião,12000,getdaytrends-catchup
+2026-12-28T03:00Z,38,Arsenal,200900,getdaytrends-catchup
+2026-12-28T03:00Z,39,#Domingão,,getdaytrends-catchup
+2026-12-28T03:00Z,40,kyungsoo,,getdaytrends-catchup
+2026-12-28T03:00Z,41,Carla Madeira,,getdaytrends-catchup
+2026-12-28T03:00Z,42,GloboNews,,getdaytrends-catchup
+2026-12-28T03:00Z,43,Letícia Villar,,getdaytrends-catchup
+2026-12-28T03:00Z,44,Transfobia,17000,getdaytrends-catchup
+2026-12-28T03:00Z,45,#XuxaNaGlobo,,getdaytrends-catchup
+2026-12-28T03:00Z,46,Sulli,,getdaytrends-catchup
+2026-12-28T03:00Z,47,Pacaembu,,getdaytrends-catchup
+2026-12-28T03:00Z,48,Ravens,47700,getdaytrends-catchup
+2026-12-28T03:00Z,49,Trocaram,,getdaytrends-catchup
+2026-12-28T03:00Z,50,Patriots,89000,getdaytrends-catchup
+2026-12-28T02:00Z,1,#Fantastico,,getdaytrends-catchup
+2026-12-28T02:00Z,2,#NFLnoSportv,,getdaytrends-catchup
+2026-12-28T02:00Z,3,49ers,52500,getdaytrends-catchup
+2026-12-28T02:00Z,4,Saiko,61300,getdaytrends-catchup
+2026-12-28T02:00Z,5,JULIETTE NO SHOW DA VIDA,,getdaytrends-catchup
+2026-12-28T02:00Z,6,TOP GATOS DO ANO,22300,getdaytrends-catchup
+2026-12-28T02:00Z,7,Chiefs,91900,getdaytrends-catchup
+2026-12-28T02:00Z,8,Zico,,getdaytrends-catchup
+2026-12-28T02:00Z,9,#NHLnaESPN,,getdaytrends-catchup
+2026-12-28T02:00Z,10,Purdy,36400,getdaytrends-catchup
+2026-12-28T02:00Z,11,Shanahan,15800,getdaytrends-catchup
+2026-12-28T02:00Z,12,Top 1,27500,getdaytrends-catchup
+2026-12-28T02:00Z,13,#Domingão,,getdaytrends-catchup
+2026-12-28T02:00Z,14,Mahomes,25500,getdaytrends-catchup
+2026-12-28T02:00Z,15,Gratuito,13100,getdaytrends-catchup
+2026-12-28T02:00Z,16,Stranger Things,,getdaytrends-catchup
+2026-12-28T02:00Z,17,Cowboys,26600,getdaytrends-catchup
+2026-12-28T02:00Z,18,Atleta,,getdaytrends-catchup
+2026-12-28T02:00Z,19,Andy Reid,,getdaytrends-catchup
+2026-12-28T02:00Z,20,#DomingoEspetacular,,getdaytrends-catchup
+2026-12-28T02:00Z,21,Maconheira,,getdaytrends-catchup
+2026-12-28T02:00Z,22,Jensen Ackles,,getdaytrends-catchup
+2026-12-28T02:00Z,23,Valle,19000,getdaytrends-catchup
+2026-12-28T02:00Z,24,Estrelas,,getdaytrends-catchup
+2026-12-28T02:00Z,25,Jeff Satur,,getdaytrends-catchup
+2026-12-28T02:00Z,26,Kelce,18600,getdaytrends-catchup
+2026-12-28T02:00Z,27,TRAFICANTE,,getdaytrends-catchup
+2026-12-28T02:00Z,28,Bete,,getdaytrends-catchup
+2026-12-28T02:00Z,29,Lucien,,getdaytrends-catchup
+2026-12-28T02:00Z,30,aelin,,getdaytrends-catchup
+2026-12-28T02:00Z,31,Russo,60800,getdaytrends-catchup
+2026-12-28T02:00Z,32,Arsenal,199200,getdaytrends-catchup
+2026-12-28T02:00Z,33,hudson williams,,getdaytrends-catchup
+2026-12-28T02:00Z,34,Transfobia,16700,getdaytrends-catchup
+2026-12-28T02:00Z,35,Jets,82800,getdaytrends-catchup
+2026-12-28T02:00Z,36,Espião,11000,getdaytrends-catchup
+2026-12-28T02:00Z,37,Rockets,17700,getdaytrends-catchup
+2026-12-28T02:00Z,38,Icon,42700,getdaytrends-catchup
+2026-12-28T02:00Z,39,Merino,29700,getdaytrends-catchup
+2026-12-28T02:00Z,40,Titãs,,getdaytrends-catchup
+2026-12-28T02:00Z,41,Vito,16700,getdaytrends-catchup
+2026-12-28T02:00Z,42,Arteta,49600,getdaytrends-catchup
+2026-12-28T02:00Z,43,Patriots,86800,getdaytrends-catchup
+2026-12-28T02:00Z,44,Letícia Villar,,getdaytrends-catchup
+2026-12-28T02:00Z,45,Trocaram,,getdaytrends-catchup
+2026-12-28T02:00Z,46,Pacaembu,,getdaytrends-catchup
+2026-12-28T02:00Z,47,Paula Fernandes,,getdaytrends-catchup
+2026-12-28T02:00Z,48,Ravens,46700,getdaytrends-catchup
+2026-12-28T02:00Z,49,Wanderson,,getdaytrends-catchup
+2026-12-28T02:00Z,50,Madueke,14200,getdaytrends-catchup
+2026-12-28T01:00Z,1,49ers,45600,getdaytrends-catchup
+2026-12-28T01:00Z,2,JULIETTE NO SHOW DA VIDA,,getdaytrends-catchup
+2026-12-28T01:00Z,3,Chiefs,81200,getdaytrends-catchup
+2026-12-28T01:00Z,4,Saiko,54300,getdaytrends-catchup
+2026-12-28T01:00Z,5,#Fantastico,,getdaytrends-catchup
+2026-12-28T01:00Z,6,TOP GATOS DO ANO,14700,getdaytrends-catchup
+2026-12-28T01:00Z,7,Purdy,31900,getdaytrends-catchup
+2026-12-28T01:00Z,8,Zico,,getdaytrends-catchup
+2026-12-28T01:00Z,9,#NFLnaESPN,,getdaytrends-catchup
+2026-12-28T01:00Z,10,Mahomes,23300,getdaytrends-catchup
+2026-12-28T01:00Z,11,Shanahan,14000,getdaytrends-catchup
+2026-12-28T01:00Z,12,#Domingão,,getdaytrends-catchup
+2026-12-28T01:00Z,13,Atleta,,getdaytrends-catchup
+2026-12-28T01:00Z,14,Gratuito,13000,getdaytrends-catchup
+2026-12-28T01:00Z,15,Top 1,27200,getdaytrends-catchup
+2026-12-28T01:00Z,16,TRAFICANTE,,getdaytrends-catchup
+2026-12-28T01:00Z,17,Andy Reid,,getdaytrends-catchup
+2026-12-28T01:00Z,18,#DomingoEspetacular,,getdaytrends-catchup
+2026-12-28T01:00Z,19,Maconheira,,getdaytrends-catchup
+2026-12-28T01:00Z,20,Bete,,getdaytrends-catchup
+2026-12-28T01:00Z,21,Kelce,16600,getdaytrends-catchup
+2026-12-28T01:00Z,22,Jeff Satur,,getdaytrends-catchup
+2026-12-28T01:00Z,23,Arteta,48500,getdaytrends-catchup
+2026-12-28T01:00Z,24,Jets,78400,getdaytrends-catchup
+2026-12-28T01:00Z,25,Estrelas,,getdaytrends-catchup
+2026-12-28T01:00Z,26,Rockets,16900,getdaytrends-catchup
+2026-12-28T01:00Z,27,Arsenal,197500,getdaytrends-catchup
+2026-12-28T01:00Z,28,Wanderson,,getdaytrends-catchup
+2026-12-28T01:00Z,29,Russo,59100,getdaytrends-catchup
+2026-12-28T01:00Z,30,aelin,,getdaytrends-catchup
+2026-12-28T01:00Z,31,Trocaram,,getdaytrends-catchup
+2026-12-28T01:00Z,32,#NFLnoSportv,,getdaytrends-catchup
+2026-12-28T01:00Z,33,Havertz,33600,getdaytrends-catchup
+2026-12-28T01:00Z,34,Espião,,getdaytrends-catchup
+2026-12-28T01:00Z,35,McCain,,getdaytrends-catchup
+2026-12-28T01:00Z,36,hudson williams,,getdaytrends-catchup
+2026-12-28T01:00Z,37,Deyverson,,getdaytrends-catchup
+2026-12-28T01:00Z,38,Letícia Villar,,getdaytrends-catchup
+2026-12-28T01:00Z,39,Merino,29100,getdaytrends-catchup
+2026-12-28T01:00Z,40,Huck,,getdaytrends-catchup
+2026-12-28T01:00Z,41,Madueke,13900,getdaytrends-catchup
+2026-12-28T01:00Z,42,Patriots,83700,getdaytrends-catchup
+2026-12-28T01:00Z,43,Transfobia,16100,getdaytrends-catchup
+2026-12-28T01:00Z,44,Allie,17100,getdaytrends-catchup
+2026-12-28T01:00Z,45,Browns,46000,getdaytrends-catchup
+2026-12-28T01:00Z,46,Ravens,45500,getdaytrends-catchup
+2026-12-28T01:00Z,47,Vito,16500,getdaytrends-catchup
+2026-12-28T01:00Z,48,Titãs,,getdaytrends-catchup
+2026-12-28T01:00Z,49,Carla Madeira,,getdaytrends-catchup
+2026-12-28T01:00Z,50,Pacaembu,,getdaytrends-catchup
+2026-12-28T00:00Z,1,JULIETTE NO SHOW DA VIDA,,getdaytrends-catchup
+2026-12-28T00:00Z,2,Chiefs,58800,getdaytrends-catchup
+2026-12-28T00:00Z,3,49ers,31100,getdaytrends-catchup
+2026-12-28T00:00Z,4,Saiko,47500,getdaytrends-catchup
+2026-12-28T00:00Z,5,#Domingão,,getdaytrends-catchup
+2026-12-28T00:00Z,6,Zico,,getdaytrends-catchup
+2026-12-28T00:00Z,7,#NFLnaESPN,,getdaytrends-catchup
+2026-12-28T00:00Z,8,Mahomes,19300,getdaytrends-catchup
+2026-12-28T00:00Z,9,Frank Ocean,149600,getdaytrends-catchup
+2026-12-28T00:00Z,10,Atleta,,getdaytrends-catchup
+2026-12-28T00:00Z,11,Arsenal,194500,getdaytrends-catchup
+2026-12-28T00:00Z,12,Kyle Shanahan,,getdaytrends-catchup
+2026-12-28T00:00Z,13,Purdy,19700,getdaytrends-catchup
+2026-12-28T00:00Z,14,#Fantastico,,getdaytrends-catchup
+2026-12-28T00:00Z,15,#XuxaNaGlobo,,getdaytrends-catchup
+2026-12-28T00:00Z,16,Kelce,13800,getdaytrends-catchup
+2026-12-28T00:00Z,17,Maconheira,,getdaytrends-catchup
+2026-12-28T00:00Z,18,#AcerteOuCaia,,getdaytrends-catchup
+2026-12-28T00:00Z,19,Arteta,47300,getdaytrends-catchup
+2026-12-28T00:00Z,20,Gratuito,12600,getdaytrends-catchup
+2026-12-28T00:00Z,21,TRAFICANTE,,getdaytrends-catchup
+2026-12-28T00:00Z,22,Jeff Satur,,getdaytrends-catchup
+2026-12-28T00:00Z,23,Andy Reid,,getdaytrends-catchup
+2026-12-28T00:00Z,24,Trocaram,,getdaytrends-catchup
+2026-12-28T00:00Z,25,Espião,,getdaytrends-catchup
+2026-12-28T00:00Z,26,Bete,,getdaytrends-catchup
+2026-12-28T00:00Z,27,Rockets,15600,getdaytrends-catchup
+2026-12-28T00:00Z,28,Titãs,,getdaytrends-catchup
+2026-12-28T00:00Z,29,Ravens,43700,getdaytrends-catchup
+2026-12-28T00:00Z,30,Russo,56800,getdaytrends-catchup
+2026-12-28T00:00Z,31,Havertz,32299,getdaytrends-catchup
+2026-12-28T00:00Z,32,Wanderson,,getdaytrends-catchup
+2026-12-28T00:00Z,33,Letícia Villar,,getdaytrends-catchup
+2026-12-28T00:00Z,34,Merino,28400,getdaytrends-catchup
+2026-12-28T00:00Z,35,Jets,72700,getdaytrends-catchup
+2026-12-28T00:00Z,36,Madueke,13400,getdaytrends-catchup
+2026-12-28T00:00Z,37,McCain,,getdaytrends-catchup
+2026-12-28T00:00Z,38,Deyverson,,getdaytrends-catchup
+2026-12-28T00:00Z,39,aelin,,getdaytrends-catchup
+2026-12-28T00:00Z,40,Huck,,getdaytrends-catchup
+2026-12-28T00:00Z,41,Vito,16400,getdaytrends-catchup
+2026-12-28T00:00Z,42,Pacaembu,,getdaytrends-catchup
+2026-12-28T00:00Z,43,Browns,44700,getdaytrends-catchup
+2026-12-28T00:00Z,44,Dolphins,22000,getdaytrends-catchup
+2026-12-28T00:00Z,45,Patriots,80100,getdaytrends-catchup
+2026-12-28T00:00Z,46,Houston,24800,getdaytrends-catchup
+2026-12-28T00:00Z,47,Steelers,79600,getdaytrends-catchup
+2026-12-28T00:00Z,48,Palace,101700,getdaytrends-catchup
+2026-12-28T00:00Z,49,Allie,16900,getdaytrends-catchup
+2026-12-28T00:00Z,50,Carla Madeira,,getdaytrends-catchup
