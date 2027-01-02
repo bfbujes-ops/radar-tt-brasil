@@ -199,3 +199,403 @@ ts,rank,term,tweet_count,source
 2027-01-02T00:00Z,48,Grok 5,83400,getdaytrends-catchup
 2027-01-02T00:00Z,49,Mamelodi Sundowns,34100,getdaytrends-catchup
 2027-01-02T00:00Z,50,Em 2030,,getdaytrends-catchup
+2027-01-02T11:00Z,1,Feliz Ano Novo,272300,getdaytrends
+2027-01-02T11:00Z,2,Feliz 2027,135900,getdaytrends
+2027-01-02T11:00Z,3,Happy New Year,4400000,getdaytrends
+2027-01-02T11:00Z,4,Que 2027,62300,getdaytrends
+2027-01-02T11:00Z,5,israel,1200000,getdaytrends
+2027-01-02T11:00Z,6,Lula,306000,getdaytrends
+2027-01-02T11:00Z,7,Marina,76800,getdaytrends
+2027-01-02T11:00Z,8,Copacabana,24900,getdaytrends
+2027-01-02T11:00Z,9,Iran,2100000,getdaytrends
+2027-01-02T11:00Z,10,Arthur Sales,62300,getdaytrends
+2027-01-02T11:00Z,11,#EducaçãoSemCortes,,getdaytrends
+2027-01-02T11:00Z,12,Día 1,35400,getdaytrends
+2027-01-02T11:00Z,13,Mega da Virada,19200,getdaytrends
+2027-01-02T11:00Z,14,Mojtaba Khamenei,107800,getdaytrends
+2027-01-02T11:00Z,15,O Irã,26300,getdaytrends
+2027-01-02T11:00Z,16,MOAB,101200,getdaytrends
+2027-01-02T11:00Z,17,Happy 2027,152900,getdaytrends
+2027-01-02T11:00Z,18,Teerã,,getdaytrends
+2027-01-02T11:00Z,19,1 de Janeiro,42000,getdaytrends
+2027-01-02T11:00Z,20,Começando 2027,,getdaytrends
+2027-01-02T11:00Z,21,Mashhad,90300,getdaytrends
+2027-01-02T11:00Z,22,Em 2027,237300,getdaytrends
+2027-01-02T11:00Z,23,Tel Aviv,230900,getdaytrends
+2027-01-02T11:00Z,24,Olá 2027,,getdaytrends
+2027-01-02T11:00Z,25,Grok 5,81000,getdaytrends
+2027-01-02T11:00Z,26,"Tem 1,60",,getdaytrends
+2027-01-02T11:00Z,27,Réveillon,58000,getdaytrends
+2027-01-02T11:00Z,28,Luiz Gustavo,,getdaytrends
+2027-01-02T11:00Z,29,Força Irã,,getdaytrends
+2027-01-02T11:00Z,30,Wonwoo,261600,getdaytrends
+2027-01-02T11:00Z,31,Mamelodi Sundowns,40400,getdaytrends
+2027-01-02T11:00Z,32,Jisung,39900,getdaytrends
+2027-01-02T11:00Z,33,Mãe de Todas as Bombas,,getdaytrends
+2027-01-02T11:00Z,34,#NFLnoSportv,,getdaytrends
+2027-01-02T11:00Z,35,Pedro Sampaio,,getdaytrends
+2027-01-02T11:00Z,36,Balneário Camboriú,,getdaytrends
+2027-01-02T11:00Z,37,#ubertwt,,getdaytrends
+2027-01-02T11:00Z,38,Sylvia Plath,,getdaytrends
+2027-01-02T11:00Z,39,Comecei 2027,,getdaytrends
+2027-01-02T11:00Z,40,André Silva,,getdaytrends
+2027-01-02T11:00Z,41,Meu 2027,11600,getdaytrends
+2027-01-02T11:00Z,42,Nordeste,25600,getdaytrends
+2027-01-02T11:00Z,43,Joe Russo,12100,getdaytrends
+2027-01-02T11:00Z,44,#bomdia,,getdaytrends
+2027-01-02T11:00Z,45,Alvaro,30200,getdaytrends
+2027-01-02T11:00Z,46,edu becks,,getdaytrends
+2027-01-02T11:00Z,47,Acaba 2027,,getdaytrends
+2027-01-02T11:00Z,48,Lyris,,getdaytrends
+2027-01-02T11:00Z,49,Van Gogh,,getdaytrends
+2027-01-02T11:00Z,50,Bagdá,,getdaytrends
+2027-01-02T10:00Z,1,Feliz Ano Novo,279400,getdaytrends-catchup
+2027-01-02T10:00Z,2,Feliz 2027,140300,getdaytrends-catchup
+2027-01-02T10:00Z,3,Happy New Year,4700000,getdaytrends-catchup
+2027-01-02T10:00Z,4,Que 2027,64200,getdaytrends-catchup
+2027-01-02T10:00Z,5,israel,1100000,getdaytrends-catchup
+2027-01-02T10:00Z,6,Lula,302300,getdaytrends-catchup
+2027-01-02T10:00Z,7,Marina,76600,getdaytrends-catchup
+2027-01-02T10:00Z,8,Copacabana,25100,getdaytrends-catchup
+2027-01-02T10:00Z,9,Iran,2000000,getdaytrends-catchup
+2027-01-02T10:00Z,10,Arthur Sales,61200,getdaytrends-catchup
+2027-01-02T10:00Z,11,#EducaçãoSemCortes,,getdaytrends-catchup
+2027-01-02T10:00Z,12,Día 1,35100,getdaytrends-catchup
+2027-01-02T10:00Z,13,Happy 2027,161800,getdaytrends-catchup
+2027-01-02T10:00Z,14,Mega da Virada,19100,getdaytrends-catchup
+2027-01-02T10:00Z,15,MOAB,94000,getdaytrends-catchup
+2027-01-02T10:00Z,16,Mojtaba Khamenei,101200,getdaytrends-catchup
+2027-01-02T10:00Z,17,Teerã,,getdaytrends-catchup
+2027-01-02T10:00Z,18,O Irã,24900,getdaytrends-catchup
+2027-01-02T10:00Z,19,1 de Janeiro,41900,getdaytrends-catchup
+2027-01-02T10:00Z,20,Começando 2027,,getdaytrends-catchup
+2027-01-02T10:00Z,21,Mashhad,88400,getdaytrends-catchup
+2027-01-02T10:00Z,22,Olá 2027,,getdaytrends-catchup
+2027-01-02T10:00Z,23,Em 2027,238600,getdaytrends-catchup
+2027-01-02T10:00Z,24,Grok 5,81000,getdaytrends-catchup
+2027-01-02T10:00Z,25,Réveillon,59200,getdaytrends-catchup
+2027-01-02T10:00Z,26,"Tem 1,60",,getdaytrends-catchup
+2027-01-02T10:00Z,27,Tel Aviv,219600,getdaytrends-catchup
+2027-01-02T10:00Z,28,#ShowdaViradaNaGlobo,,getdaytrends-catchup
+2027-01-02T10:00Z,29,Luiz Gustavo,,getdaytrends-catchup
+2027-01-02T10:00Z,30,Mamelodi Sundowns,39700,getdaytrends-catchup
+2027-01-02T10:00Z,31,Força Irã,,getdaytrends-catchup
+2027-01-02T10:00Z,32,Wonwoo,248800,getdaytrends-catchup
+2027-01-02T10:00Z,33,Mãe de Todas as Bombas,,getdaytrends-catchup
+2027-01-02T10:00Z,34,Pedro Sampaio,,getdaytrends-catchup
+2027-01-02T10:00Z,35,#NFLnoSportv,,getdaytrends-catchup
+2027-01-02T10:00Z,36,#ubertwt,,getdaytrends-catchup
+2027-01-02T10:00Z,37,Balneário Camboriú,,getdaytrends-catchup
+2027-01-02T10:00Z,38,edu becks,,getdaytrends-catchup
+2027-01-02T10:00Z,39,Sylvia Plath,,getdaytrends-catchup
+2027-01-02T10:00Z,40,Comecei 2027,,getdaytrends-catchup
+2027-01-02T10:00Z,41,André Silva,,getdaytrends-catchup
+2027-01-02T10:00Z,42,Joe Russo,11400,getdaytrends-catchup
+2027-01-02T10:00Z,43,Meu 2027,11700,getdaytrends-catchup
+2027-01-02T10:00Z,44,Nordeste,25400,getdaytrends-catchup
+2027-01-02T10:00Z,45,Golfo Pérsico,,getdaytrends-catchup
+2027-01-02T10:00Z,46,Alvaro,30200,getdaytrends-catchup
+2027-01-02T10:00Z,47,#booktwt,,getdaytrends-catchup
+2027-01-02T10:00Z,48,Acaba 2027,,getdaytrends-catchup
+2027-01-02T10:00Z,49,Pra 2027,60200,getdaytrends-catchup
+2027-01-02T10:00Z,50,Lyris,,getdaytrends-catchup
+2027-01-02T09:00Z,1,Feliz Ano Novo,287100,getdaytrends-catchup
+2027-01-02T09:00Z,2,Feliz 2027,144400,getdaytrends-catchup
+2027-01-02T09:00Z,3,Happy New Year,5000000,getdaytrends-catchup
+2027-01-02T09:00Z,4,Que 2027,66000,getdaytrends-catchup
+2027-01-02T09:00Z,5,israel,1100000,getdaytrends-catchup
+2027-01-02T09:00Z,6,Marina,76400,getdaytrends-catchup
+2027-01-02T09:00Z,7,Lula,299400,getdaytrends-catchup
+2027-01-02T09:00Z,8,Copacabana,25400,getdaytrends-catchup
+2027-01-02T09:00Z,9,Arthur Sales,59800,getdaytrends-catchup
+2027-01-02T09:00Z,10,Iran,1900000,getdaytrends-catchup
+2027-01-02T09:00Z,11,Día 1,35000,getdaytrends-catchup
+2027-01-02T09:00Z,12,Mega da Virada,19100,getdaytrends-catchup
+2027-01-02T09:00Z,13,#EducaçãoSemCortes,,getdaytrends-catchup
+2027-01-02T09:00Z,14,Happy 2027,173000,getdaytrends-catchup
+2027-01-02T09:00Z,15,Começando 2027,,getdaytrends-catchup
+2027-01-02T09:00Z,16,Mojtaba Khamenei,97500,getdaytrends-catchup
+2027-01-02T09:00Z,17,MOAB,86900,getdaytrends-catchup
+2027-01-02T09:00Z,18,Teerã,,getdaytrends-catchup
+2027-01-02T09:00Z,19,O Irã,23800,getdaytrends-catchup
+2027-01-02T09:00Z,20,1 de Janeiro,41900,getdaytrends-catchup
+2027-01-02T09:00Z,21,Mashhad,86400,getdaytrends-catchup
+2027-01-02T09:00Z,22,Em 2027,240300,getdaytrends-catchup
+2027-01-02T09:00Z,23,Olá 2027,,getdaytrends-catchup
+2027-01-02T09:00Z,24,Grok 5,80800,getdaytrends-catchup
+2027-01-02T09:00Z,25,Mamelodi Sundowns,39000,getdaytrends-catchup
+2027-01-02T09:00Z,26,Wonwoo,232300,getdaytrends-catchup
+2027-01-02T09:00Z,27,Réveillon,60300,getdaytrends-catchup
+2027-01-02T09:00Z,28,"Tem 1,60",,getdaytrends-catchup
+2027-01-02T09:00Z,29,Tel Aviv,208100,getdaytrends-catchup
+2027-01-02T09:00Z,30,#ShowdaViradaNaGlobo,,getdaytrends-catchup
+2027-01-02T09:00Z,31,Luiz Gustavo,,getdaytrends-catchup
+2027-01-02T09:00Z,32,Força Irã,,getdaytrends-catchup
+2027-01-02T09:00Z,33,Pedro Sampaio,,getdaytrends-catchup
+2027-01-02T09:00Z,34,André Silva,,getdaytrends-catchup
+2027-01-02T09:00Z,35,#NFLnoSportv,,getdaytrends-catchup
+2027-01-02T09:00Z,36,#PINTOAWARDS,,getdaytrends-catchup
+2027-01-02T09:00Z,37,Mãe de Todas as Bombas,,getdaytrends-catchup
+2027-01-02T09:00Z,38,Balneário Camboriú,,getdaytrends-catchup
+2027-01-02T09:00Z,39,#ubertwt,,getdaytrends-catchup
+2027-01-02T09:00Z,40,edu becks,,getdaytrends-catchup
+2027-01-02T09:00Z,41,Sylvia Plath,,getdaytrends-catchup
+2027-01-02T09:00Z,42,Comecei 2027,,getdaytrends-catchup
+2027-01-02T09:00Z,43,liz macedo,,getdaytrends-catchup
+2027-01-02T09:00Z,44,Lyris,,getdaytrends-catchup
+2027-01-02T09:00Z,45,Meu 2027,11900,getdaytrends-catchup
+2027-01-02T09:00Z,46,Nordeste,25400,getdaytrends-catchup
+2027-01-02T09:00Z,47,Acertei 3,,getdaytrends-catchup
+2027-01-02T09:00Z,48,Pra 2027,60700,getdaytrends-catchup
+2027-01-02T09:00Z,49,Alvaro,29900,getdaytrends-catchup
+2027-01-02T09:00Z,50,Acaba 2027,,getdaytrends-catchup
+2027-01-02T08:00Z,1,Feliz Ano Novo,296500,getdaytrends-catchup
+2027-01-02T08:00Z,2,Feliz 2027,148200,getdaytrends-catchup
+2027-01-02T08:00Z,3,Happy New Year,5300000,getdaytrends-catchup
+2027-01-02T08:00Z,4,Que 2027,68000,getdaytrends-catchup
+2027-01-02T08:00Z,5,israel,1100000,getdaytrends-catchup
+2027-01-02T08:00Z,6,Marina,76800,getdaytrends-catchup
+2027-01-02T08:00Z,7,Copacabana,25800,getdaytrends-catchup
+2027-01-02T08:00Z,8,Lula,298500,getdaytrends-catchup
+2027-01-02T08:00Z,9,Arthur Sales,58500,getdaytrends-catchup
+2027-01-02T08:00Z,10,Iran,1800000,getdaytrends-catchup
+2027-01-02T08:00Z,11,Día 1,34900,getdaytrends-catchup
+2027-01-02T08:00Z,12,#EducaçãoSemCortes,,getdaytrends-catchup
+2027-01-02T08:00Z,13,Mega da Virada,19100,getdaytrends-catchup
+2027-01-02T08:00Z,14,Happy 2027,186900,getdaytrends-catchup
+2027-01-02T08:00Z,15,Começando 2027,,getdaytrends-catchup
+2027-01-02T08:00Z,16,Mojtaba Khamenei,93400,getdaytrends-catchup
+2027-01-02T08:00Z,17,MOAB,79300,getdaytrends-catchup
+2027-01-02T08:00Z,18,Teerã,,getdaytrends-catchup
+2027-01-02T08:00Z,19,O Irã,22900,getdaytrends-catchup
+2027-01-02T08:00Z,20,Mashhad,84600,getdaytrends-catchup
+2027-01-02T08:00Z,21,1 de Janeiro,42000,getdaytrends-catchup
+2027-01-02T08:00Z,22,Em 2027,243600,getdaytrends-catchup
+2027-01-02T08:00Z,23,Wonwoo,202400,getdaytrends-catchup
+2027-01-02T08:00Z,24,Olá 2027,,getdaytrends-catchup
+2027-01-02T08:00Z,25,Grok 5,80800,getdaytrends-catchup
+2027-01-02T08:00Z,26,Réveillon,61300,getdaytrends-catchup
+2027-01-02T08:00Z,27,#PINTOAWARDS,,getdaytrends-catchup
+2027-01-02T08:00Z,28,Mamelodi Sundowns,38300,getdaytrends-catchup
+2027-01-02T08:00Z,29,"Tem 1,60",,getdaytrends-catchup
+2027-01-02T08:00Z,30,Tel Aviv,200300,getdaytrends-catchup
+2027-01-02T08:00Z,31,#ShowdaViradaNaGlobo,,getdaytrends-catchup
+2027-01-02T08:00Z,32,Luiz Gustavo,,getdaytrends-catchup
+2027-01-02T08:00Z,33,Pedro Sampaio,,getdaytrends-catchup
+2027-01-02T08:00Z,34,Força Irã,,getdaytrends-catchup
+2027-01-02T08:00Z,35,André Silva,,getdaytrends-catchup
+2027-01-02T08:00Z,36,liz macedo,,getdaytrends-catchup
+2027-01-02T08:00Z,37,#NFLnoSportv,,getdaytrends-catchup
+2027-01-02T08:00Z,38,edu becks,,getdaytrends-catchup
+2027-01-02T08:00Z,39,Mãe de Todas as Bombas,,getdaytrends-catchup
+2027-01-02T08:00Z,40,Balneário Camboriú,,getdaytrends-catchup
+2027-01-02T08:00Z,41,Paul George,,getdaytrends-catchup
+2027-01-02T08:00Z,42,Día 2,,getdaytrends-catchup
+2027-01-02T08:00Z,43,#ubertwt,,getdaytrends-catchup
+2027-01-02T08:00Z,44,Sylvia Plath,,getdaytrends-catchup
+2027-01-02T08:00Z,45,Comecei 2027,,getdaytrends-catchup
+2027-01-02T08:00Z,46,Lyris,,getdaytrends-catchup
+2027-01-02T08:00Z,47,Meu 2027,12100,getdaytrends-catchup
+2027-01-02T08:00Z,48,Nordeste,25400,getdaytrends-catchup
+2027-01-02T08:00Z,49,Alvaro,30100,getdaytrends-catchup
+2027-01-02T08:00Z,50,Acertei 3,,getdaytrends-catchup
+2027-01-02T07:00Z,1,Feliz Ano Novo,309000,getdaytrends-catchup
+2027-01-02T07:00Z,2,Feliz 2027,153900,getdaytrends-catchup
+2027-01-02T07:00Z,3,Happy New Year,5600000,getdaytrends-catchup
+2027-01-02T07:00Z,4,Que 2027,70900,getdaytrends-catchup
+2027-01-02T07:00Z,5,israel,1000000,getdaytrends-catchup
+2027-01-02T07:00Z,6,Marina,77000,getdaytrends-catchup
+2027-01-02T07:00Z,7,Copacabana,26300,getdaytrends-catchup
+2027-01-02T07:00Z,8,Lula,298200,getdaytrends-catchup
+2027-01-02T07:00Z,9,Arthur Sales,57300,getdaytrends-catchup
+2027-01-02T07:00Z,10,Iran,1700000,getdaytrends-catchup
+2027-01-02T07:00Z,11,Día 1,34700,getdaytrends-catchup
+2027-01-02T07:00Z,12,Mega da Virada,19200,getdaytrends-catchup
+2027-01-02T07:00Z,13,#EducaçãoSemCortes,,getdaytrends-catchup
+2027-01-02T07:00Z,14,Happy 2027,200500,getdaytrends-catchup
+2027-01-02T07:00Z,15,MOAB,72700,getdaytrends-catchup
+2027-01-02T07:00Z,16,Começando 2027,,getdaytrends-catchup
+2027-01-02T07:00Z,17,Teerã,,getdaytrends-catchup
+2027-01-02T07:00Z,18,Mojtaba Khamenei,89100,getdaytrends-catchup
+2027-01-02T07:00Z,19,1 de Janeiro,42200,getdaytrends-catchup
+2027-01-02T07:00Z,20,O Irã,22100,getdaytrends-catchup
+2027-01-02T07:00Z,21,Mashhad,82500,getdaytrends-catchup
+2027-01-02T07:00Z,22,Em 2027,248300,getdaytrends-catchup
+2027-01-02T07:00Z,23,edu becks,,getdaytrends-catchup
+2027-01-02T07:00Z,24,Réveillon,63100,getdaytrends-catchup
+2027-01-02T07:00Z,25,Olá 2027,,getdaytrends-catchup
+2027-01-02T07:00Z,26,Grok 5,80600,getdaytrends-catchup
+2027-01-02T07:00Z,27,Mamelodi Sundowns,37600,getdaytrends-catchup
+2027-01-02T07:00Z,28,#PINTOAWARDS,,getdaytrends-catchup
+2027-01-02T07:00Z,29,"Tem 1,60",,getdaytrends-catchup
+2027-01-02T07:00Z,30,Luiz Gustavo,,getdaytrends-catchup
+2027-01-02T07:00Z,31,Tel Aviv,188000,getdaytrends-catchup
+2027-01-02T07:00Z,32,#ShowdaViradaNaGlobo,,getdaytrends-catchup
+2027-01-02T07:00Z,33,liz macedo,,getdaytrends-catchup
+2027-01-02T07:00Z,34,Força Irã,,getdaytrends-catchup
+2027-01-02T07:00Z,35,Pedro Sampaio,,getdaytrends-catchup
+2027-01-02T07:00Z,36,André Silva,,getdaytrends-catchup
+2027-01-02T07:00Z,37,#NFLnoSportv,,getdaytrends-catchup
+2027-01-02T07:00Z,38,Mãe de Todas as Bombas,,getdaytrends-catchup
+2027-01-02T07:00Z,39,Balneário Camboriú,,getdaytrends-catchup
+2027-01-02T07:00Z,40,#HYBEPROTECTNAMJOON,,getdaytrends-catchup
+2027-01-02T07:00Z,41,Paul George,,getdaytrends-catchup
+2027-01-02T07:00Z,42,Día 2,,getdaytrends-catchup
+2027-01-02T07:00Z,43,Joe Russo,,getdaytrends-catchup
+2027-01-02T07:00Z,44,Wonwoo,142500,getdaytrends-catchup
+2027-01-02T07:00Z,45,Sylvia Plath,,getdaytrends-catchup
+2027-01-02T07:00Z,46,Comecei 2027,,getdaytrends-catchup
+2027-01-02T07:00Z,47,Lyris,,getdaytrends-catchup
+2027-01-02T07:00Z,48,Meu 2027,12600,getdaytrends-catchup
+2027-01-02T07:00Z,49,Loki,76200,getdaytrends-catchup
+2027-01-02T07:00Z,50,Nordeste,25500,getdaytrends-catchup
+2027-01-02T06:00Z,1,israel,964100,getdaytrends-catchup
+2027-01-02T06:00Z,2,Iran,1500000,getdaytrends-catchup
+2027-01-02T06:00Z,3,MOAB,64700,getdaytrends-catchup
+2027-01-02T06:00Z,4,edu becks,,getdaytrends-catchup
+2027-01-02T06:00Z,5,O Irã,21400,getdaytrends-catchup
+2027-01-02T06:00Z,6,Tel Aviv,175900,getdaytrends-catchup
+2027-01-02T06:00Z,7,Força Irã,,getdaytrends-catchup
+2027-01-02T06:00Z,8,Mãe de Todas as Bombas,,getdaytrends-catchup
+2027-01-02T06:00Z,9,Paul George,,getdaytrends-catchup
+2027-01-02T06:00Z,10,Joe Russo,,getdaytrends-catchup
+2027-01-02T06:00Z,11,"Tem 1,60",,getdaytrends-catchup
+2027-01-02T06:00Z,12,Mojtaba Khamenei,83900,getdaytrends-catchup
+2027-01-02T06:00Z,13,Día 2,,getdaytrends-catchup
+2027-01-02T06:00Z,14,Cruzeiro Esporte Clube,,getdaytrends-catchup
+2027-01-02T06:00Z,15,Doyoung,22600,getdaytrends-catchup
+2027-01-02T06:00Z,16,Sylvia Plath,,getdaytrends-catchup
+2027-01-02T06:00Z,17,gong myung,22700,getdaytrends-catchup
+2027-01-02T06:00Z,18,#EducaçãoSemCortes,,getdaytrends-catchup
+2027-01-02T06:00Z,19,Saeed Jalili,27000,getdaytrends-catchup
+2027-01-02T06:00Z,20,Oriente Medio,,getdaytrends-catchup
+2027-01-02T06:00Z,21,Mashhad,80500,getdaytrends-catchup
+2027-01-02T06:00Z,22,Teerã,,getdaytrends-catchup
+2027-01-02T06:00Z,23,Lindbergh,11100,getdaytrends-catchup
+2027-01-02T06:00Z,24,IRGC,97000,getdaytrends-catchup
+2027-01-02T06:00Z,25,Guarda Revolucionária,,getdaytrends-catchup
+2027-01-02T06:00Z,26,Rockets,24500,getdaytrends-catchup
+2027-01-02T06:00Z,27,Emirados Árabes Unidos,,getdaytrends-catchup
+2027-01-02T06:00Z,28,Yuta,22400,getdaytrends-catchup
+2027-01-02T06:00Z,29,Lyris,,getdaytrends-catchup
+2027-01-02T06:00Z,30,Fox News,36200,getdaytrends-catchup
+2027-01-02T06:00Z,31,Páscoa,,getdaytrends-catchup
+2027-01-02T06:00Z,32,Ulisses,,getdaytrends-catchup
+2027-01-02T06:00Z,33,dubai,71800,getdaytrends-catchup
+2027-01-02T06:00Z,34,Maricá,,getdaytrends-catchup
+2027-01-02T06:00Z,35,Maísa,,getdaytrends-catchup
+2027-01-02T06:00Z,36,Snoopy,14200,getdaytrends-catchup
+2027-01-02T06:00Z,37,Pooh,10600,getdaytrends-catchup
+2027-01-02T06:00Z,38,Houston,30000,getdaytrends-catchup
+2027-01-02T06:00Z,39,shauna,20600,getdaytrends-catchup
+2027-01-02T06:00Z,40,Lottie,20500,getdaytrends-catchup
+2027-01-02T06:00Z,41,Daniela,34100,getdaytrends-catchup
+2027-01-02T06:00Z,42,Luiz Gustavo,,getdaytrends-catchup
+2027-01-02T06:00Z,43,Ni-ki,19900,getdaytrends-catchup
+2027-01-02T06:00Z,44,Bruce,55300,getdaytrends-catchup
+2027-01-02T06:00Z,45,Em 2030,,getdaytrends-catchup
+2027-01-02T06:00Z,46,#ubertwt,,getdaytrends-catchup
+2027-01-02T06:00Z,47,Run BTS,72100,getdaytrends-catchup
+2027-01-02T06:00Z,48,Igor Gomes,,getdaytrends-catchup
+2027-01-02T06:00Z,49,Olá 2027,,getdaytrends-catchup
+2027-01-02T06:00Z,50,Congresso,20400,getdaytrends-catchup
+2027-01-02T05:00Z,1,israel,913600,getdaytrends-catchup
+2027-01-02T05:00Z,2,Iran,1400000,getdaytrends-catchup
+2027-01-02T05:00Z,3,MOAB,55700,getdaytrends-catchup
+2027-01-02T05:00Z,4,edu becks,,getdaytrends-catchup
+2027-01-02T05:00Z,5,O Irã,20600,getdaytrends-catchup
+2027-01-02T05:00Z,6,Tel Aviv,159500,getdaytrends-catchup
+2027-01-02T05:00Z,7,Força Irã,,getdaytrends-catchup
+2027-01-02T05:00Z,8,Mãe de Todas as Bombas,,getdaytrends-catchup
+2027-01-02T05:00Z,9,Paul George,,getdaytrends-catchup
+2027-01-02T05:00Z,10,Mojtaba Khamenei,78800,getdaytrends-catchup
+2027-01-02T05:00Z,11,Sylvia Plath,,getdaytrends-catchup
+2027-01-02T05:00Z,12,Cruzeiro Esporte Clube,,getdaytrends-catchup
+2027-01-02T05:00Z,13,Doyoung,21800,getdaytrends-catchup
+2027-01-02T05:00Z,14,Oriente Medio,,getdaytrends-catchup
+2027-01-02T05:00Z,15,gong myung,18500,getdaytrends-catchup
+2027-01-02T05:00Z,16,#EducaçãoSemCortes,,getdaytrends-catchup
+2027-01-02T05:00Z,17,Saeed Jalili,23500,getdaytrends-catchup
+2027-01-02T05:00Z,18,"Tem 1,60",,getdaytrends-catchup
+2027-01-02T05:00Z,19,Joe Russo,,getdaytrends-catchup
+2027-01-02T05:00Z,20,Mashhad,78000,getdaytrends-catchup
+2027-01-02T05:00Z,21,Teerã,,getdaytrends-catchup
+2027-01-02T05:00Z,22,IRGC,86300,getdaytrends-catchup
+2027-01-02T05:00Z,23,Guarda Revolucionária,,getdaytrends-catchup
+2027-01-02T05:00Z,24,Páscoa,,getdaytrends-catchup
+2027-01-02T05:00Z,25,Rockets,23200,getdaytrends-catchup
+2027-01-02T05:00Z,26,Emirados Árabes Unidos,,getdaytrends-catchup
+2027-01-02T05:00Z,27,Lyris,,getdaytrends-catchup
+2027-01-02T05:00Z,28,Fox News,34000,getdaytrends-catchup
+2027-01-02T05:00Z,29,Líder Supremo,17900,getdaytrends-catchup
+2027-01-02T05:00Z,30,Lindbergh,10900,getdaytrends-catchup
+2027-01-02T05:00Z,31,dubai,67600,getdaytrends-catchup
+2027-01-02T05:00Z,32,Ulisses,,getdaytrends-catchup
+2027-01-02T05:00Z,33,Yuta,22300,getdaytrends-catchup
+2027-01-02T05:00Z,34,Kuwait,24200,getdaytrends-catchup
+2027-01-02T05:00Z,35,Bagdá,,getdaytrends-catchup
+2027-01-02T05:00Z,36,Fábia,,getdaytrends-catchup
+2027-01-02T05:00Z,37,Gadi Eisenkot,10800,getdaytrends-catchup
+2027-01-02T05:00Z,38,Axios,34100,getdaytrends-catchup
+2027-01-02T05:00Z,39,Snoopy,15000,getdaytrends-catchup
+2027-01-02T05:00Z,40,Pooh,10600,getdaytrends-catchup
+2027-01-02T05:00Z,41,Houston,29500,getdaytrends-catchup
+2027-01-02T05:00Z,42,Maísa,,getdaytrends-catchup
+2027-01-02T05:00Z,43,Maricá,,getdaytrends-catchup
+2027-01-02T05:00Z,44,Luiz Gustavo,,getdaytrends-catchup
+2027-01-02T05:00Z,45,Día 1,33700,getdaytrends-catchup
+2027-01-02T05:00Z,46,Ni-ki,20000,getdaytrends-catchup
+2027-01-02T05:00Z,47,Bruce,55100,getdaytrends-catchup
+2027-01-02T05:00Z,48,#ubertwt,,getdaytrends-catchup
+2027-01-02T05:00Z,49,Daniela,34100,getdaytrends-catchup
+2027-01-02T05:00Z,50,Em 2030,,getdaytrends-catchup
+2027-01-02T04:00Z,1,israel,849500,getdaytrends-catchup
+2027-01-02T04:00Z,2,Iran,1300000,getdaytrends-catchup
+2027-01-02T04:00Z,3,MOAB,44200,getdaytrends-catchup
+2027-01-02T04:00Z,4,O Irã,19000,getdaytrends-catchup
+2027-01-02T04:00Z,5,Tel Aviv,138100,getdaytrends-catchup
+2027-01-02T04:00Z,6,Força Irã,,getdaytrends-catchup
+2027-01-02T04:00Z,7,Mojtaba Khamenei,71300,getdaytrends-catchup
+2027-01-02T04:00Z,8,Mãe de Todas as Bombas,,getdaytrends-catchup
+2027-01-02T04:00Z,9,edu becks,,getdaytrends-catchup
+2027-01-02T04:00Z,10,Sylvia Plath,,getdaytrends-catchup
+2027-01-02T04:00Z,11,#EducaçãoSemCortes,,getdaytrends-catchup
+2027-01-02T04:00Z,12,Teerã,,getdaytrends-catchup
+2027-01-02T04:00Z,13,Mashhad,74500,getdaytrends-catchup
+2027-01-02T04:00Z,14,Doyoung,21400,getdaytrends-catchup
+2027-01-02T04:00Z,15,gong myung,14100,getdaytrends-catchup
+2027-01-02T04:00Z,16,Oriente Medio,,getdaytrends-catchup
+2027-01-02T04:00Z,17,Cruzeiro Esporte Clube,,getdaytrends-catchup
+2027-01-02T04:00Z,18,Saeed Jalili,18300,getdaytrends-catchup
+2027-01-02T04:00Z,19,Lyris,,getdaytrends-catchup
+2027-01-02T04:00Z,20,Joe Russo,,getdaytrends-catchup
+2027-01-02T04:00Z,21,IRGC,77000,getdaytrends-catchup
+2027-01-02T04:00Z,22,Guarda Revolucionária,,getdaytrends-catchup
+2027-01-02T04:00Z,23,Páscoa,,getdaytrends-catchup
+2027-01-02T04:00Z,24,Fábia,,getdaytrends-catchup
+2027-01-02T04:00Z,25,Fox News,31400,getdaytrends-catchup
+2027-01-02T04:00Z,26,Rockets,20000,getdaytrends-catchup
+2027-01-02T04:00Z,27,Líder Supremo,16600,getdaytrends-catchup
+2027-01-02T04:00Z,28,"Tem 1,60",,getdaytrends-catchup
+2027-01-02T04:00Z,29,Ulisses,,getdaytrends-catchup
+2027-01-02T04:00Z,30,Snoopy,15600,getdaytrends-catchup
+2027-01-02T04:00Z,31,Kuwait,21200,getdaytrends-catchup
+2027-01-02T04:00Z,32,Emirados Árabes Unidos,,getdaytrends-catchup
+2027-01-02T04:00Z,33,dubai,65000,getdaytrends-catchup
+2027-01-02T04:00Z,34,Bagdá,,getdaytrends-catchup
+2027-01-02T04:00Z,35,Maísa,,getdaytrends-catchup
+2027-01-02T04:00Z,36,Luiz Gustavo,,getdaytrends-catchup
+2027-01-02T04:00Z,37,Yuta,22200,getdaytrends-catchup
+2027-01-02T04:00Z,38,Gadi Eisenkot,,getdaytrends-catchup
+2027-01-02T04:00Z,39,Axios,32100,getdaytrends-catchup
+2027-01-02T04:00Z,40,Pooh,10600,getdaytrends-catchup
+2027-01-02T04:00Z,41,Lindbergh,10700,getdaytrends-catchup
+2027-01-02T04:00Z,42,Día 1,32500,getdaytrends-catchup
+2027-01-02T04:00Z,43,Daniela,33800,getdaytrends-catchup
+2027-01-02T04:00Z,44,Igor Gomes,,getdaytrends-catchup
+2027-01-02T04:00Z,45,Ni-ki,20000,getdaytrends-catchup
+2027-01-02T04:00Z,46,Run BTS,54100,getdaytrends-catchup
+2027-01-02T04:00Z,47,Coronel,,getdaytrends-catchup
+2027-01-02T04:00Z,48,Guerrero,23700,getdaytrends-catchup
+2027-01-02T04:00Z,49,Aberta,16500,getdaytrends-catchup
+2027-01-02T04:00Z,50,vota,,getdaytrends-catchup
