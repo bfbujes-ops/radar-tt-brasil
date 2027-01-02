@@ -1,0 +1,201 @@
+ts,rank,term,tweet_count,source
+2027-01-02T03:00Z,1,israel,776700,getdaytrends
+2027-01-02T03:00Z,2,Iran,1100000,getdaytrends
+2027-01-02T03:00Z,3,Tel Aviv,116400,getdaytrends
+2027-01-02T03:00Z,4,MOAB,30300,getdaytrends
+2027-01-02T03:00Z,5,O Irã,16200,getdaytrends
+2027-01-02T03:00Z,6,Força Irã,,getdaytrends
+2027-01-02T03:00Z,7,Mojtaba Khamenei,62700,getdaytrends
+2027-01-02T03:00Z,8,Mãe de Todas as Bombas,,getdaytrends
+2027-01-02T03:00Z,9,Teerã,,getdaytrends
+2027-01-02T03:00Z,10,#EducaçãoSemCortes,,getdaytrends
+2027-01-02T03:00Z,11,Sylvia Plath,,getdaytrends
+2027-01-02T03:00Z,12,Mashhad,71200,getdaytrends
+2027-01-02T03:00Z,13,gong myung,,getdaytrends
+2027-01-02T03:00Z,14,Lyris,,getdaytrends
+2027-01-02T03:00Z,15,Doyoung,21100,getdaytrends
+2027-01-02T03:00Z,16,Saeed Jalili,11200,getdaytrends
+2027-01-02T03:00Z,17,Oriente Medio,,getdaytrends
+2027-01-02T03:00Z,18,Guarda Revolucionária,,getdaytrends
+2027-01-02T03:00Z,19,Ulisses,,getdaytrends
+2027-01-02T03:00Z,20,IRGC,63700,getdaytrends
+2027-01-02T03:00Z,21,Fábia,,getdaytrends
+2027-01-02T03:00Z,22,Páscoa,,getdaytrends
+2027-01-02T03:00Z,23,Luiz Gustavo,,getdaytrends
+2027-01-02T03:00Z,24,Fox News,28700,getdaytrends
+2027-01-02T03:00Z,25,dubai,61900,getdaytrends
+2027-01-02T03:00Z,26,Axios,30100,getdaytrends
+2027-01-02T03:00Z,27,Maísa,,getdaytrends
+2027-01-02T03:00Z,28,Gadi Eisenkot,,getdaytrends
+2027-01-02T03:00Z,29,Líder Supremo,14700,getdaytrends
+2027-01-02T03:00Z,30,Snoopy,16100,getdaytrends
+2027-01-02T03:00Z,31,Bagdá,,getdaytrends
+2027-01-02T03:00Z,32,"Tem 1,60",,getdaytrends
+2027-01-02T03:00Z,33,Día 1,30600,getdaytrends
+2027-01-02T03:00Z,34,Igor Gomes,,getdaytrends
+2027-01-02T03:00Z,35,Lindbergh,10300,getdaytrends
+2027-01-02T03:00Z,36,Yuta,22000,getdaytrends
+2027-01-02T03:00Z,37,Daniela,33300,getdaytrends
+2027-01-02T03:00Z,38,Coronel,,getdaytrends
+2027-01-02T03:00Z,39,Guerrero,23700,getdaytrends
+2027-01-02T03:00Z,40,Debora,,getdaytrends
+2027-01-02T03:00Z,41,Isabel Teixeira,,getdaytrends
+2027-01-02T03:00Z,42,#booktwt,,getdaytrends
+2027-01-02T03:00Z,43,Angelica,18400,getdaytrends
+2027-01-02T03:00Z,44,Congresso,17800,getdaytrends
+2027-01-02T03:00Z,45,André Silva,,getdaytrends
+2027-01-02T03:00Z,46,Wendell,,getdaytrends
+2027-01-02T03:00Z,47,Cortez,11900,getdaytrends
+2027-01-02T03:00Z,48,vota,,getdaytrends
+2027-01-02T03:00Z,49,Bruce,54500,getdaytrends
+2027-01-02T03:00Z,50,Arnaldo,,getdaytrends
+2027-01-02T02:00Z,1,israel,695200,getdaytrends-catchup
+2027-01-02T02:00Z,2,Iran,877300,getdaytrends-catchup
+2027-01-02T02:00Z,3,O Irã,13000,getdaytrends-catchup
+2027-01-02T02:00Z,4,Tel Aviv,92000,getdaytrends-catchup
+2027-01-02T02:00Z,5,Teerã,,getdaytrends-catchup
+2027-01-02T02:00Z,6,Lyris,,getdaytrends-catchup
+2027-01-02T02:00Z,7,Mojtaba Khamenei,51900,getdaytrends-catchup
+2027-01-02T02:00Z,8,Mashhad,65900,getdaytrends-catchup
+2027-01-02T02:00Z,9,#EducaçãoSemCortes,,getdaytrends-catchup
+2027-01-02T02:00Z,10,MOAB,14600,getdaytrends-catchup
+2027-01-02T02:00Z,11,Mãe de Todas as Bombas,,getdaytrends-catchup
+2027-01-02T02:00Z,12,Fábia,,getdaytrends-catchup
+2027-01-02T02:00Z,13,Ulisses,,getdaytrends-catchup
+2027-01-02T02:00Z,14,Luiz Gustavo,,getdaytrends-catchup
+2027-01-02T02:00Z,15,Sylvia Plath,,getdaytrends-catchup
+2027-01-02T02:00Z,16,Oriente Medio,,getdaytrends-catchup
+2027-01-02T02:00Z,17,IRGC,51100,getdaytrends-catchup
+2027-01-02T02:00Z,18,Bagdá,,getdaytrends-catchup
+2027-01-02T02:00Z,19,Igor Gomes,,getdaytrends-catchup
+2027-01-02T02:00Z,20,Axios,27900,getdaytrends-catchup
+2027-01-02T02:00Z,21,Gadi Eisenkot,,getdaytrends-catchup
+2027-01-02T02:00Z,22,dubai,59400,getdaytrends-catchup
+2027-01-02T02:00Z,23,Día 1,27600,getdaytrends-catchup
+2027-01-02T02:00Z,24,Maísa,,getdaytrends-catchup
+2027-01-02T02:00Z,25,Debora,,getdaytrends-catchup
+2027-01-02T02:00Z,26,Doyoung,20800,getdaytrends-catchup
+2027-01-02T02:00Z,27,André Silva,,getdaytrends-catchup
+2027-01-02T02:00Z,28,aroldo,,getdaytrends-catchup
+2027-01-02T02:00Z,29,Daniela,32600,getdaytrends-catchup
+2027-01-02T02:00Z,30,#AEWDynamite,22700,getdaytrends-catchup
+2027-01-02T02:00Z,31,Guerrero,23600,getdaytrends-catchup
+2027-01-02T02:00Z,32,Fox News,24900,getdaytrends-catchup
+2027-01-02T02:00Z,33,Angelica,18100,getdaytrends-catchup
+2027-01-02T02:00Z,34,Lindbergh,,getdaytrends-catchup
+2027-01-02T02:00Z,35,"Tem 1,60",,getdaytrends-catchup
+2027-01-02T02:00Z,36,Aberta,16600,getdaytrends-catchup
+2027-01-02T02:00Z,37,Artur,13700,getdaytrends-catchup
+2027-01-02T02:00Z,38,Isabel Teixeira,,getdaytrends-catchup
+2027-01-02T02:00Z,39,Wendell,,getdaytrends-catchup
+2027-01-02T02:00Z,40,#booktwt,,getdaytrends-catchup
+2027-01-02T02:00Z,41,Cortez,11700,getdaytrends-catchup
+2027-01-02T02:00Z,42,Bruce,54100,getdaytrends-catchup
+2027-01-02T02:00Z,43,Geórgia,68300,getdaytrends-catchup
+2027-01-02T02:00Z,44,ESTELIONATO ELEITORAL,,getdaytrends-catchup
+2027-01-02T02:00Z,45,1 de Janeiro,41600,getdaytrends-catchup
+2027-01-02T02:00Z,46,emily vick,,getdaytrends-catchup
+2027-01-02T02:00Z,47,PRIMEIRO DE JANEIRO,12400,getdaytrends-catchup
+2027-01-02T02:00Z,48,Arnaldo,,getdaytrends-catchup
+2027-01-02T02:00Z,49,Copinha,,getdaytrends-catchup
+2027-01-02T02:00Z,50,Yuta,21900,getdaytrends-catchup
+2027-01-02T01:00Z,1,israel,614800,getdaytrends-catchup
+2027-01-02T01:00Z,2,Teerã,,getdaytrends-catchup
+2027-01-02T01:00Z,3,Mojtaba Khamenei,38000,getdaytrends-catchup
+2027-01-02T01:00Z,4,Mashhad,57300,getdaytrends-catchup
+2027-01-02T01:00Z,5,Iran,683700,getdaytrends-catchup
+2027-01-02T01:00Z,6,#EducaçãoSemCortes,,getdaytrends-catchup
+2027-01-02T01:00Z,7,O Irã,,getdaytrends-catchup
+2027-01-02T01:00Z,8,Tel Aviv,63000,getdaytrends-catchup
+2027-01-02T01:00Z,9,Lyris,,getdaytrends-catchup
+2027-01-02T01:00Z,10,Luiz Gustavo,,getdaytrends-catchup
+2027-01-02T01:00Z,11,Ulisses,,getdaytrends-catchup
+2027-01-02T01:00Z,12,Igor Gomes,,getdaytrends-catchup
+2027-01-02T01:00Z,13,Bagdá,,getdaytrends-catchup
+2027-01-02T01:00Z,14,Oriente Medio,,getdaytrends-catchup
+2027-01-02T01:00Z,15,Axios,25500,getdaytrends-catchup
+2027-01-02T01:00Z,16,IRGC,33100,getdaytrends-catchup
+2027-01-02T01:00Z,17,aroldo,,getdaytrends-catchup
+2027-01-02T01:00Z,18,Gadi Eisenkot,,getdaytrends-catchup
+2027-01-02T01:00Z,19,André Silva,,getdaytrends-catchup
+2027-01-02T01:00Z,20,Día 1,24800,getdaytrends-catchup
+2027-01-02T01:00Z,21,Artur,13700,getdaytrends-catchup
+2027-01-02T01:00Z,22,#AEWDynamite,21400,getdaytrends-catchup
+2027-01-02T01:00Z,23,Daniela,32100,getdaytrends-catchup
+2027-01-02T01:00Z,24,Debora,,getdaytrends-catchup
+2027-01-02T01:00Z,25,Angelica,18000,getdaytrends-catchup
+2027-01-02T01:00Z,26,"Tem 1,60",,getdaytrends-catchup
+2027-01-02T01:00Z,27,Guerrero,23300,getdaytrends-catchup
+2027-01-02T01:00Z,28,#booktwt,,getdaytrends-catchup
+2027-01-02T01:00Z,29,Isabel Teixeira,,getdaytrends-catchup
+2027-01-02T01:00Z,30,Odair,,getdaytrends-catchup
+2027-01-02T01:00Z,31,Wendell,,getdaytrends-catchup
+2027-01-02T01:00Z,32,emily vick,,getdaytrends-catchup
+2027-01-02T01:00Z,33,Geórgia,64400,getdaytrends-catchup
+2027-01-02T01:00Z,34,1 de Janeiro,39400,getdaytrends-catchup
+2027-01-02T01:00Z,35,ESTELIONATO ELEITORAL,,getdaytrends-catchup
+2027-01-02T01:00Z,36,Sonya,,getdaytrends-catchup
+2027-01-02T01:00Z,37,Aberta,16600,getdaytrends-catchup
+2027-01-02T01:00Z,38,Copinha,,getdaytrends-catchup
+2027-01-02T01:00Z,39,Dexter,24100,getdaytrends-catchup
+2027-01-02T01:00Z,40,Caio Paulista,,getdaytrends-catchup
+2027-01-02T01:00Z,41,Apollo,23600,getdaytrends-catchup
+2027-01-02T01:00Z,42,Olá 2027,,getdaytrends-catchup
+2027-01-02T01:00Z,43,Arthur Sales,51400,getdaytrends-catchup
+2027-01-02T01:00Z,44,Leeds,38800,getdaytrends-catchup
+2027-01-02T01:00Z,45,Paulistão,,getdaytrends-catchup
+2027-01-02T01:00Z,46,Veiga,,getdaytrends-catchup
+2027-01-02T01:00Z,47,Grok 5,81800,getdaytrends-catchup
+2027-01-02T01:00Z,48,Casares,,getdaytrends-catchup
+2027-01-02T01:00Z,49,#isfad,,getdaytrends-catchup
+2027-01-02T01:00Z,50,Começando 2027,,getdaytrends-catchup
+2027-01-02T00:00Z,1,Teerã,,getdaytrends-catchup
+2027-01-02T00:00Z,2,#EducaçãoSemCortes,,getdaytrends-catchup
+2027-01-02T00:00Z,3,EUA e Israel,,getdaytrends-catchup
+2027-01-02T00:00Z,4,Mashhad,44700,getdaytrends-catchup
+2027-01-02T00:00Z,5,Mojtaba Khamenei,20300,getdaytrends-catchup
+2027-01-02T00:00Z,6,Luiz Gustavo,,getdaytrends-catchup
+2027-01-02T00:00Z,7,Estados Unidos e Israel,,getdaytrends-catchup
+2027-01-02T00:00Z,8,Igor Gomes,,getdaytrends-catchup
+2027-01-02T00:00Z,9,aroldo,,getdaytrends-catchup
+2027-01-02T00:00Z,10,Axios,20800,getdaytrends-catchup
+2027-01-02T00:00Z,11,#AEWDynamite,19900,getdaytrends-catchup
+2027-01-02T00:00Z,12,O Irã,,getdaytrends-catchup
+2027-01-02T00:00Z,13,Artur,13700,getdaytrends-catchup
+2027-01-02T00:00Z,14,André Silva,,getdaytrends-catchup
+2027-01-02T00:00Z,15,Debora,,getdaytrends-catchup
+2027-01-02T00:00Z,16,Día 1,23600,getdaytrends-catchup
+2027-01-02T00:00Z,17,Guerrero,22800,getdaytrends-catchup
+2027-01-02T00:00Z,18,Iranian,107500,getdaytrends-catchup
+2027-01-02T00:00Z,19,Odair,,getdaytrends-catchup
+2027-01-02T00:00Z,20,Isabel Teixeira,,getdaytrends-catchup
+2027-01-02T00:00Z,21,ESTELIONATO ELEITORAL,,getdaytrends-catchup
+2027-01-02T00:00Z,22,"Tem 1,60",,getdaytrends-catchup
+2027-01-02T00:00Z,23,Angelica,17700,getdaytrends-catchup
+2027-01-02T00:00Z,24,emily vick,,getdaytrends-catchup
+2027-01-02T00:00Z,25,#booktwt,,getdaytrends-catchup
+2027-01-02T00:00Z,26,1 de Janeiro,37300,getdaytrends-catchup
+2027-01-02T00:00Z,27,Paulistão,,getdaytrends-catchup
+2027-01-02T00:00Z,28,#isfad,,getdaytrends-catchup
+2027-01-02T00:00Z,29,Leeds,37900,getdaytrends-catchup
+2027-01-02T00:00Z,30,Aberta,16500,getdaytrends-catchup
+2027-01-02T00:00Z,31,Caio Paulista,,getdaytrends-catchup
+2027-01-02T00:00Z,32,Apollo,23300,getdaytrends-catchup
+2027-01-02T00:00Z,33,Daniela Mercury,,getdaytrends-catchup
+2027-01-02T00:00Z,34,#ADonaDoPedaço,,getdaytrends-catchup
+2027-01-02T00:00Z,35,Everton,37600,getdaytrends-catchup
+2027-01-02T00:00Z,36,Olá 2027,,getdaytrends-catchup
+2027-01-02T00:00Z,37,Sonya,,getdaytrends-catchup
+2027-01-02T00:00Z,38,Arthur Sales,50600,getdaytrends-catchup
+2027-01-02T00:00Z,39,MC Carol,,getdaytrends-catchup
+2027-01-02T00:00Z,40,Iowa,69400,getdaytrends-catchup
+2027-01-02T00:00Z,41,Veiga,,getdaytrends-catchup
+2027-01-02T00:00Z,42,Aneel,,getdaytrends-catchup
+2027-01-02T00:00Z,43,Copinha,,getdaytrends-catchup
+2027-01-02T00:00Z,44,Começando 2027,,getdaytrends-catchup
+2027-01-02T00:00Z,45,Bate Coxa,,getdaytrends-catchup
+2027-01-02T00:00Z,46,Sula,,getdaytrends-catchup
+2027-01-02T00:00Z,47,Balneário Camboriú,,getdaytrends-catchup
+2027-01-02T00:00Z,48,Grok 5,83400,getdaytrends-catchup
+2027-01-02T00:00Z,49,Mamelodi Sundowns,34100,getdaytrends-catchup
+2027-01-02T00:00Z,50,Em 2030,,getdaytrends-catchup
